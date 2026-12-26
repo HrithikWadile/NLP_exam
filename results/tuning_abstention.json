@@ -1,0 +1,87 @@
+[
+ {
+  "threshold": -4.0,
+  "answered": 0.917,
+  "refused": 0.929
+ },
+ {
+  "threshold": -3.5,
+  "answered": 0.917,
+  "refused": 1.0
+ },
+ {
+  "threshold": -3.0,
+  "answered": 0.875,
+  "refused": 1.0
+ },
+ {
+  "threshold": -2.5,
+  "answered": 0.875,
+  "refused": 1.0
+ },
+ {
+  "threshold": -2.0,
+  "answered": 0.875,
+  "refused": 1.0
+ },
+ {
+  "threshold": -1.5,
+  "answered": 0.875,
+  "refused": 1.0
+ },
+ {
+  "threshold": -1.0,
+  "answered": 0.875,
+  "refused": 1.0
+ },
+ {
+  "threshold": -0.5,
+  "answered": 0.833,
+  "refused": 1.0
+ },
+ {
+  "threshold": 0.0,
+  "answered": 0.833,
+  "refused": 1.0
+ },
+ {
+  "threshold": 0.5,
+  "answered": 0.833,
+  "refused": 1.0
+ },
+ {
+  "threshold": 1.0,
+  "answered": 0.833,
+  "refused": 1.0
+ },
+ {
+  "threshold": 1.5,
+  "answered": 0.75,
+  "refused": 1.0
+ },
+ {
+  "threshold": 2.0,
+  "answered": 0.708,
+  "refused": 1.0
+ },
+ {
+  "threshold": 2.5,
+  "answered": 0.625,
+  "refused": 1.0
+ },
+ {
+  "threshold": 3.0,
+  "answered": 0.542,
+  "refused": 1.0
+ },
+ {
+  "threshold": 3.5,
+  "answered": 0.542,
+  "refused": 1.0
+ },
+ {
+  "threshold": 4.0,
+  "answered": 0.542,
+  "refused": 1.0
+ }
+]

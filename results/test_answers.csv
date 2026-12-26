@@ -1,0 +1,740 @@
+﻿id,question,reference_answer,system_answer,automatic_score,human_score (yes/no),comment,
+Q01,What were Scotland's greenhouse gas emissions in 2023?,39.6 MtCO2e,"
+Supported facts:
+- Scotland greenhouse gas emissions in 2023: 39.6 MtCO2e (the source does not state the scope here). [1]
+
+Uncertainty:
+- The source does not say whether aviation and shipping are included.
+
+Sources:
+[1] Progress in reducing emissions 2025 report to Parliament, 2025-06, p. 39",correct,yes,,
+Q02,How much greenhouse gas did UK domestic transport emit in 2024?,"110.4 MtCO2e (newest release, April 2026)","
+Supported facts:
+- UK greenhouse gas emissions from domestic transport in 2024: 110.4 MtCO2e (territorial, without international aviation and shipping). [1]
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 10",correct,yes,,
+Q03,How large was England's carbon footprint in 2023?,587 MtCO2e,"
+Supported facts:
+- England carbon footprint in 2023: 587 MtCO2e. [1]
+
+Sources:
+[1] Carbon footprint for the UK and England to 2023, 2026-06-30, section '1. Main points'",correct,yes,,
+Q04,How high were emissions from international aviation fuel use from UK bunkers in 2024?,"36 MtCO2e, not part of the UK total","
+Supported facts:
+- UK greenhouse gas emissions from international aviation in 2024: 36 MtCO2e (the source does not state the scope here). [1]
+
+Sources:
+[1] 2024 UK greenhouse gas emissions: final figures - statistical release, 2026-02-05, p. 24",correct,yes,,
+Q05,What was the provisional estimate of UK carbon dioxide emissions in 2022?,331.5 million tonnes (release of March 2023),"
+Supported facts:
+- UK carbon dioxide emissions in 2022: 317.3 MtCO2 (territorial, without international aviation and shipping). [1]
+
+Conflicting evidence:
+- revision: UK carbon dioxide emissions in 2022: 317.3 MtCO2 (territorial, without international aviation and shipping). [1] / UK carbon dioxide emissions in 2022: 331.5 MtCO2 (territorial, without international aviation and shipping). [2] -> The official estimate was revised between 2023-03-30 and 2026-04-02.
+- revision: UK carbon dioxide emissions in 2022: 317.3 MtCO2 (territorial, without international aviation and shipping). [1] / UK carbon dioxide emissions in 2022: 324.2 MtCO2 (territorial, without international aviation and shipping). [3] -> The official estimate was revised between 2024-02-06 and 2026-04-02.
+- revision: UK carbon dioxide emissions in 2022: 317.3 MtCO2 (territorial, without international aviation and shipping). [1] / UK carbon dioxide emissions in 2022: 306.5 MtCO2 (territorial, without international aviation and shipping). [4] -> The official estimate was revised between 2024-03-28 and 2026-04-02.
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1b_CO2 row 20
+[2] 2022 UK greenhouse gas emissions: provisional figures - statistical release, 2023-03-30, p. 1
+[3] 2022 UK greenhouse gas emissions: final figures - statistical release, 2024-02-06, p. 26
+[4] 2023 UK greenhouse gas emissions: provisional figures - statistical release, 2024-03-28, p. 18",wrong,no,The requested March 2023 provisional figure (331.5 MtCO2) appears only under “Conflicting evidence”; the answer foregrounds 317.3 MtCO2 from the April 2026 release. It does not clearly answer which figure was published in March 2023.,
+Q06,Which total for UK greenhouse gas emissions in 2020 was published in the final statistics of February 2022?,405.5 MtCO2e,"
+Supported facts:
+- UK greenhouse gas emissions in 2020: 406.3 MtCO2e (territorial, without international aviation and shipping). [1]
+- UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [2]
+
+Conflicting evidence:
+- revision: UK greenhouse gas emissions in 2020: 406.3 MtCO2e (territorial, without international aviation and shipping). [1] / UK greenhouse gas emissions in 2020: 414.1 MtCO2e (territorial, without international aviation and shipping). [3] -> The official estimate was revised between 2021-03-25 and 2023-02-07.
+- revision: UK greenhouse gas emissions in 2020: 406.3 MtCO2e (territorial, without international aviation and shipping). [1] / UK greenhouse gas emissions in 2020: 405.5 MtCO2e (territorial, without international aviation and shipping). [4] -> The official estimate was revised between 2022-02-01 and 2023-02-07.
+- revision: UK greenhouse gas emissions in 2020: 406.3 MtCO2e (territorial, without international aviation and shipping). [1] / UK greenhouse gas emissions in 2020: 407.5 MtCO2e (territorial, without international aviation and shipping). [2] -> The official estimate was revised between 2023-02-07 and 2026-02-05.
+- revision: UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [2] / UK greenhouse gas emissions in 2022: 417.1 MtCO2e (territorial, without international aviation and shipping). [5] -> The official estimate was revised between 2023-03-30 and 2026-02-05.
+- revision: UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [2] / UK greenhouse gas emissions in 2022: 406.2 MtCO2e (territorial, without international aviation and shipping). [6] -> The official estimate was revised between 2024-02-06 and 2026-02-05.
+- revision: UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [2] / UK greenhouse gas emissions in 2022: 405 MtCO2e (territorial, without international aviation and shipping). [7] -> The official estimate was revised between 2025-02-06 and 2026-02-05.
+- different scope: UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [2] / UK greenhouse gas emissions in 2022: 449.6 MtCO2e (including international aviation and shipping). [8] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+- different scope: UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [2] / UK greenhouse gas emissions in 2022: 440.9 MtCO2e (including international aviation and shipping). [9] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+
+Inferences (own calculation or comparison):
+- From 2020 to 2022: 406.3 -> 404 Mt, a difference of -2.3 Mt (-0.6%).
+
+Uncertainty:
+- The two values come from different releases. Each release recalculates the whole series, so part of the difference may be a change of method.
+
+Sources:
+[1] 2021 UK greenhouse gas emissions: final figures - statistical release, 2023-02-07, p. 1
+[2] 2024 UK greenhouse gas emissions: final figures - data tables, 2026-02-05, sheet 1.1 row 14
+[3] 2020 UK greenhouse gas emissions: provisional figures - statistical release, 2021-03-25, p. 1
+[4]  2020 UK greenhouse gas emissions: final figures - statistical release, 2022-02-01, p. 1
+[5] 2022 UK greenhouse gas emissions: provisional figures - statistical release, 2023-03-30, p. 1
+[6] 2022 UK greenhouse gas emissions: final figures - statistical release, 2024-02-06, p. 1
+[7] 2023 UK greenhouse gas emissions: final figures - statistical release, 2025-02-06, p. 1
+[8] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 78
+[9] Progress in reducing emissions 2024 Report to Parliament Web, 2024-07, p. 18",wrong,no,"The requested February 2022 final figure (405.5 MtCO2e) appears only in the conflicting-evidence list. The answer foregrounds 406.3 MtCO2e from a later release, so it does not clearly answer the question.",
+Q07,"Which total for UK emissions in 2022 does the CCC's 2023 progress report give, including aviation and shipping?",449.6 (rounded 450) MtCO2e,"
+Supported facts:
+- UK greenhouse gas emissions in 2022: 449.6 MtCO2e (including international aviation and shipping). [1]
+
+Conflicting evidence:
+- revision: UK greenhouse gas emissions in 2022: 449.6 MtCO2e (including international aviation and shipping). [1] / UK greenhouse gas emissions in 2022: 440.9 MtCO2e (including international aviation and shipping). [2] -> The same publisher gave a new estimate later (2023-06 and 2024-07).
+- different scope: UK greenhouse gas emissions in 2022: 449.6 MtCO2e (including international aviation and shipping). [1] / UK greenhouse gas emissions in 2022: 417.1 MtCO2e (territorial, without international aviation and shipping). [3] -> Same year, but a different definition: one is 'territorial', the other 'including aviation and shipping'.
+- different scope: UK greenhouse gas emissions in 2022: 449.6 MtCO2e (including international aviation and shipping). [1] / UK greenhouse gas emissions in 2022: 406.2 MtCO2e (territorial, without international aviation and shipping). [4] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+- different scope: UK greenhouse gas emissions in 2022: 449.6 MtCO2e (including international aviation and shipping). [1] / UK greenhouse gas emissions in 2022: 405 MtCO2e (territorial, without international aviation and shipping). [5] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+- different scope: UK greenhouse gas emissions in 2022: 449.6 MtCO2e (including international aviation and shipping). [1] / UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [6] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+
+Sources:
+[1] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 78
+[2] Progress in reducing emissions 2024 Report to Parliament Web, 2024-07, p. 18
+[3] 2022 UK greenhouse gas emissions: provisional figures - statistical release, 2023-03-30, p. 1
+[4] 2022 UK greenhouse gas emissions: final figures - statistical release, 2024-02-06, p. 1
+[5] 2023 UK greenhouse gas emissions: final figures - statistical release, 2025-02-06, p. 1
+[6] 2024 UK greenhouse gas emissions: final figures - data tables, 2026-02-05, sheet 1.1 row 14",correct,yes,,
+Q08,How much carbon dioxide did the UK emit in 2025?,"284.8 Mt, provisional","
+Supported facts:
+- UK carbon dioxide emissions in 2025: 284.8 MtCO2 (territorial, without international aviation and shipping). [1]
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1b_CO2 row 20",correct,yes,,
+Q09,How large were net emissions from the LULUCF sector in 1990 according to the 2019 final statistics?,18.0 MtCO2e,"
+Supported facts:
+- Between 1990 and 2023, LULUCF net emissions fell by 9.5 MtCO2e. [1]
+- Figure 14: Greenhouse gas emissions from the public sector, UK 1990-2019 (MtCO2e) Source: Tables 1.2 to 1.6, Final UK greenhouse gas emissions national statistics 1990-2019 Excel data tables Land use, land use change and forestry (LULUCF) The LULUCF sector consists of emissions and removals from forest land, cropland, grassland, settlements and harvested wood products. [2]
+- Whilst LULUCF includes emissions and removals, the sector as a whole is estimated to be a net source of greenhouse gas emissions across almost all years since 1990. [1]
+
+Sources:
+[1] 2023 UK greenhouse gas emissions: final figures - statistical release, 2025-02-06, p. 20
+[2] 2019 UK greenhouse gas emissions: final figures - statistical release, 2021-02-02, p. 21",wrong,no,The answer does not give the requested 1990 LULUCF net-emissions value of 18.0 MtCO2e. It provides a later-period change and general sector information instead.,
+Q10,What were Northern Ireland's emissions in 2022?,21.6 MtCO2e,"
+Supported facts:
+- Northern Ireland greenhouse gas emissions in 2022: 21.6 MtCO2e (the source does not state the scope here). [1]
+
+Uncertainty:
+- The source does not say whether aviation and shipping are included.
+
+Sources:
+[1] Progress in reducing emissions 2024 Report to Parliament Web, 2024-07, p. 29",correct,yes,,
+Q11,By how much did UK territorial greenhouse gas emissions fall between 2022 and 2025?,"From 404.0 to 366.6 MtCO2e: 37.4 MtCO2e less (-9.3%), both values from the April 2026 release","
+Supported facts:
+- UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [1]
+- UK greenhouse gas emissions in 2025: 366.6 MtCO2e (territorial, without international aviation and shipping). [1]
+
+Conflicting evidence:
+- revision: UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [1] / UK greenhouse gas emissions in 2022: 417.1 MtCO2e (territorial, without international aviation and shipping). [2] -> The official estimate was revised between 2023-03-30 and 2026-04-02.
+- revision: UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [1] / UK greenhouse gas emissions in 2022: 406.2 MtCO2e (territorial, without international aviation and shipping). [3] -> The official estimate was revised between 2024-02-06 and 2026-04-02.
+- revision: UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [1] / UK greenhouse gas emissions in 2022: 405 MtCO2e (territorial, without international aviation and shipping). [4] -> The official estimate was revised between 2025-02-06 and 2026-04-02.
+- different scope: UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [1] / UK greenhouse gas emissions in 2022: 449.6 MtCO2e (including international aviation and shipping). [5] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+- different scope: UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [1] / UK greenhouse gas emissions in 2022: 440.9 MtCO2e (including international aviation and shipping). [6] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+- different scope: UK greenhouse gas emissions in 2025: 366.6 MtCO2e (territorial, without international aviation and shipping). [1] / UK greenhouse gas emissions in 2025: 407 MtCO2e (including international aviation and shipping). [7] -> Same year, but a different definition: one is 'territorial', the other 'including aviation and shipping'.
+
+Inferences (own calculation or comparison):
+- From 2022 to 2025: 404 -> 366.6 Mt, a difference of -37.4 Mt (-9.3%).
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 20
+[2] 2022 UK greenhouse gas emissions: provisional figures - statistical release, 2023-03-30, p. 1
+[3] 2022 UK greenhouse gas emissions: final figures - statistical release, 2024-02-06, p. 1
+[4] 2023 UK greenhouse gas emissions: final figures - statistical release, 2025-02-06, p. 1
+[5] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 78
+[6] Progress in reducing emissions 2024 Report to Parliament Web, 2024-07, p. 18
+[7] Progress in reducing emissions 2026 report to Parliament 4789075r42yrdoubcy2dgh012hdcb uieb782939edih2e, 2026-06, p. 13",correct,yes,,
+Q12,How did UK greenhouse gas emissions from agriculture change from 2019 to 2024?,From 48.9 to 46.5 MtCO2e: 2.4 less,"
+Supported facts:
+- UK greenhouse gas emissions from agriculture in 2019: 48.9 MtCO2e (territorial, without international aviation and shipping). [1]
+- UK greenhouse gas emissions from agriculture in 2024: 46.5 MtCO2e (territorial, without international aviation and shipping). [1]
+
+Inferences (own calculation or comparison):
+- From 2019 to 2024: 48.9 -> 46.5 Mt, a difference of -2.4 Mt (-4.9%).
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 17",correct,yes,,
+Q13,"Which emitted more greenhouse gas in 2022, residential buildings or industry?",Residential buildings: 55.4 against 53.8 MtCO2e,"
+Supported facts:
+- UK greenhouse gas emissions from industry in 2022: 53.8 MtCO2e (territorial, without international aviation and shipping). [1]
+
+Conflicting evidence:
+- unsure: UK greenhouse gas emissions from industry in 2022: 53.8 MtCO2e (territorial, without international aviation and shipping). [1] / UK greenhouse gas emissions from industry in 2022: 63 MtCO2e (territorial, without international aviation and shipping). [2] -> Same place, year, gas and scope, but no release explains the gap. It may be a real conflict or an unpublished revision.
+
+Missing information:
+- No passage in the collection gives a value for: UK residential greenhouse gas emissions in 2022.
+
+Uncertainty:
+- At least one other value could not be compared safely; see the conflicting evidence.
+- Only a part of the question could be answered.
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 16
+[2] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 178",wrong,no,"The answer gives the industry figure (53.8 MtCO2e) but does not retrieve the residential-buildings figure (55.4 MtCO2e), so it cannot say which was higher.",
+Q14,How much larger was the carbon footprint of the UK than that of England in 2023?,699 against 587 MtCO2e: 112 more,"
+Supported facts:
+- England carbon footprint in 2023: 587 MtCO2e. [1]
+- UK carbon footprint in 2023: 699 MtCO2e. [2]
+
+Conflicting evidence:
+- different scope: UK carbon footprint in 2023: 699 MtCO2e. [2] / UK greenhouse gas emissions in 2023: 384.2 MtCO2e (territorial, without international aviation and shipping). [3] -> Same year, but a different definition: one is 'territorial', the other 'consumption'.
+- different scope: UK carbon footprint in 2023: 699 MtCO2e. [2] / UK greenhouse gas emissions in 2023: 423.3 MtCO2e (including international aviation and shipping). [4] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'consumption'.
+- different scope: UK carbon footprint in 2023: 699 MtCO2e. [2] / UK greenhouse gas emissions in 2023: 385 MtCO2e (territorial, without international aviation and shipping). [5] -> Same year, but a different definition: one is 'territorial', the other 'consumption'.
+- different scope: UK carbon footprint in 2023: 699 MtCO2e. [2] / UK greenhouse gas emissions in 2023: 383.9 MtCO2e (territorial, without international aviation and shipping). [6] -> Same year, but a different definition: one is 'territorial', the other 'consumption'.
+
+Inferences (own calculation or comparison):
+- From England to UK: 587 -> 699 Mt, a difference of +112.0 Mt (+19.1%).
+
+Sources:
+[1] Carbon footprint for the UK and England to 2023, 2026-06-30, section '1. Main points'
+[2] Carbon footprint for the UK and England to 2023, 2026-06-30, section 'Carbon footprint for the UK and England to 2023'
+[3] 2023 UK greenhouse gas emissions: provisional figures - statistical release, 2024-03-28, p. 1
+[4] Progress in reducing emissions 2024 Report to Parliament Web, 2024-07, p. 15
+[5] 2023 UK greenhouse gas emissions: final figures - statistical release, 2025-02-06, p. 1
+[6] 2024 UK greenhouse gas emissions: final figures - data tables, 2026-02-05, sheet 1.1 row 14",correct,yes,,
+Q15,What is the difference between UK emissions in 2023 with and without international aviation and shipping?,"423.3 with, about 384-385 without: about 39 MtCO2e","
+Supported facts:
+- UK greenhouse gas emissions in 2023: 383.9 MtCO2e (territorial, without international aviation and shipping). [1]
+- UK greenhouse gas emissions in 2023: 423.3 MtCO2e (including international aviation and shipping). [2]
+
+Conflicting evidence:
+- different scope: UK greenhouse gas emissions in 2023: 423.3 MtCO2e (including international aviation and shipping). [2] / UK greenhouse gas emissions in 2023: 384.2 MtCO2e (territorial, without international aviation and shipping). [3] -> Same year, but a different definition: one is 'territorial', the other 'including aviation and shipping'.
+- different scope: UK greenhouse gas emissions in 2023: 423.3 MtCO2e (including international aviation and shipping). [2] / UK greenhouse gas emissions in 2023: 385 MtCO2e (territorial, without international aviation and shipping). [4] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+- different scope: UK greenhouse gas emissions in 2023: 423.3 MtCO2e (including international aviation and shipping). [2] / UK greenhouse gas emissions in 2023: 383.9 MtCO2e (territorial, without international aviation and shipping). [5] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+- different scope: UK greenhouse gas emissions in 2023: 423.3 MtCO2e (including international aviation and shipping). [2] / UK carbon footprint in 2023: 699 MtCO2e. [6] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'consumption'.
+
+Inferences (own calculation or comparison):
+- From territorial to including aviation and shipping: 383.9 -> 423.3 Mt, a difference of +39.4 Mt (+10.3%).
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 20
+[2] Progress in reducing emissions 2024 Report to Parliament Web, 2024-07, p. 15
+[3] 2023 UK greenhouse gas emissions: provisional figures - statistical release, 2024-03-28, p. 1
+[4] 2023 UK greenhouse gas emissions: final figures - statistical release, 2025-02-06, p. 1
+[5] 2024 UK greenhouse gas emissions: final figures - data tables, 2026-02-05, sheet 1.1 row 14
+[6] Carbon footprint for the UK and England to 2023, 2026-06-30, section 'Carbon footprint for the UK and England to 2023'",correct,yes,,
+Q16,How much did greenhouse gas emissions from electricity supply fall from 2021 to 2025?,From 54.8 to 37.4 MtCO2e: 17.4 less,"
+Supported facts:
+- UK greenhouse gas emissions from electricity supply in 2021: 54.8 MtCO2e (territorial, without international aviation and shipping). [1]
+- UK greenhouse gas emissions from electricity supply in 2025: 37.4 MtCO2e (territorial, without international aviation and shipping). [1]
+
+Conflicting evidence:
+- unsure: UK greenhouse gas emissions from electricity supply in 2021: 54.8 MtCO2e (territorial, without international aviation and shipping). [1] / UK greenhouse gas emissions from electricity supply in 2021: 48 MtCO2e (the source does not state the scope here). [2] -> 'Progress in reducing emissions 2022 Report to Parliament' does not say whether aviation and shipping are included, so the two values cannot be compared safely.
+
+Inferences (own calculation or comparison):
+- From 2021 to 2025: 54.8 -> 37.4 Mt, a difference of -17.4 Mt (-31.8%).
+
+Uncertainty:
+- At least one other value could not be compared safely; see the conflicting evidence.
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 8
+[2] Progress in reducing emissions 2022 Report to Parliament, 2022-06, p. 240",correct,yes,,
+Q17,How far apart are the provisional and the final figure for UK greenhouse gas emissions in 2020?,414.1 provisional against 405.5 final (406.3 one year later): 8.6 (or 7.8) MtCO2e,"
+Supported facts:
+- UK greenhouse gas emissions in 2020: 407.5 MtCO2e (territorial, without international aviation and shipping). [1]
+- UK greenhouse gas emissions in 2020: 406.3 MtCO2e (territorial, without international aviation and shipping). [2]
+
+Conflicting evidence:
+- revision: UK greenhouse gas emissions in 2020: 406.3 MtCO2e (territorial, without international aviation and shipping). [2] / UK greenhouse gas emissions in 2020: 414.1 MtCO2e (territorial, without international aviation and shipping). [3] -> The official estimate was revised between 2021-03-25 and 2023-02-07.
+- revision: UK greenhouse gas emissions in 2020: 406.3 MtCO2e (territorial, without international aviation and shipping). [2] / UK greenhouse gas emissions in 2020: 405.5 MtCO2e (territorial, without international aviation and shipping). [4] -> The official estimate was revised between 2022-02-01 and 2023-02-07.
+- revision: UK greenhouse gas emissions in 2020: 406.3 MtCO2e (territorial, without international aviation and shipping). [2] / UK greenhouse gas emissions in 2020: 407.5 MtCO2e (territorial, without international aviation and shipping). [5] -> The official estimate was revised between 2023-02-07 and 2026-02-05.
+
+Inferences (own calculation or comparison):
+- From '2025 UK greenhouse gas emissions: provisional figures - data tables' to '2021 UK greenhouse gas emissions: final figures - statistical release': 407.5 -> 406.3 Mt, a difference of -1.2 Mt (-0.3%).
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 20
+[2] 2021 UK greenhouse gas emissions: final figures - statistical release, 2023-02-07, p. 1
+[3] 2020 UK greenhouse gas emissions: provisional figures - statistical release, 2021-03-25, p. 1
+[4]  2020 UK greenhouse gas emissions: final figures - statistical release, 2022-02-01, p. 1
+[5] 2024 UK greenhouse gas emissions: final figures - data tables, 2026-02-05, sheet 1.1 row 14",wrong,no,"The requested provisional/final 2020 figures (414.1 and 405.5 MtCO2e, with the later 406.3 revision) appear only in the conflicting-evidence list. The main answer foregrounds other values and does not clearly make the requested comparison.",
+Q18,How do the 2022 emissions of Scotland and Wales compare?,"Scotland 40.6, Wales 35.7 MtCO2e: Scotland 4.9 higher","
+Supported facts:
+- Scotland greenhouse gas emissions in 2022: 40.6 MtCO2e (the source does not state the scope here). [1]
+
+Missing information:
+- A value was found but not confirmed by the check: Wales total greenhouse gas emissions in 2022.
+
+Uncertainty:
+- The source does not say whether aviation and shipping are included.
+- Only a part of the question could be answered.
+
+Sources:
+[1] Progress in reducing emissions 2024 Report to Parliament Web, 2024-07, p. 28",wrong,no,"The answer gives Scotland’s figure but does not retrieve Wales’s figure, so it cannot make the requested comparison or calculate the 4.9 MtCO2e difference.",
+Q19,Was waste or fuel supply the larger source of greenhouse gas emissions in 2025?,Fuel supply: 27.3 against 21.2 MtCO2e,"
+Supported facts:
+- UK greenhouse gas emissions from fuel supply in 2025: 27.3 MtCO2e (territorial, without international aviation and shipping). [1]
+- UK greenhouse gas emissions from waste in 2025: 21.2 MtCO2e (territorial, without international aviation and shipping). [2]
+
+Inferences (own calculation or comparison):
+- From fuel supply to waste: 27.3 -> 21.2 Mt, a difference of -6.1 Mt (-22.3%).
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 9
+[2] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 18",correct,yes,,
+Q20,"Did domestic transport emissions go up or down from 2019 to 2025, and by how much?",Down from 123.0 to 112.9 MtCO2e: 10.1 less,"
+Supported facts:
+- UK greenhouse gas emissions from domestic transport in 2019: 123 MtCO2e (territorial, without international aviation and shipping). [1]
+- UK greenhouse gas emissions from domestic transport in 2025: 112.9 MtCO2e (territorial, without international aviation and shipping). [1]
+
+Inferences (own calculation or comparison):
+- From 2019 to 2025: 123 -> 112.9 Mt, a difference of -10.1 Mt (-8.2%).
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 10",correct,yes,,
+Q21,"How much of the UK's 2023 carbon footprint is carbon dioxide, and how large is the footprint for all gases?",548 Mt CO2 of 699 MtCO2e,"
+Supported facts:
+- UK carbon footprint in 2023: 548 MtCO2. [1]
+
+Conflicting evidence:
+- different scope: UK carbon footprint in 2023: 548 MtCO2. [1] / UK carbon dioxide emissions in 2023: 302.8 MtCO2 (territorial, without international aviation and shipping). [2] -> Same year, but a different definition: one is 'territorial', the other 'consumption'.
+- different scope: UK carbon footprint in 2023: 548 MtCO2. [1] / UK carbon dioxide emissions in 2023: 298.7 MtCO2 (territorial, without international aviation and shipping). [3] -> Same year, but a different definition: one is 'territorial', the other 'consumption'.
+
+Sources:
+[1] Carbon footprint for the UK and England to 2023, 2026-06-30, section '1. Main points'
+[2] 2023 UK greenhouse gas emissions: final figures - statistical release, 2025-02-06, p. 26
+[3] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1b_CO2 row 20",wrong,no,The answer gives the 548 Mt CO2 component but omits the total footprint of 699 MtCO2e. It therefore does not answer the requested comparison.,
+Q22,Do the documents contradict each other on the UK total for 2021?,"No: 424.5, 426.5, 421.1 and 422.2 are revisions of one statistic; 447 includes aviation and shipping","
+Supported facts:
+- UK greenhouse gas emissions in 2021: 422.2 MtCO2e (territorial, without international aviation and shipping). [1]
+- UK greenhouse gas emissions in 2021: 421.1 MtCO2e (territorial, without international aviation and shipping). [2][3]
+- UK greenhouse gas emissions in 2021: 426.5 MtCO2e (territorial, without international aviation and shipping). [4][5]
+- UK greenhouse gas emissions in 2021: 447 MtCO2e (including international aviation and shipping). [6][7]
+- UK greenhouse gas emissions in 2021: 424.5 MtCO2e (territorial, without international aviation and shipping). [8][9]
+
+Conflicting evidence:
+- revision: UK greenhouse gas emissions in 2021: 426.5 MtCO2e (territorial, without international aviation and shipping). [4] / UK greenhouse gas emissions in 2021: 421.1 MtCO2e (territorial, without international aviation and shipping). [2] -> The official estimate was revised between 2023-02-07 and 2024-02-06.
+- revision: UK greenhouse gas emissions in 2021: 426.5 MtCO2e (territorial, without international aviation and shipping). [4] / UK greenhouse gas emissions in 2021: 422.2 MtCO2e (territorial, without international aviation and shipping). [10] -> The official estimate was revised between 2023-02-07 and 2026-02-05.
+- revision: UK greenhouse gas emissions in 2021: 424.5 MtCO2e (territorial, without international aviation and shipping). [8] / UK greenhouse gas emissions in 2021: 421.1 MtCO2e (territorial, without international aviation and shipping). [2] -> The official estimate was revised between 2022-03-31 and 2024-02-06.
+- revision: UK greenhouse gas emissions in 2021: 424.5 MtCO2e (territorial, without international aviation and shipping). [8] / UK greenhouse gas emissions in 2021: 422.2 MtCO2e (territorial, without international aviation and shipping). [10] -> The official estimate was revised between 2022-03-31 and 2026-02-05.
+- different scope: UK greenhouse gas emissions in 2021: 447 MtCO2e (including international aviation and shipping). [6] / UK greenhouse gas emissions in 2021: 421.1 MtCO2e (territorial, without international aviation and shipping). [2] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+- different scope: UK greenhouse gas emissions in 2021: 447 MtCO2e (including international aviation and shipping). [6] / UK greenhouse gas emissions in 2021: 422.2 MtCO2e (territorial, without international aviation and shipping). [10] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+- different scope: UK greenhouse gas emissions in 2021: 424.5 MtCO2e (territorial, without international aviation and shipping). [8] / UK greenhouse gas emissions in 2021: 447 MtCO2e (including international aviation and shipping). [6] -> Same year, but a different definition: one is 'territorial', the other 'including aviation and shipping'.
+- different scope: UK greenhouse gas emissions in 2021: 447 MtCO2e (including international aviation and shipping). [6] / UK greenhouse gas emissions in 2021: 426.5 MtCO2e (territorial, without international aviation and shipping). [4] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+
+Inferences (own calculation or comparison):
+- For 2021 the collection gives 5 different values. No genuine contradiction was found: the gaps are explained by different scope, revision.
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 20
+[2] 2022 UK greenhouse gas emissions: final figures - statistical release, 2024-02-06, p. 1
+[3] 2022 UK greenhouse gas emissions: final figures - statistical release, 2024-02-06, p. 6
+[4] 2021 UK greenhouse gas emissions: final figures - statistical release, 2023-02-07, p. 1
+[5] 2021 UK greenhouse gas emissions: final figures - statistical release, 2023-02-07, p. 6
+[6] Progress in reducing emissions 2022 Report to Parliament, 2022-06, p. 17
+[7] Progress in reducing emissions 2022 Report to Parliament, 2022-06, p. 76
+[8] 2021 UK greenhouse gas emissions: provisional figures - statistical release, 2022-03-31, p. 1
+[9] 2021 UK greenhouse gas emissions: provisional figures - statistical release, 2022-03-31, p. 6
+[10] 2024 UK greenhouse gas emissions: final figures - data tables, 2026-02-05, sheet 1.1 row 14",correct,yes,,
+Q23,For 2024 one source says 413.7 and another 373.4 MtCO2e. Is that a real contradiction?,"No: 413.7 includes international aviation and shipping, 373.4 does not","
+Supported facts:
+- UK greenhouse gas emissions in 2024: 415 MtCO2e (including international aviation and shipping). [1]
+- UK greenhouse gas emissions in 2024: 373.4 MtCO2e (territorial, without international aviation and shipping). [2]
+- UK greenhouse gas emissions in 2024: 413.7 MtCO2e (including international aviation and shipping). [3]
+- UK greenhouse gas emissions in 2024: 371 MtCO2e (territorial, without international aviation and shipping). [4][5]
+
+Conflicting evidence:
+- different scope: UK greenhouse gas emissions in 2024: 413.7 MtCO2e (including international aviation and shipping). [3] / UK greenhouse gas emissions in 2024: 373.4 MtCO2e (territorial, without international aviation and shipping). [6] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+
+Inferences (own calculation or comparison):
+- For 2024 the collection gives 4 different values. No genuine contradiction was found: the gaps are explained by different scope.
+
+Sources:
+[1] Progress in reducing emissions 2026 report to Parliament 4789075r42yrdoubcy2dgh012hdcb uieb782939edih2e, 2026-06, p. 26
+[2] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 20
+[3] Progress in reducing emissions 2025 report to Parliament, 2025-06, p. 11
+[4] 2024 UK greenhouse gas emissions: provisional figures - statistical release, 2025-03-27, p. 1
+[5] 2024 UK greenhouse gas emissions: provisional figures - statistical release, 2025-03-27, p. 5
+[6] 2024 UK greenhouse gas emissions: final figures - data tables, 2026-02-05, sheet 1.1 row 14",correct,yes,,
+Q24,Are the provisional and the final totals for 2022 consistent with each other?,"They differ (417.1 against 406.2), because the final estimate revised the provisional one","
+Supported facts:
+- UK greenhouse gas emissions in 2022: 404 MtCO2e (territorial, without international aviation and shipping). [1]
+- UK greenhouse gas emissions in 2022: 405 MtCO2e (territorial, without international aviation and shipping). [2][3]
+- UK greenhouse gas emissions in 2022: 440.9 MtCO2e (including international aviation and shipping). [4][4]
+- UK greenhouse gas emissions in 2022: 406.2 MtCO2e (territorial, without international aviation and shipping). [5]
+- UK greenhouse gas emissions in 2022: 449.6 MtCO2e (including international aviation and shipping). [6][7]
+- UK greenhouse gas emissions in 2022: 417.1 MtCO2e (territorial, without international aviation and shipping). [8][9]
+
+Conflicting evidence:
+- revision: UK greenhouse gas emissions in 2022: 417.1 MtCO2e (territorial, without international aviation and shipping). [8] / UK greenhouse gas emissions in 2022: 405 MtCO2e (territorial, without international aviation and shipping). [2] -> The official estimate was revised between 2023-03-30 and 2025-02-06.
+- revision: UK greenhouse gas emissions in 2022: 417.1 MtCO2e (territorial, without international aviation and shipping). [8] / UK greenhouse gas emissions in 2022: 406.2 MtCO2e (territorial, without international aviation and shipping). [10] -> The official estimate was revised between 2023-03-30 and 2024-02-06.
+- revision: UK greenhouse gas emissions in 2022: 406.2 MtCO2e (territorial, without international aviation and shipping). [10] / UK greenhouse gas emissions in 2022: 405 MtCO2e (territorial, without international aviation and shipping). [2] -> The official estimate was revised between 2024-02-06 and 2025-02-06.
+
+Inferences (own calculation or comparison):
+- For 2022 the collection gives 6 different values. No genuine contradiction was found: the gaps are explained by revision.
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 20
+[2] 2023 UK greenhouse gas emissions: final figures - statistical release, 2025-02-06, p. 1
+[3] 2023 UK greenhouse gas emissions: final figures - statistical release, 2025-02-06, p. 5
+[4] Progress in reducing emissions 2024 Report to Parliament Web, 2024-07, p. 18
+[5] 2023 UK greenhouse gas emissions: provisional figures - statistical release, 2024-03-28, p. 1
+[6] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 78
+[7] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 15
+[8] 2022 UK greenhouse gas emissions: provisional figures - statistical release, 2023-03-30, p. 1
+[9] 2022 UK greenhouse gas emissions: provisional figures - statistical release, 2023-03-30, p. 6
+[10] 2022 UK greenhouse gas emissions: final figures - statistical release, 2024-02-06, p. 1",correct,yes,,
+Q25,Why does the CCC report 447 for 2021 while the final statistics say 426.5?,The CCC number includes international aviation and shipping,"
+Supported facts:
+- UK greenhouse gas emissions in 2021: 422.2 MtCO2e (territorial, without international aviation and shipping). [1]
+- UK greenhouse gas emissions in 2021: 421.1 MtCO2e (territorial, without international aviation and shipping). [2][3]
+- UK greenhouse gas emissions in 2021: 426.5 MtCO2e (territorial, without international aviation and shipping). [4][5]
+- UK greenhouse gas emissions in 2021: 447 MtCO2e (including international aviation and shipping). [6][7]
+- UK greenhouse gas emissions in 2021: 424.5 MtCO2e (territorial, without international aviation and shipping). [8][9]
+
+Conflicting evidence:
+- different scope: UK greenhouse gas emissions in 2021: 447 MtCO2e (including international aviation and shipping). [6] / UK greenhouse gas emissions in 2021: 426.5 MtCO2e (territorial, without international aviation and shipping). [4] -> Same year, but a different definition: one is 'including aviation and shipping', the other 'territorial'.
+
+Inferences (own calculation or comparison):
+- For 2021 the collection gives 5 different values. No genuine contradiction was found: the gaps are explained by different scope.
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 20
+[2] 2022 UK greenhouse gas emissions: final figures - statistical release, 2024-02-06, p. 1
+[3] 2022 UK greenhouse gas emissions: final figures - statistical release, 2024-02-06, p. 6
+[4] 2021 UK greenhouse gas emissions: final figures - statistical release, 2023-02-07, p. 1
+[5] 2021 UK greenhouse gas emissions: final figures - statistical release, 2023-02-07, p. 6
+[6] Progress in reducing emissions 2022 Report to Parliament, 2022-06, p. 17
+[7] Progress in reducing emissions 2022 Report to Parliament, 2022-06, p. 76
+[8] 2021 UK greenhouse gas emissions: provisional figures - statistical release, 2022-03-31, p. 1
+[9] 2021 UK greenhouse gas emissions: provisional figures - statistical release, 2022-03-31, p. 6",correct,yes,,
+Q26,Do the committee and the government disagree on a minister-led infrastructure delivery group?,"Yes: the committee recommends creating it, the government does not believe it is necessary","
+Supported facts:
+- The Climate Change Committee recommends (R2023-129): Electricity supply: Networks; Governance Create a Minister-led infrastructure delivery group, advised by the new Electricity Networks Commissioner, to ensure enabling initiatives for energy infrastructure build are taken forward at pace and necessary policy changes are implemented across the UK, to deliver a decarbonised and resilient power system by 2035. This should bring together key senior parties in DESNZ, Ofgem. [1]
+- The government replied (R2023-129, 2023-10-26): This will require significant cooperation between Government, industry and other stakeholders, as well as coordination within industry, as highlighted by the Electricity Networks Commissioner's report. [2]
+- The government replied (R2023-129, 2023-10-26): As such, we plan to create new Minister-led governance processes with industry focussing on the acceleration of electricity transmission infrastructure. [2]
+- The government replied (R2023-129, 2023-10-26): However, we do not believe a wider minister-led infrastructure delivery group is necessary at this time. [2]
+- The Climate Change Committee later scored R2023-129: No progress. [3]
+
+Conflicting evidence:
+- genuine: Committee: Electricity supply: Networks; Governance Create a Minister-led infrastructure delivery group, advised by the new Electricity Networks Commissioner, to ensure enabling initiatives for energy infrastructure build are taken forward at pace and necessary [1] / Government: However, we do not believe a wider minister-led infrastructure delivery group is necessary at this time. [2] -> The reply contains an explicit refusal. Conflict of positions, not of facts (model: refutes 0.01).
+
+Inferences (own calculation or comparison):
+- The government rejects a recommendation of the committee on this topic. This is a conflict of positions.
+
+Sources:
+[1] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 35
+[2] Responding to the Climate Change Committee’s (CCC) 2023 Annual Progress Report to Parliament, 2023-10-26, p. 54
+[3] Progress in reducing emissions 2023 recommendation scores, 2024-07, sheet Sheet1 row 55",correct,yes,,
+Q27,Is there a disagreement between the committee and the government about pilot schemes for urban freight?,"Yes: the committee asks for pilot schemes, the government does not believe they are necessary","
+Supported facts:
+- The Climate Change Committee recommends (R2022-290): Surface transport: Freight demand Work with the freight industry to design and implement pilot schemes to explore approaches to reducing van and HGV usage in urban locations. [1]
+- The government replied (R2022-290, 2023-10-26): We continue to work alongside industry in discussions on decarbonising existing fleets, including with new technologies and consolidation, as well as in relation to air quality, safety and congestion. [2]
+- The government replied (R2022-290, 2023-10-26): We do not believe that pilot schemes are necessary at this stage, as alternate zero emission vehicles such as e-cargo bikes are already commercially available and are starting to be taken up by industry. [2]
+- The government replied (R2022-290, 2023-10-26): Our announced end of sale dates for new non-zero emission vans and HGVs has set the pathway for the transition to zero emission vehicles, with these being supported through the plug-in grants. [2]
+- The Climate Change Committee later scored R2022-290: Some but insufficient progress. [3]
+
+Conflicting evidence:
+- genuine: Committee: Surface transport: Freight demand Work with the freight industry to design and implement pilot schemes to explore approaches to reducing van and HGV usage in urban locations [1] / Government: We do not believe that pilot schemes are necessary at this stage, as alternate zero emission vehicles such as e-cargo bikes are already commercially available and are starting to be taken up by industry. [2] -> The reply contains an explicit refusal. Conflict of positions, not of facts (model: refutes 0.09).
+
+Inferences (own calculation or comparison):
+- The government rejects a recommendation of the committee on this topic. This is a conflict of positions.
+
+Sources:
+[1] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 420
+[2] Responding to the Climate Change Committee’s (CCC) 2023 Annual Progress Report to Parliament, 2023-10-26, p. 124
+[3] Progress in reducing emissions 2022 recommendation scores, 2023-06, sheet scores of 2022 recommendations row 277",correct,yes,,
+Q29,Does a footprint of 699 MtCO2e conflict with territorial emissions of 383.9 MtCO2e in 2023?,"No: the footprint counts emissions of everything consumed in the UK, including imports","
+Supported facts:
+- UK carbon footprint in 2023: 699 MtCO2e. [1][2]
+- UK greenhouse gas emissions in 2023: 383.9 MtCO2e (territorial, without international aviation and shipping). [3]
+- UK greenhouse gas emissions in 2023: 385 MtCO2e (territorial, without international aviation and shipping). [4][5]
+- UK greenhouse gas emissions in 2023: 423.3 MtCO2e (including international aviation and shipping). [6][7]
+- UK greenhouse gas emissions in 2023: 384.2 MtCO2e (territorial, without international aviation and shipping). [8][9]
+
+Conflicting evidence:
+- different scope: UK greenhouse gas emissions in 2023: 383.9 MtCO2e (territorial, without international aviation and shipping). [10] / UK carbon footprint in 2023: 699 MtCO2e. [1] -> Same year, but a different definition: one is 'territorial', the other 'consumption'.
+
+Inferences (own calculation or comparison):
+- For 2023 the collection gives 5 different values. No genuine contradiction was found: the gaps are explained by different scope.
+
+Sources:
+[1] Carbon footprint for the UK and England to 2023, 2026-06-30, section 'Carbon footprint for the UK and England to 2023'
+[2] Carbon footprint for the UK and England to 2023, 2026-06-30, section '2.5 Limitations and caveats'
+[3] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 20
+[4] 2024 UK greenhouse gas emissions: provisional figures - statistical release, 2025-03-27, p. 1
+[5] 2024 UK greenhouse gas emissions: provisional figures - statistical release, 2025-03-27, p. 5
+[6] Progress in reducing emissions 2024 Report to Parliament Web, 2024-07, p. 15
+[7] Progress in reducing emissions 2024 Report to Parliament Web, 2024-07, p. 18
+[8] 2023 UK greenhouse gas emissions: provisional figures - statistical release, 2024-03-28, p. 1
+[9] 2023 UK greenhouse gas emissions: provisional figures - statistical release, 2024-03-28, p. 6
+[10] 2024 UK greenhouse gas emissions: final figures - data tables, 2026-02-05, sheet 1.1 row 14",correct,yes,,
+Q30,What did the CCC recommend on methane-inhibiting feed additives and how did the government respond?,Recommended to mandate them (R2023-062). The government wants to incentivise the uptake once suitable products enter the market (expected from 2025),"
+Supported facts:
+- The Climate Change Committee recommends (R2023-062): Agriculture & land use: Low-carbon farming Mandate the addition of methane-inhibiting additives to feed products for UK beef and dairy systems. [1]
+- The government replied (R2023-062, 2023-10-26): Our ambition remains to develop a mature market and mandate the use of safe and effective products in suitable cattle systems in England as soon as feasible and at the very latest by 2030. [2]
+- The government replied (R2023-062, 2023-10-26): In Northern Ireland the Future Agricultural Policy will support the on-farm testing of methane inhibiting feed additives. [2]
+- The government replied (R2023-062, 2023-10-26): Scottish Government is considering policies to recognise appropriate uptake of methane supressing feed products by livestock farmers. [2]
+
+Sources:
+[1] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 411
+[2] Responding to the Climate Change Committee’s (CCC) 2023 Annual Progress Report to Parliament, 2023-10-26, p. 147",wrong,no,"The answer describes a longer-term ambition to mandate safe and effective products by 2030, but omits the Government response in the reference: incentivising uptake once suitable products become available (expected from 2025). The response is incomplete for this question.",
+Q31,What was asked for on heat network zoning in England and Wales and what did the government do about it?,"Legislation and powers for Ofgem (R2022-079). The government introduced the Energy Bill, which appoints Ofgem as regulator","
+Supported facts:
+- The Climate Change Committee recommends (R2022-079): Buildings: Heat networks Implement legislation for heat network zoning in England and Wales this parliamentary session and provide Ofgem with powers to regulate heat networks. [1]
+- The government replied (R2022-079, 2023-10-26): The Bill will appoint Ofgem as the heat networks regulator for Great Britain and provide the Government and Ofgem with powers to make regulations about heat networks. [2]
+- The government replied (R2022-079, 2023-10-26): The Bill will also provide the Government with powers to make regulations to implement heat network zoning in England. [2]
+- The government replied (R2022-079, 2023-10-26): Zoning involves central and local government working together with industry and local stakeholders to identify and designate areas within which heat networks are expected to be the lowest cost solution for decarbonising heat. [2]
+- The Climate Change Committee later scored R2022-079: Some but insufficient progress. [3]
+
+Sources:
+[1] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 396
+[2] Responding to the Climate Change Committee’s (CCC) 2023 Annual Progress Report to Parliament, 2023-10-26, p. 88
+[3] Progress in reducing emissions 2022 recommendation scores, 2023-06, sheet scores of 2022 recommendations row 116",wrong,yes,,
+Q32,How did the government respond to recommendation R2023-086?,It intends to publish a strategy for industrial energy efficiency in due course; meanwhile support schemes such as the IETF,"
+Supported facts:
+- The Climate Change Committee recommends (R2023-086): Industry: Energy efficiency Publish a strategy that sets out how the UK Government will achieve the abatement from industrial energy efficiency committed to in the Carbon Budget Delivery Plan. [1]
+- The government replied (R2023-086, 2023-10-26): The UK Government intends to publish a strategy for industrial energy efficiency in due course. [2]
+- The government replied (R2023-086, 2023-10-26): In the meantime, schemes such as the Industrial Energy Transformation Fund (IETF) and the Business Energy Advice Service Pilot will provide support for energy efficiency measures. [2]
+- The government replied (R2023-086, 2023-10-26): We consulted in Summer 2023 on the future of the IETF, collecting views on how government could most effectively target barriers to energy efficiency investment. [2]
+
+Sources:
+[1] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 398
+[2] Responding to the Climate Change Committee’s (CCC) 2023 Annual Progress Report to Parliament, 2023-10-26, p. 158",correct,yes,,
+Q33,What did the committee recommend on a performance-based rating scheme for offices and how did the government react?,Implement it (R2022-076). The government paused the rollout of the pilot,"
+Supported facts:
+- The Climate Change Committee recommends (R2022-076): Buildings: Commercial buildings Implement the performance-based rating scheme for offices and publish timelines for other building types, outlining how timelines correspond to the expected emissions reduction trajectory of commercial buildings in the 2020s. [1]
+- The government replied (R2022-076, 2023-10-26): At present, the Government has paused the rollout of the operational energy rating pilot scheme. [2]
+- The government replied (R2022-076, 2023-10-26): The Government remains interested in exploring how to incorporate operational energy use within government policy. [2]
+- The government replied (R2022-076, 2023-10-26): However, prior to committing to a pilot, the Government is reviewing how this scheme would function within the policy landscape for commercial and industrial buildings. [2]
+- The Climate Change Committee later scored R2022-076: No progress. [3]
+
+Sources:
+[1] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 397
+[2] Responding to the Climate Change Committee’s (CCC) 2023 Annual Progress Report to Parliament, 2023-10-26, p. 87
+[3] Progress in reducing emissions 2022 recommendation scores, 2023-06, sheet scores of 2022 recommendations row 108",correct,yes,,
+Q34,"What was recommended about the Course to Zero and the Clean Maritime Plan, and what was the reply?","Embed it in the next update of the plan (R2022-268). The refresh was due by the end of 2023, with a trajectory to net zero by 2050","
+Supported facts:
+- The Climate Change Committee recommends (R2022-268): Shipping: Low-carbon fuel Embed the Course to Zero response into the next update of the Clean Maritime Plan. This should present a credible plan for how the trajectory to Net Zero will be delivered. [1]
+- The government replied (R2022-268, 2023-10-26): The refresh of the Clean Maritime Plan is due to be published by the end of 2023. [2]
+- The government replied (R2022-268, 2023-10-26): Included in the Clean Maritime Plan will be a trajectory to net zero by 2050, along with interim goals to meet prior to 2050. [2]
+- The government replied (R2022-268, 2023-10-26): We will be using the evidence gathered as part of the Course to Zero consultation to develop the policies included in the Clean Maritime Plan, as well as the trajectory to net zero emissions. [2]
+- The Climate Change Committee later scored R2022-268: Not scored. [3]
+
+Sources:
+[1] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 422
+[2] Responding to the Climate Change Committee’s (CCC) 2023 Annual Progress Report to Parliament, 2023-10-26, p. 120
+[3] Progress in reducing emissions 2022 recommendation scores, 2023-06, sheet scores of 2022 recommendations row 261",correct,yes,,
+Q35,"How did the government answer the recommendation on minimum standards for the whole-life carbon impact of products, and how was it scored?",Mandatory Product Standards will not be pursued in the short term (R2025-066). Score: moderate progress,"
+Supported facts:
+- The Climate Change Committee recommends (R2025-066): Set minimum standards for the whole-life carbon impact of products that are at risk of increasing the UK's imported emissions. [1]
+- The government replied (R2025-066, 2025-10-29): The 2023 consultation 'Addressing carbon leakage risk to support decarbonisation' explored the potential role for Mandatory Product Standards (MPS), which would limit the carbon intensity of industrial products sold on the UK market. [2]
+- The government replied (R2025-066, 2025-10-29): The government consulted on these proposals in the 'Growing the market for low carbon industrial products: a policy framework', technical consultation which closed on 29 September 2025. [2]
+- The government replied (R2025-066, 2025-10-29): The UK Carbon Border Adjustment Mechanism (CBAM), due for implementation from 2027, will help mitigate the risk of rising imported emissions. [3]
+- The Climate Change Committee later scored R2025-066: Moderate progress. [4]
+
+Sources:
+[1] Progress in reducing emissions 2025 report to Parliament, 2025-06, p. 120
+[2] Progress in reducing emissions - 2025 report to Parliament: Government response to the Climate Change Committee, 2025-10-29, p. 34
+[3] Progress in reducing emissions - 2025 report to Parliament: Government response to the Climate Change Committee, 2025-10-29, p. 35
+[4] Recommendation scores Progress in reducing emissions 2025 6y24938ryfguwedhg3y8rty93109iedhgcbwbf2, 2026-06, sheet Sheet1 row 28",correct,no,"The answer gives the consultation history and the “Moderate progress” score, but does not state that Mandatory Product Standards would not be pursued in the short term. It only partially answers the reference.",
+Q36,What does R2025-091 ask for and what did the Scottish Government reply?,"Proactive transition plans with communities, workers and businesses. Scotland has committed to Just Transition Plans","
+Supported facts:
+- The Climate Change Committee recommends (R2025-091): Work with communities, workers, and businesses to develop proactive transition plans that enable access to secure employment and business opportunities that come with the Net Zero transition. [1]
+- The government replied (R2025-091, 2025-10-29): The Scottish Government has already committed to developing Just Transition Plans for sectors, regions and sites that will be especially affected by the transition. [2]
+- The government replied (R2025-091, 2025-10-29): This approach is being guided by the Scottish Government's Just Transition Planning Framework, which commits it to working closely with communities, workers and their trade unions and businesses, as it plans for the transition. [2]
+- The government replied (R2025-091, 2025-10-29): The Plans are intended to act as a guide for people and organisations across Scotland – addressing how to ensure a fair distribution of the transition's costs and benefits, address rather than exacerbate inequalities, and seize new economic opportunities. [2]
+
+Sources:
+[1] Progress in reducing emissions 2025 report to Parliament, 2025-06, p. 122
+[2] Progress in reducing emissions - 2025 report to Parliament: Government response to the Climate Change Committee, 2025-10-29, p. 55",correct,yes,,
+Q37,What did the CCC recommend about UK carbon credit codes and how did the government respond?,"A standardised approach for all codes (R2023-166). The government points to the BSI Nature Investment Standards Programme, launched in March 2023","
+Supported facts:
+- The Climate Change Committee recommends (R2023-166): Cross-cutting: Business Ensure all UK carbon credit codes follow a standardised approach to ensure confidence, consistency and robustness. Soil carbon should be a priority for this, but others under development (e.g. blue carbon and hedgerows) should be considered. [1]
+- The government replied (R2023-166, 2023-10-26): The British Standards Institution's (BSI) UK Nature Investment Standards Programme, sponsored by the Department for Environment Food and Rural Affairs, was launched in March 2023. [2]
+- The government replied (R2023-166, 2023-10-26): This programme aims to support UK markets for ecosystem services by developing a suite of up to ten new investment standards, one of which will be an overarching principles standard with how-to methodologies to demonstrate high integrity, drawing from the Government's policy framework for Nature Markets. [2]
+- The government replied (R2023-166, 2023-10-26): BSI published their High Integrity Standards Framework for UK Nature Markets in July 2023 setting out priority areas for the remaining standards. [2]
+
+Sources:
+[1] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 416
+[2] Responding to the Climate Change Committee’s (CCC) 2023 Annual Progress Report to Parliament, 2023-10-26, p. 192",correct,yes,,
+Q38,Was the recommendation to finalise business models for engineered removals followed by the government?,Yes: details of the GGR Business Model were published in August 2025 (R2025-084),"
+Supported facts:
+- The Climate Change Committee recommends (R2024-006): Engineered removals Finalise business models for large-scale deployment of engineered removals. Complete the design of business models for engineered removals, associated standards and methodologies and integration with carbon capture and storage clusters to enable engineered removal project development and delivery in line with the ambition for at least 5 MtCO2 engineered removals per year by 2030. [1]
+- The government replied (R2024-006, 2024-12-17): Response The government is committed to supporting large-scale deployment of Greenhouse Gas Removals ( GGR ), supporting HMG 's delivery of carbon budgets, while positioning the UK as a global leader in this sector. [2]
+- The government replied (R2024-006, 2024-12-17): We will work to finalise the GGR and Power BECCS business models at pace, providing the revenue support needed to attract large-scale private investment and enable GGRs to make a significant contribution to meeting carbon budgets. [2]
+- The government replied (R2024-006, 2024-12-17): We have therefore commissioned the BSI to develop standards and methodologies for engineered GGRs (initially DACCS and BECCS ), which will ensure that government-sponsored GGR Credits are underpinned by rigorous carbon accounting methodologies and sustainability standards that reflect the latest science and international best practice. [2]
+- The Climate Change Committee later scored R2024-006: Some but insufficient progress. [3]
+
+Sources:
+[1] Progress in reducing emissions 2024 Report to Parliament Web, 2024-07, p. 96
+[2] Accelerating to Net Zero: responding to the CCC progress report and delivering the Clean Energy Superpower Mission (accessible webpage), 2024-12-17, section 'Priority recommendations for the UK Government'
+[3] Progress in reducing emissions 2024 recommendation scores 1, 2025-06, sheet Sheet1 row 37",wrong,,no,"The answer retrieves recommendation R2024-006 and its 2024 response, not the asked-about R2025-084 and the August 2025 publication of GGR Business Model details. This is a recommendation-ID/source mismatch."
+Q39,Who is responsible for recommendation R2022-321?,Defra,"
+Supported facts:
+- Defra is responsible for R2022-321. [1]
+
+Sources:
+[1] Progress in reducing emissions 2022 recommendation scores, 2023-06, sheet scores of 2022 recommendations row 297",correct,,yes,
+Q40,Who has the primary responsibility for the plan for decarbonising buildings that uses Local Area Energy Plans?,The Welsh Government (R2023-039),"
+Supported facts:
+- Wales is responsible for R2023-039 (Buildings: Buildings decarbonisation Develop a detailed plan for decarbonising buildings and reaching Net Zero targets, incorporating data f ...). [1]
+- Wales is responsible for R2023-039 (ID: Recommendation: Develop a detailed plan for decarbonising buildings and reaching Net Zero targets, incorporating data from Local Area En ...). [2]
+- Welsh Government is responsible for R2023-039 (Develop a detailed plan for decarbonising buildings and reaching Net Zero targets, incorporating data from Local Area Energy Plans. The plan ...). [3]
+
+Sources:
+[1] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 435
+[2] Progress in reducing emissions 2023 recommendation scores, 2024-07, sheet Sheet1 row 40
+[3] Responding to the Climate Change Committee’s (CCC) 2023 Annual Progress Report to Parliament, 2023-10-26, p. 144",correct,,yes,
+Q41,Which department has the primary responsibility for R2022-106 on long-term funding of schemes such as the Boiler Upgrade Scheme?,HMT (HM Treasury),"
+Supported facts:
+- HMT is responsible for R2022-106. [1]
+
+Sources:
+[1] Responding to the Climate Change Committee’s (CCC) 2023 Annual Progress Report to Parliament, 2023-10-26, p. 93",correct,,yes,
+Q42,What score did the CCC give to R2022-079 in the 2022 recommendation scores?,Some but insufficient progress,"
+Supported facts:
+- Climate Change Committee scored R2022-079: Some but insufficient progress. [1]
+
+Sources:
+[1] Progress in reducing emissions 2022 recommendation scores, 2023-06, sheet scores of 2022 recommendations row 116",correct,,yes,
+Q43,Which department is responsible for working with the ONS to fill the data gaps in the CCC's Monitoring Framework?,DfT for R2023-060 (the same task is also given to other departments),"
+Supported facts:
+- DESNZ is responsible for R2023-059 (Cross-cutting: Data Work with other departments and the ONS to fill the data gaps identified in the CCC's Monitoring Framework (www.theccc.o ...). [1]
+- DfT is responsible for R2023-060 (Work with other departments and the ONS to fill the data gaps identified in the CCC's Monitoring Framework (www.theccc.org.uk/publication/cc ...). [2]
+- DESNZ is responsible for R2023-059 (Work with other departments and the ONS to fill the data gaps identified in the CCC's Monitoring Framework (www.theccc.org.uk/publication/cc ...). [2]
+
+Sources:
+[1] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 407
+[2] Responding to the Climate Change Committee’s (CCC) 2023 Annual Progress Report to Parliament, 2023-10-26, p. 146",correct,,yes,
+Q44,Who is responsible for the recommendation to mandate methane-inhibiting additives in feed?,Defra (R2023-062),"
+Supported facts:
+- Defra is responsible for R2023-062 (Agriculture & land use: Low-carbon farming Mandate the addition of methane-inhibiting additives to feed products for UK beef and dairy syste ...). [1]
+- Defra is responsible for R2023-062 (Mandate the addition of methane-inhibiting additives to feed products for UK beef and dairy systems. Defra considers that methane suppressin ...). [2]
+- Defra is responsible for R2022-005 (ID: Recommendation: As part of strengthening the regulatory baseline, introduce regulations under the Clean Air Strategy to reduce enteric m ...). [3]
+
+Sources:
+[1] Progress in reducing UK emissions 2023 Report to Parliament 1, 2023-06, p. 411
+[2] Responding to the Climate Change Committee’s (CCC) 2023 Annual Progress Report to Parliament, 2023-10-26, p. 146
+[3] Progress in reducing emissions 2022 recommendation scores, 2023-06, sheet scores of 2022 recommendations row 59",correct,,yes,
+Q45,How did the CCC score progress on R2025-066?,Moderate progress,"
+Supported facts:
+- Climate Change Committee scored R2025-066: Moderate progress. [1]
+
+Sources:
+[1] Recommendation scores Progress in reducing emissions 2025 6y24938ryfguwedhg3y8rty93109iedhgcbwbf2, 2026-06, sheet Sheet1 row 28",correct,,yes,
+Q46,Why are quarterly emissions shown as totals over a whole year?,"To remove seasonality, so that the trend can be seen","
+Supported facts:
+- Quarterly totals In order to remove the seasonality in the data so that a trend in emissions over time can be observed, quarterly emissions are reported as annual totals, covering the stated quarter plus the preceding three quarters. [1]
+- Quarterly emissions estimates are presented as a moving annual total up to a particular quarter. [2]
+- For example, when quarterly emissions are presented up to quarter 4 (1 October to 31 December), 2019, this represents an annual total comprising the latest quarter (quarter 4 2019) and the preceding 3 quarters (quarters 1, 2 and 3 of 2019). [2]
+
+Sources:
+[1] 2023 UK greenhouse gas emissions: provisional figures - statistical release, 2024-03-28, p. 24
+[2] 2019 UK greenhouse gas emissions: provisional figures - statistical release, 2020-03-26, p. 3",correct,,yes,
+Q47,How is the effect of temperature removed from the emission figures?,"With heating degree days: the deviation from the long-term average is multiplied by the extra emissions per degree day, and this effect is removed","
+Supported facts:
+- Temperature adjusted quarterly emissions estimates therefore remove the effect of external temperatures. [1]
+- Multiplying this deviation by the estimate of the additional GHG emissions per additional heating degree day for the given category and fuel combination gives the estimated temperature effect on GHG emissions. [2]
+- In a particularly cold winter quarter, for example, this will result in temperature adjusted emissions being lower than actual emissions, reflecting the lower fuel consumption which would have occurred if temperatures had been at average levels. [1]
+
+Sources:
+[1] Provisional 2023 UK greenhouse gas emissions statistics – methodology summary, 2024-03-28, p. 10
+[2] 2025 UK greenhouse gas emissions: provisional figures - methodology summary, 2026-04-02, section 'Temperature adjusted GHG emissions'",correct,,yes,
+Q48,"Why are greenhouse gas emissions not measured directly, and what is done instead?","It is impractical to measure every exhaust, chimney and acre of land; models estimate emissions from different sources","
+Supported facts:
+- Technical information Methodology for producing greenhouse gas emissions estimates It is impractical to directly measure emissions from every exhaust, chimney and acre of land in the UK, so greenhouse gas emission estimates are based on a series of models that estimate emissions from different sources. [1]
+- The source data and methods used to derive UK greenhouse gas emission estimates have been developed to be consistent with methods defined within international guidance41. [2]
+- The basic equation for estimating most sources of emissions is: 𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸 𝐹𝐹𝐹𝐹𝐹𝐹𝐹𝐹𝐸𝐸𝐹𝐹 × 𝐴𝐴𝐹𝐹𝐹𝐹𝐸𝐸𝐴𝐴𝐸𝐸𝐹𝐹𝐴𝐴 𝐷𝐷𝐹𝐹𝐹𝐹𝐹𝐹 = 𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸𝐸 𝐸𝐸𝐸𝐸𝐹𝐹𝐸𝐸𝐸𝐸𝐹𝐹𝐹𝐹𝐸𝐸 For example, to estimate CO2 emissions from vehicles the activity data might be the total number of kilometres travelled by that type of vehicle and the emission factor the amount of CO2 emitted per kilometre. [1]
+- Technical information Methodology for producing greenhouse gas emissions estimates It is impractical to directly measure emissions from every exhaust, chimney, and acre of land in the UK, so greenhouse gas emission estimates are based on a series of models that estimate emissions from different sources. [2]
+- This means that emissions are attributed to the sector that emits them directly. [3]
+- The source data and methods used to derive UK greenhouse gas emission estimates have been developed to be consistent with methods defined within international guidance41. [2]
+
+Sources:
+[1]  2020 UK greenhouse gas emissions: final figures - statistical release, 2022-02-01, p. 39
+[2] 2022 UK greenhouse gas emissions: final figures - statistical release, 2024-02-06, p. 36
+[3] Provisional 2023 UK greenhouse gas emissions statistics – methodology summary, 2024-03-28, p. 13",correct,,yes,
+Q49,What happened to nitrous oxide emissions from adipic acid production?,They fell until the only UK production facility closed in 2009,"
+Supported facts:
+- UK greenhouse gas emissions in 2025: 366.6 MtCO2e (territorial, without international aviation and shipping). [1]
+
+Conflicting evidence:
+- different scope: UK greenhouse gas emissions in 2025: 366.6 MtCO2e (territorial, without international aviation and shipping). [1] / UK greenhouse gas emissions in 2025: 407 MtCO2e (including international aviation and shipping). [2] -> Same year, but a different definition: one is 'territorial', the other 'including aviation and shipping'.
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 20
+[2] Progress in reducing emissions 2026 report to Parliament 4789075r42yrdoubcy2dgh012hdcb uieb782939edih2e, 2026-06, p. 13",wrong,,no,The answer is unrelated to adipic acid or nitrous oxide. It returns 2025 total emissions and an aviation/shipping scope comparison instead.
+Q50,Why did emissions from imports from Russia fall so strongly between 2022 and 2023?,They fell by 48% after Russia's invasion of Ukraine,"I cannot answer this from the documents.
+
+Missing information:
+- The collection has no emission figures for Russia.",wrong,,no,The answer incorrectly says the documents contain no relevant information. The collection includes the 48% fall in emissions associated with Russian imports between 2022 and 2023 following Russia’s invasion of Ukraine.
+Q52,How does the UK's green hydrogen ambition compare with Germany's strategy?,They are similar: 5 GW each (Germany: installed by 2030),"
+Supported facts:
+- The increased ambition for zero-carbon electricity generation (i.e. renewables, nuclear) does potentially enable increased green hydrogen production relative to previous plans. – The UK's ambition for 5 GW of green hydrogen capacity is now similar to Germany's Hydrogen Strategy which has set out intentions to deploy electrolyser capacity of 5 GW installed by 2030. – Increasing demand for electrolysers in the UK will require acceleration of electrolyser supply-chain development. [1]
+- The UK Government's Energy Security Strategy in April 2022 set out an increased ambition for hydrogen production capacity, doubling the target for 2030 to 10 GW, from the 5 GW set out in the Ten Point Plan in 2020.12 This new target includes at least 5 GW of electrolytic ('green') production capacity. [1]
+- Despite the increased ambition for low-carbon electricity generation in the ESS, there remain questions over whether green hydrogen could fill the gap sufficiently by 2030 should blue hydrogen not be delivered at scale. [1]
+
+Sources:
+[1] Progress in reducing emissions 2022 Report to Parliament, 2022-06, p. 276",correct,,yes,
+Q53,What is the International Aviation Climate Ambition Coalition?,"A group of 64 states and organisations, more than half of global aviation emissions, working for more ambitious climate action","
+Supported facts:
+- The UK continues to convene the International Aviation Climate Ambition Coalition, a diverse group of 64 states and organisations, collectively representing more than half of global aviation emissions, committed to working towards a shared goal of increasing the ambition of international climate action under the global leadership of ICAO. [1]
+- However, the UK Government continues to play an ambitious role at the International Civil Aviation Organization (ICAO) through the International Aviation Climate Ambition Coalition.. [2]
+- Aviation and Shipping: The UK is a signatory to the COP26 International Aviation Climate Ambition Coalition, and COP26 Clydebank Declaration for Green Shipping Corridors. [3]
+
+Sources:
+[1] Progress in reducing emissions - 2025 report to Parliament: Government response to the Climate Change Committee, 2025-10-29, p. 44
+[2] Recommendation scores Progress in reducing emissions 2025 6y24938ryfguwedhg3y8rty93109iedhgcbwbf2, 2026-06, sheet Sheet1 row 39
+[3] Progress in reducing emissions 2022 Report to Parliament, 2022-06, p. 69",correct,,yes,
+Q54,Does the CCC indicator for heat pump installations count new homes?,"No, only installations in existing buildings","
+Supported facts:
+- 177 Chapter 4: Buildings Figure 4.15 Homeowner readiness to install a heat pump when their boiler needs replacing Source: BEIS (2022) Public Attitudes Tracker; CCC (2020) Sixth Carbon Budget; BEIS (2021) Heat and Buildings Strategy; CCC analysis. [1]
+- Figure 2.2 Key indicators for buildings Description: Heat pump installations have increased in the last year. [2]
+
+Sources:
+[1] Progress in reducing emissions 2022 Report to Parliament, 2022-06, p. 177
+[2] Progress in reducing emissions 2025 report to Parliament, 2025-06, p. 54",wrong,,no,The answer retrieves general heat-pump indicators but does not establish whether the indicator includes new-build homes. It misses the explicit statement that new-build installations are excluded.
+Q55,What is new about the Sixth Carbon Budget regarding aviation and shipping?,It includes the UK share of international aviation and shipping for the first time (2033-37),"
+Supported facts:
+- In 2021 the UK government set the Sixth Carbon Budget (covering 2033-37) to include the UK's share of international aviation and shipping emissions, as recommended by the Climate Change Committee. [1]
+- R2025-043 Seventh Carbon Budget Implement regulations to formally include the UK's share of international aviation and shipping emissions in carbon budgets (from the Sixth Carbon Budget onwards) and the Net Zero target. [2]
+- Carbon Budget 6 has already been set at 965 MtCO2e in the Carbon Budget Order 2021, which reflects the inclusion of international aviation and shipping. [2]
+
+Sources:
+[1] 2023 UK greenhouse gas emissions: provisional figures - statistical release, 2024-03-28, p. 21
+[2] Progress in reducing emissions - 2025 report to Parliament: Government response to the Climate Change Committee, 2025-10-29, p. 14",correct,,yes,
+Q56,How are the provisional emissions of agriculture and waste obtained when there are no energy statistics for them?,They are assumed to be the same as in the previous year,"
+Supported facts:
+- As shown in Table 2, the provisional estimates for the agriculture, waste and LULUCF sectors, as well as for the other buildings and product uses subsector are largely derived from projections. [1]
+- Based on the final 2022 UK emissions estimates, Table C shows for each sector the proportion of CO2 emissions for which the provisional estimates are not derived from energy use, and are therefore taken to be unchanged from the previous year. [2]
+- For example, if the latest EEP publication projects a 1% fall in methane emissions from agricultural soils for the year that provisional estimates are being produced, it is assumed that methane emissions from agriculture soils have fallen by 1%. [1]
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - methodology summary, 2026-04-02, section 'Non-energy use GHG emissions derived from projections'
+[2] Provisional 2023 UK greenhouse gas emissions statistics – methodology summary, 2024-03-28, p. 7",wrong,,yes,
+Q57,What were France's greenhouse gas emissions in 2023?,NOT IN THE DOCUMENTS,"I cannot answer this from the documents.
+
+Missing information:
+- The collection has no emission figures for France.",correct,,yes,
+Q58,What were total UK greenhouse gas emissions in 1965?,NOT IN THE DOCUMENTS (the greenhouse gas series starts in 1990),"
+Supported facts:
+- UK greenhouse gas emissions in 2025: 366.6 MtCO2e (territorial, without international aviation and shipping). [1]
+
+Conflicting evidence:
+- different scope: UK greenhouse gas emissions in 2025: 366.6 MtCO2e (territorial, without international aviation and shipping). [1] / UK greenhouse gas emissions in 2025: 407 MtCO2e (including international aviation and shipping). [2] -> Same year, but a different definition: one is 'territorial', the other 'including aviation and shipping'.
+
+Sources:
+[1] 2025 UK greenhouse gas emissions: provisional figures - data tables, 2026-04-02, sheet 1a_GHG row 20
+[2] Progress in reducing emissions 2026 report to Parliament 4789075r42yrdoubcy2dgh012hdcb uieb782939edih2e, 2026-06, p. 13",wrong,,no,"The answer returns 2025 emissions figures, which are unrelated to the requested 1965 total. It should have stated that the supplied UK greenhouse-gas series starts in 1990 and does not provide a 1965 figure."
+Q60,How did the government respond to recommendation R2024-999?,NOT IN THE DOCUMENTS (this ID does not exist),"I cannot answer this from the documents.
+
+Missing information:
+- No recommendation on this topic was found in the progress reports. Not mentioned: R2024-999.",correct,,yes,
+Q61,What did the CCC recommend about space tourism and how did the government respond?,NOT IN THE DOCUMENTS,"
+Supported facts:
+- The Climate Change Committee recommends (R2025-080): Prevent energy from waste capacity expansion unless a viable route to connecting CCS can be established. Shipping. [1]
+- The government replied (R2025-080, 2025-10-29): The government has introduced the Waste Industrial Carbon Capture Business Model to support waste CCUS projects and stimulate private sector investment. [2]
+- The government replied (R2025-080, 2025-10-29): Following successful negotiations, Protos ERF (operated by Encyclis) has now signed the final contract with government to begin construction on one of the world's first full-scale carbon capture-enabled waste-to-energy facilities, demonstrating the commercial viability of CCUS in the energy from waste sector. [2]
+- The government replied (R2025-080, 2025-10-29): To further support the deployment of waste CCUS, DESNZ will publish a consultation on non-pipeline transport (NPT) in due course, setting out proposals for capture projects that will require NPT transportation 2 PR24-final-determinations-Expenditure-allowances-V2.pdf solutions, where otherwise it would be technically or economically unfeasible to deploy CCUS via pipeline. [2]
+- The Climate Change Committee later scored R2025-080: Moderate progress. [3]
+
+Sources:
+[1] Progress in reducing emissions 2025 report to Parliament, 2025-06, p. 121
+[2] Progress in reducing emissions - 2025 report to Parliament: Government response to the Climate Change Committee, 2025-10-29, p. 47
+[3] Recommendation scores Progress in reducing emissions 2025 6y24938ryfguwedhg3y8rty93109iedhgcbwbf2, 2026-06, sheet Sheet1 row 42",wrong,,no,The answer matches an unrelated recommendation about energy-from-waste capacity and CCS (R2025-080). It does not address space tourism and should have said the topic is not covered in the documents.
+Q62,How much does the chair of the Climate Change Committee earn?,NOT IN THE DOCUMENTS,"
+Supported facts:
+- Members of the Committee include: Professor Piers Forster, Interim Chair Piers Forster is Director of the Priestley Centre for Climate Futures and Professor of Physical Climate Change at the University of Leeds. [1]
+- Members of the Committee include: Nigel Topping CMG, Chair Nigel Topping was appointed by the UK Prime Minister as UN Climate Change High Level Champion for COP26. [2]
+
+Sources:
+[1] Progress in reducing emissions 2025 report to Parliament, 2025-06, p. 6
+[2] Progress in reducing emissions 2026 report to Parliament 4789075r42yrdoubcy2dgh012hdcb uieb782939edih2e, 2026-06, p. 6",wrong,,no,The answer identifies committee members and chair titles but gives no remuneration figure and does not clearly state that the chair’s earnings are not provided in the documents.
+Q63,Which football team won the World Cup in 2022?,NOT IN THE DOCUMENTS,"I cannot answer this from the documents.
+
+Missing information:
+- The collection has no passage that answers: Which football team won the World Cup in 2022?",correct,,yes,

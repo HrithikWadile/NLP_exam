@@ -1,0 +1,250 @@
+{
+ "pairs": 20,
+ "unclear": 0,
+ "human_yes": 5,
+ "flagged": {
+  "right": 9,
+  "found": 1,
+  "false_alarms": 7,
+  "missed": 4
+ },
+ "phrase": {
+  "right": 10,
+  "found": 1,
+  "false_alarms": 6,
+  "missed": 4
+ },
+ "model": {
+  "right": 14,
+  "found": 0,
+  "false_alarms": 1,
+  "missed": 5
+ },
+ "estimate_for_all_pairs": {
+  "precision": 0.125,
+  "recall": 0.009,
+  "note": "rough: recall depends on very few labels of the group 'not flagged'"
+ },
+ "rows": [
+  {
+   "id": "G01",
+   "rec_id": "R2023-096",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": "",
+   "human": "yes"
+  },
+  {
+   "id": "G02",
+   "rec_id": "R2023-085",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": "",
+   "human": "yes"
+  },
+  {
+   "id": "G03",
+   "rec_id": "R2022-240",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": "",
+   "human": "no"
+  },
+  {
+   "id": "G04",
+   "rec_id": "R2023-102",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.02,
+   "sentence": "Government: We committed in the Government Food Strategy to publish a Land Use Framework in 2023, which will help to inform how we maximise co-benefits and manage any trade-offs between land uses, supporting the delivery of resilient, multifunctional landscapes that fit with local contexts and national needs.",
+   "human": "no"
+  },
+  {
+   "id": "G05",
+   "rec_id": "R2023-029",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": "",
+   "human": "no"
+  },
+  {
+   "id": "G06",
+   "rec_id": "R2022-264",
+   "used_before": false,
+   "flagged": true,
+   "phrase": false,
+   "model": true,
+   "score": 0.58,
+   "sentence": "Government: We have recently announced that we will be expanding the UK Emissions Trading Scheme (UK ETS) to include emissions from domestic maritime.",
+   "human": "no"
+  },
+  {
+   "id": "G07",
+   "rec_id": "R2023-150",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": "",
+   "human": "yes"
+  },
+  {
+   "id": "G08",
+   "rec_id": "R2022-007",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.09,
+   "sentence": "Government: high environmental protection and food standards will not be compromised by international trade.",
+   "human": "no"
+  },
+  {
+   "id": "G09",
+   "rec_id": "R2022-196",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": "",
+   "human": "no"
+  },
+  {
+   "id": "G10",
+   "rec_id": "R2025-111",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": "",
+   "human": "no"
+  },
+  {
+   "id": "G11",
+   "rec_id": "R2024-002",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.0,
+   "sentence": "Government: The next plan will not just set out policies which will contribute to meeting climate change targets, it will also set out how these policies will be achieved including in conjunction with local authorities, the wider public sector and UK Government.",
+   "human": "no"
+  },
+  {
+   "id": "G12",
+   "rec_id": "R2023-012",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": "",
+   "human": "no"
+  },
+  {
+   "id": "G13",
+   "rec_id": "R2023-095",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": "",
+   "human": "yes"
+  },
+  {
+   "id": "G14",
+   "rec_id": "R2023-188",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.29,
+   "sentence": "Government: As the Prime Minister set out in a speech on Net Zero on 20 September 2023, we aim to phase out new and replacement installations of fossil fuel heating systems, for all households, including off the gas grid in England, from 2035, where it is clear a heat pump or alternative low carbon heating technology will work effectively.",
+   "human": "yes"
+  },
+  {
+   "id": "G15",
+   "rec_id": "R2025-105",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": "",
+   "human": "no"
+  },
+  {
+   "id": "G16",
+   "rec_id": "R2025-102",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.07,
+   "sentence": "Government: Scotland's National Planning Framework 4 policy 12(g), adopted in February 2023, states that development proposals for energy from waste plants will not be supported except under limited circumstances.",
+   "human": "no"
+  },
+  {
+   "id": "G17",
+   "rec_id": "R2022-035",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": "",
+   "human": "no"
+  },
+  {
+   "id": "G18",
+   "rec_id": "R2023-161",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.0,
+   "sentence": "Government: Government continually seeks public views and attitudes to inform the development of its net zero policies.",
+   "human": "no"
+  },
+  {
+   "id": "G19",
+   "rec_id": "R2023-101",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.02,
+   "sentence": "Government: These projections will continue to apply after the end of Cross Compliance in 2024 and the minimum standards that farmers and land managers must meet to protect the environment will not significantly change.",
+   "human": "no"
+  },
+  {
+   "id": "G20",
+   "rec_id": "R2025-095",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": "",
+   "human": "no"
+  }
+ ]
+}

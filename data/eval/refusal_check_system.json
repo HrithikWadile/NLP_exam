@@ -1,0 +1,4035 @@
+{
+ "sizes": {
+  "flagged": 8,
+  "not flagged": 316
+ },
+ "decisions_for_all_pairs": [
+  {
+   "rec_id": "R2022-003",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-004",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-006",
+   "used_before": true,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.0,
+   "sentence": "Government: Department of Agriculture, Environment and Rural Affairs of Northern Ireland continues to commission research into low carbon farming practices, including behavioural, innovation and productivity measures."
+  },
+  {
+   "rec_id": "R2022-007",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.09,
+   "sentence": "Government: high environmental protection and food standards will not be compromised by international trade."
+  },
+  {
+   "rec_id": "R2022-010",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-012",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-013",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-021",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-023",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-027",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-028",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-029",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-030",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-031",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-032",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-035",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-036",
+   "used_before": true,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.09,
+   "sentence": "Government: As the Prime Minister set out in his speech on net zero on 20 September, this government does not intend to tell people to not eat meat or dairy, but instead supports consumers to have a healthy balanced diet as depicted by the Eatwell Guide."
+  },
+  {
+   "rec_id": "R2022-037",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-039",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-043",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-044",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-045",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-046",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-048",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-049",
+   "used_before": true,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.01,
+   "sentence": "Government: We do not believe that low volume flights were undertaken simply to retain slots during this time."
+  },
+  {
+   "rec_id": "R2022-050",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-051",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-053",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-054",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-056",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-057",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-058",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-063",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-065",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-066",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-069",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-070",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-072",
+   "used_before": true,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.09,
+   "sentence": "Government: As the Prime Minister set out in a speech on net zero on 20 September, we aim to phase out new and replacement installations of fossil fuel heating systems, for all households, including off the gas grid in England, from 2035, where it is clear a heat pump or alternative low carbon heating technology will work effectively."
+  },
+  {
+   "rec_id": "R2022-073",
+   "used_before": true,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.22,
+   "sentence": "Government: The Prime Minister announced in his speech on 20 September 2023 that the Government will not be requiring landlords to improve the energy efficiency of their property to higher standards than those currently required by legislation."
+  },
+  {
+   "rec_id": "R2022-074",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-075",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-076",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-077",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-078",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-079",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-080",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-081",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-082",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-087",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-092",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-093",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-094",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-095",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-096",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-106",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-107",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-108",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-112",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-113",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-114",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-115",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-116",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-118",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-119",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-128",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-130",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-132",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-139",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-140",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-143",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-144",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-157",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-168",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-173",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-176",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-196",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-199",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-200",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-206",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-207",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-209",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-210",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-211",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-212",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-213",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-214",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-215",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-216",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-221",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-222",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-227",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-229",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-230",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-235",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-236",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-237",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-240",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-241",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-244",
+   "used_before": true,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.06,
+   "sentence": "Government: The Government do not agree that the design of the Climate Change Agreements scheme causes a distortive disincentive against electrification of sites within the UK Emissions Trading Scheme (UK ETS)."
+  },
+  {
+   "rec_id": "R2022-246",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-247",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-249",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-250",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-251",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-252",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-253",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-254",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-256",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-261",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-262",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-263",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-264",
+   "used_before": false,
+   "flagged": true,
+   "phrase": false,
+   "model": true,
+   "score": 0.58,
+   "sentence": "Government: We have recently announced that we will be expanding the UK Emissions Trading Scheme (UK ETS) to include emissions from domestic maritime."
+  },
+  {
+   "rec_id": "R2022-265",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-266",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-267",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-268",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-270",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-271",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-272",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-275",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-277",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-279",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-282",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-283",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-286",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-290",
+   "used_before": true,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.09,
+   "sentence": "Government: We do not believe that pilot schemes are necessary at this stage, as alternate zero emission vehicles such as e-cargo bikes are already commercially available and are starting to be taken up by industry."
+  },
+  {
+   "rec_id": "R2022-292",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-295",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-301",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-302",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-304",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-305",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-307",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-308",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-310",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-311",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-312",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-313",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-314",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-315",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-319",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-320",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-321",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-322",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-323",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-327",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-329",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-332",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-336",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-338",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-348",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-356",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-358",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-376",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-383",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-384",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-388",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-400",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-402",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-403",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-406",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2022-410",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-004",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-005",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-012",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-018",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-020",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-027",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-029",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-034",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-037",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-039",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-040",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-041",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-054",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-056",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-058",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-059",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-060",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-061",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-062",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-063",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-065",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-067",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-068",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-070",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-073",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-074",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-076",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-077",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-078",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-079",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-080",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-081",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-082",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-083",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-084",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-085",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-086",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-087",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-088",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-089",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-090",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-091",
+   "used_before": true,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.02,
+   "sentence": "Government: Given the early stage of development of Track-2 and the uncertainties regarding its full scope, as well the need to retain commercial confidence of detail it does possess, it is highly probable that Track 2 will not be able to satisfy the recommendation put forward as well."
+  },
+  {
+   "rec_id": "R2023-092",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-093",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-094",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-095",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-096",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-097",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-098",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-099",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-100",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-101",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.02,
+   "sentence": "Government: These projections will continue to apply after the end of Cross Compliance in 2024 and the minimum standards that farmers and land managers must meet to protect the environment will not significantly change."
+  },
+  {
+   "rec_id": "R2023-102",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.02,
+   "sentence": "Government: We committed in the Government Food Strategy to publish a Land Use Framework in 2023, which will help to inform how we maximise co-benefits and manage any trade-offs between land uses, supporting the delivery of resilient, multifunctional landscapes that fit with local contexts and national needs."
+  },
+  {
+   "rec_id": "R2023-103",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-104",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-106",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-107",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-108",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-109",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-110",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-111",
+   "used_before": true,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.42,
+   "sentence": "Government: Beyond this, there are no plans to appoint a climate envoy."
+  },
+  {
+   "rec_id": "R2023-112",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-113",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-114",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-115",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-116",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-117",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-118",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-119",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-120",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-121",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-124",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-125",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-126",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-127",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-128",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-129",
+   "used_before": true,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.01,
+   "sentence": "Government: However, we do not believe a wider minister-led infrastructure delivery group is necessary at this time."
+  },
+  {
+   "rec_id": "R2023-130",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-131",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-132",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-133",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-134",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-135",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-136",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-138",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-139",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-140",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-141",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-142",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-143",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-144",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-145",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-146",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-147",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-148",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-149",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-150",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-151",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-152",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-153",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-154",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-155",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-157",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-158",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-160",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-161",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.0,
+   "sentence": "Government: Government continually seeks public views and attitudes to inform the development of its net zero policies."
+  },
+  {
+   "rec_id": "R2023-162",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-163",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-164",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-165",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-166",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-167",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-168",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-169",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-170",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-171",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-172",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-173",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-174",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-175",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-176",
+   "used_before": true,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.01,
+   "sentence": "Government: However, we do not believe a wider minister-led infrastructure delivery group is necessary at this time."
+  },
+  {
+   "rec_id": "R2023-177",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-178",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-179",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-180",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-181",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-182",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-183",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-184",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-185",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-186",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-187",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-188",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.29,
+   "sentence": "Government: As the Prime Minister set out in a speech on Net Zero on 20 September 2023, we aim to phase out new and replacement installations of fossil fuel heating systems, for all households, including off the gas grid in England, from 2035, where it is clear a heat pump or alternative low carbon heating technology will work effectively."
+  },
+  {
+   "rec_id": "R2023-189",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-190",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-191",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-192",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-193",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-194",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-195",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2023-332",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-001",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-002",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.0,
+   "sentence": "Government: The next plan will not just set out policies which will contribute to meeting climate change targets, it will also set out how these policies will be achieved including in conjunction with local authorities, the wider public sector and UK Government."
+  },
+  {
+   "rec_id": "R2024-003",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-004",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-005",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-006",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-007",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-008",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-009",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-010",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-012",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-013",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-014",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-015",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-016",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-017",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-018",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-019",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-020",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-022",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-023",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-024",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-025",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-026",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-027",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-028",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-029",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-030",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-031",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2024-032",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-042",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-043",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-044",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-045",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-046",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-047",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-048",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-049",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-050",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-051",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-052",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-053",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-054",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-055",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-056",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-057",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-058",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-059",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-060",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-061",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-062",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-063",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-064",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-065",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-066",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-067",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-068",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-069",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-070",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-071",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-072",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-073",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-074",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-075",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-076",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-077",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-078",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-079",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-080",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-081",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-082",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-083",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-084",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-085",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-086",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-087",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-088",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-089",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-090",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-091",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-092",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-093",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-094",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-095",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-096",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-097",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-098",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-100",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-101",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-102",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.07,
+   "sentence": "Government: Scotland's National Planning Framework 4 policy 12(g), adopted in February 2023, states that development proposals for energy from waste plants will not be supported except under limited circumstances."
+  },
+  {
+   "rec_id": "R2025-103",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-104",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-105",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-106",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-107",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-108",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-109",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-110",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-111",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-112",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-113",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-114",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-115",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-116",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-117",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-119",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-120",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-121",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-122",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-123",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-124",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-125",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-126",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-127",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-128",
+   "used_before": true,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.0,
+   "sentence": "Government: The Northern Ireland Executive's Department for Infrastructure continues to invest in improvements to active travel infrastructure through the implementation of delivery plans."
+  },
+  {
+   "rec_id": "R2025-129",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-130",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-132",
+   "used_before": true,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-133",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-134",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-135",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "rec_id": "R2025-136",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  }
+ ],
+ "rows": [
+  {
+   "id": "G01",
+   "rec_id": "R2023-096",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "id": "G02",
+   "rec_id": "R2023-085",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "id": "G03",
+   "rec_id": "R2022-240",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "id": "G04",
+   "rec_id": "R2023-102",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.02,
+   "sentence": "Government: We committed in the Government Food Strategy to publish a Land Use Framework in 2023, which will help to inform how we maximise co-benefits and manage any trade-offs between land uses, supporting the delivery of resilient, multifunctional landscapes that fit with local contexts and national needs."
+  },
+  {
+   "id": "G05",
+   "rec_id": "R2023-029",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "id": "G06",
+   "rec_id": "R2022-264",
+   "used_before": false,
+   "flagged": true,
+   "phrase": false,
+   "model": true,
+   "score": 0.58,
+   "sentence": "Government: We have recently announced that we will be expanding the UK Emissions Trading Scheme (UK ETS) to include emissions from domestic maritime."
+  },
+  {
+   "id": "G07",
+   "rec_id": "R2023-150",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "id": "G08",
+   "rec_id": "R2022-007",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.09,
+   "sentence": "Government: high environmental protection and food standards will not be compromised by international trade."
+  },
+  {
+   "id": "G09",
+   "rec_id": "R2022-196",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "id": "G10",
+   "rec_id": "R2025-111",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "id": "G11",
+   "rec_id": "R2024-002",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.0,
+   "sentence": "Government: The next plan will not just set out policies which will contribute to meeting climate change targets, it will also set out how these policies will be achieved including in conjunction with local authorities, the wider public sector and UK Government."
+  },
+  {
+   "id": "G12",
+   "rec_id": "R2023-012",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "id": "G13",
+   "rec_id": "R2023-095",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "id": "G14",
+   "rec_id": "R2023-188",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.29,
+   "sentence": "Government: As the Prime Minister set out in a speech on Net Zero on 20 September 2023, we aim to phase out new and replacement installations of fossil fuel heating systems, for all households, including off the gas grid in England, from 2035, where it is clear a heat pump or alternative low carbon heating technology will work effectively."
+  },
+  {
+   "id": "G15",
+   "rec_id": "R2025-105",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "id": "G16",
+   "rec_id": "R2025-102",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.07,
+   "sentence": "Government: Scotland's National Planning Framework 4 policy 12(g), adopted in February 2023, states that development proposals for energy from waste plants will not be supported except under limited circumstances."
+  },
+  {
+   "id": "G17",
+   "rec_id": "R2022-035",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  },
+  {
+   "id": "G18",
+   "rec_id": "R2023-161",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.0,
+   "sentence": "Government: Government continually seeks public views and attitudes to inform the development of its net zero policies."
+  },
+  {
+   "id": "G19",
+   "rec_id": "R2023-101",
+   "used_before": false,
+   "flagged": true,
+   "phrase": true,
+   "model": false,
+   "score": 0.02,
+   "sentence": "Government: These projections will continue to apply after the end of Cross Compliance in 2024 and the minimum standards that farmers and land managers must meet to protect the environment will not significantly change."
+  },
+  {
+   "id": "G20",
+   "rec_id": "R2025-095",
+   "used_before": false,
+   "flagged": false,
+   "phrase": false,
+   "model": false,
+   "score": null,
+   "sentence": ""
+  }
+ ]
+}

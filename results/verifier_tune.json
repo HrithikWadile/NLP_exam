@@ -1,0 +1,97 @@
+{
+ "claims": 27,
+ "accept everything": {
+  "correct_claims_accepted": 1.0,
+  "false_claims_stopped": 0.0,
+  "unstated_claims_stopped": 0.0,
+  "f1_supported": 0.5,
+  "macro_f1_three_way": 0.167
+ },
+ "word overlap": {
+  "correct_claims_accepted": 0.889,
+  "false_claims_stopped": 0.0,
+  "unstated_claims_stopped": 0.556,
+  "f1_supported": 0.533,
+  "macro_f1_three_way": 0.4
+ },
+ "numbers only": {
+  "correct_claims_accepted": 1.0,
+  "false_claims_stopped": 0.222,
+  "unstated_claims_stopped": 0.222,
+  "f1_supported": 0.562,
+  "macro_f1_three_way": 0.29
+ },
+ "ready-made NLI + numbers": {
+  "correct_claims_accepted": 0.444,
+  "false_claims_stopped": 0.889,
+  "unstated_claims_stopped": 1.0,
+  "f1_supported": 0.571,
+  "macro_f1_three_way": 0.722
+ },
+ "fine-tuned NLI without numbers (ablation)": {
+  "correct_claims_accepted": 0.889,
+  "false_claims_stopped": 0.889,
+  "unstated_claims_stopped": 0.889,
+  "f1_supported": 0.842,
+  "macro_f1_three_way": 0.811
+ },
+ "fine-tuned NLI + numbers (our verifier)": {
+  "correct_claims_accepted": 0.889,
+  "false_claims_stopped": 0.889,
+  "unstated_claims_stopped": 0.889,
+  "f1_supported": 0.842,
+  "macro_f1_three_way": 0.811
+ },
+ "errors": [
+  {
+   "id": "V05",
+   "claim": "Energy supply has been the sector with the highest emissions since 2016.",
+   "label": "contradicted",
+   "planted": "entity",
+   "got": "supported",
+   "reasons": [
+    "model: supports 0.99, refutes 0.04"
+   ]
+  },
+  {
+   "id": "V06",
+   "claim": "Transport emissions were higher in 2021 than in 1990.",
+   "label": "not_stated",
+   "planted": "",
+   "got": "supported",
+   "reasons": [
+    "model: supports 0.83, refutes 0.30"
+   ]
+  },
+  {
+   "id": "V08",
+   "claim": "The UK reports these estimates to the UNFCCC every five years.",
+   "label": "contradicted",
+   "planted": "number",
+   "got": "not_stated",
+   "reasons": [
+    "model: supports 0.02, refutes 0.01"
+   ]
+  },
+  {
+   "id": "V16",
+   "claim": "Four of the seven gases covered are grouped under the name F gases.",
+   "label": "supported",
+   "planted": "",
+   "got": "contradicted",
+   "reasons": [
+    "model: supports 0.55, refutes 0.76"
+   ]
+  },
+  {
+   "id": "V23",
+   "claim": "The Advisory Group on Business was convened by HM Treasury.",
+   "label": "contradicted",
+   "planted": "entity",
+   "got": "not_stated",
+   "reasons": [
+    "model: supports 0.03, refutes 0.21"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "claims": 57,
+ "accept everything": {
+  "correct_claims_accepted": 1.0,
+  "false_claims_stopped": 0.0,
+  "unstated_claims_stopped": 0.0,
+  "f1_supported": 0.5,
+  "macro_f1_three_way": 0.167
+ },
+ "word overlap": {
+  "correct_claims_accepted": 0.842,
+  "false_claims_stopped": 0.0,
+  "unstated_claims_stopped": 0.632,
+  "f1_supported": 0.525,
+  "macro_f1_three_way": 0.41
+ },
+ "numbers only": {
+  "correct_claims_accepted": 1.0,
+  "false_claims_stopped": 0.263,
+  "unstated_claims_stopped": 0.316,
+  "f1_supported": 0.585,
+  "macro_f1_three_way": 0.328
+ },
+ "ready-made NLI + numbers": {
+  "correct_claims_accepted": 0.842,
+  "false_claims_stopped": 0.789,
+  "unstated_claims_stopped": 1.0,
+  "f1_supported": 0.821,
+  "macro_f1_three_way": 0.805
+ },
+ "fine-tuned NLI without numbers (ablation)": {
+  "correct_claims_accepted": 0.895,
+  "false_claims_stopped": 0.632,
+  "unstated_claims_stopped": 0.895,
+  "f1_supported": 0.756,
+  "macro_f1_three_way": 0.752
+ },
+ "fine-tuned NLI + numbers (our verifier)": {
+  "correct_claims_accepted": 0.895,
+  "false_claims_stopped": 0.789,
+  "unstated_claims_stopped": 0.947,
+  "f1_supported": 0.829,
+  "macro_f1_three_way": 0.765
+ },
+ "errors": [
+  {
+   "id": "V29",
+   "claim": "Measured on a territorial basis, the UK produces roughly 10% of the world's emissions.",
+   "label": "contradicted",
+   "planted": "number",
+   "got": "not_stated",
+   "reasons": [
+    "not in the passage: 10",
+    "model: supports 0.16, refutes 0.45"
+   ]
+  },
+  {
+   "id": "V36",
+   "claim": "Emissions from public buildings rose in the first quarter of 2021.",
+   "label": "not_stated",
+   "planted": "",
+   "got": "contradicted",
+   "reasons": [
+    "model: supports 0.06, refutes 0.93"
+   ]
+  },
+  {
+   "id": "V37",
+   "claim": "Every new edition recalculates the whole series back to 1990 with one method.",
+   "label": "supported",
+   "planted": "",
+   "got": "not_stated",
+   "reasons": [
+    "model: supports 0.02, refutes 0.38"
+   ]
+  },
+  {
+   "id": "V39",
+   "claim": "The method changes made this year increased the estimated emissions.",
+   "label": "not_stated",
+   "planted": "",
+   "got": "contradicted",
+   "reasons": [
+    "model: supports 0.03, refutes 0.91"
+   ]
+  },
+  {
+   "id": "V46",
+   "claim": "Drax will be supported to run at a load factor of no more than 27%.",
+   "label": "supported",
+   "planted": "",
+   "got": "contradicted",
+   "reasons": [
+    "model: supports 0.12, refutes 0.87"
+   ]
+  },
+  {
+   "id": "V53",
+   "claim": "The consultation on the National Planning Policy Framework was launched in July 2023.",
+   "label": "contradicted",
+   "planted": "year",
+   "got": "not_stated",
+   "reasons": [
+    "not in the passage: 2023",
+    "model: supports 0.90, refutes 0.22"
+   ]
+  },
+  {
+   "id": "V56",
+   "claim": "Sales of new petrol and diesel vehicles will end by 2040.",
+   "label": "contradicted",
+   "planted": "year",
+   "got": "not_stated",
+   "reasons": [
+    "not in the passage: 2040",
+    "model: supports 0.56, refutes 0.39"
+   ]
+  },
+  {
+   "id": "V62",
+   "claim": "HMT has the primary responsibility for reforming the Transport Appraisal Guidance.",
+   "label": "contradicted",
+   "planted": "entity",
+   "got": "supported",
+   "reasons": [
+    "model: supports 0.99, refutes 0.01"
+   ]
+  },
+  {
+   "id": "V65",
+   "claim": "Forest land is the largest source of carbon dioxide emissions and cropland is the main sink.",
+   "label": "contradicted",
+   "planted": "entity",
+   "got": "supported",
+   "reasons": [
+    "model: supports 0.99, refutes 0.02"
+   ]
+  },
+  {
+   "id": "V74",
+   "claim": "Global investment in clean energy technologies in 2024 was around $1 trillion.",
+   "label": "contradicted",
+   "planted": "number",
+   "got": "not_stated",
+   "reasons": [
+    "not in the passage: 1",
+    "model: supports 0.91, refutes 0.08"
+   ]
+  },
+  {
+   "id": "V80",
+   "claim": "The 21% fall in traffic happened between 2007 and 2010.",
+   "label": "contradicted",
+   "planted": "year",
+   "got": "supported",
+   "reasons": [
+    "model: supports 0.90, refutes 0.14"
+   ]
+  },
+  {
+   "id": "V81",
+   "claim": "Electric cars were the main reason for lower road transport emissions in 2023.",
+   "label": "not_stated",
+   "planted": "",
+   "got": "supported",
+   "reasons": [
+    "model: supports 0.74, refutes 0.28"
+   ]
+  },
+  {
+   "id": "V83",
+   "claim": "The estimates include emissions embedded in goods imported into the UK.",
+   "label": "contradicted",
+   "planted": "negation",
+   "got": "supported",
+   "reasons": [
+    "model: supports 0.97, refutes 0.03"
+   ]
+  }
+ ]
+}

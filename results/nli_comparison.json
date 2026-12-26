@@ -1,0 +1,36 @@
+{
+ "test_pairs": 277,
+ "independent_abstracts": 149,
+ "nli_distilbert_seed0": {
+  "macro_f1": 0.5533,
+  "gap_to_tfidf": 0.0404,
+  "interval_95": [
+   -0.0516,
+   0.1299
+  ]
+ },
+ "nli_transfer_seed0": {
+  "macro_f1": 0.6442,
+  "gap_to_tfidf": 0.1313,
+  "interval_95": [
+   0.0446,
+   0.2153
+  ]
+ },
+ "nli_transfer_seed1": {
+  "macro_f1": 0.6623,
+  "gap_to_tfidf": 0.1494,
+  "interval_95": [
+   0.0564,
+   0.2402
+  ]
+ },
+ "nli_transfer_seed2": {
+  "macro_f1": 0.645,
+  "gap_to_tfidf": 0.1321,
+  "interval_95": [
+   0.043,
+   0.2177
+  ]
+ }
+}

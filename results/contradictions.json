@@ -1,0 +1,121 @@
+{
+ "pairs": 13,
+ "with rules": {
+  "correct": 5,
+  "texts": 2,
+  "numbers": 3,
+  "false_alarms": 0
+ },
+ "NLI alone": {
+  "correct": 2,
+  "texts": 2,
+  "numbers": 0,
+  "false_alarms": 1
+ },
+ "rows": [
+  {
+   "id": "C01",
+   "topic": "Climate Change Agreements and electrification",
+   "human": "genuine",
+   "with rules": "no_conflict_found",
+   "NLI alone": "no_conflict_found",
+   "refutes": 0.007
+  },
+  {
+   "id": "C02",
+   "topic": "UK global climate leadership",
+   "human": "genuine",
+   "with rules": "no_conflict_found",
+   "NLI alone": "no_conflict_found",
+   "refutes": 0.196
+  },
+  {
+   "id": "C03",
+   "topic": "Will the UK meet its future targets?",
+   "human": "not_contradiction",
+   "with rules": "no_conflict_found",
+   "NLI alone": "no_conflict_found",
+   "refutes": 0.464
+  },
+  {
+   "id": "C04",
+   "topic": "Airport expansion",
+   "human": "genuine",
+   "with rules": "no_conflict_found",
+   "NLI alone": "no_conflict_found",
+   "refutes": 0.084
+  },
+  {
+   "id": "C05",
+   "topic": "New oil and gas fields",
+   "human": "genuine",
+   "with rules": "no_conflict_found",
+   "NLI alone": "no_conflict_found",
+   "refutes": 0.04
+  },
+  {
+   "id": "C06",
+   "topic": "Minister-led infrastructure delivery group",
+   "human": "genuine",
+   "with rules": "no_conflict_found",
+   "NLI alone": "no_conflict_found",
+   "refutes": 0.2
+  },
+  {
+   "id": "C07",
+   "topic": "Urban freight pilot schemes",
+   "human": "genuine",
+   "with rules": "no_conflict_found",
+   "NLI alone": "no_conflict_found",
+   "refutes": 0.121
+  },
+  {
+   "id": "C08",
+   "topic": "Climate envoy",
+   "human": "genuine",
+   "with rules": "genuine",
+   "NLI alone": "genuine",
+   "refutes": 0.98
+  },
+  {
+   "id": "C09",
+   "topic": "Eating less meat",
+   "human": "genuine",
+   "with rules": "no_conflict_found",
+   "NLI alone": "no_conflict_found",
+   "refutes": 0.048
+  },
+  {
+   "id": "N01",
+   "topic": "UK total emissions 2021",
+   "human": "revision",
+   "with rules": "revision",
+   "NLI alone": "agree",
+   "refutes": 0.019
+  },
+  {
+   "id": "N02",
+   "topic": "UK total emissions 2022",
+   "human": "revision",
+   "with rules": "revision",
+   "NLI alone": "agree",
+   "refutes": 0.248
+  },
+  {
+   "id": "N03",
+   "topic": "UK emissions 2025",
+   "human": "different_scope",
+   "with rules": "fact not found",
+   "NLI alone": "genuine",
+   "refutes": 0.706
+  },
+  {
+   "id": "N04",
+   "topic": "UK total emissions, two years",
+   "human": "different_period",
+   "with rules": "different_period",
+   "NLI alone": "no_conflict_found",
+   "refutes": 0.186
+  }
+ ]
+}

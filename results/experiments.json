@@ -1,0 +1,1246 @@
+{
+ "retrieval_depth": [
+  {
+   "k": 1,
+   "words_to_read": 160,
+   "auto": {
+    "tuning": {
+     "mrr": 0.75,
+     "hit": 0.75
+    },
+    "automatic": {
+     "mrr": 0.375,
+     "hit": 0.375
+    },
+    "ms": 66
+   },
+   "hybrid": {
+    "tuning": {
+     "mrr": 0.292,
+     "hit": 0.292
+    },
+    "automatic": {
+     "mrr": 0.433,
+     "hit": 0.433
+    },
+    "ms": 36
+   }
+  },
+  {
+   "k": 3,
+   "words_to_read": 480,
+   "auto": {
+    "tuning": {
+     "mrr": 0.819,
+     "hit": 0.917
+    },
+    "automatic": {
+     "mrr": 0.487,
+     "hit": 0.642
+    },
+    "ms": 67
+   },
+   "hybrid": {
+    "tuning": {
+     "mrr": 0.396,
+     "hit": 0.542
+    },
+    "automatic": {
+     "mrr": 0.54,
+     "hit": 0.692
+    },
+    "ms": 49
+   }
+  },
+  {
+   "k": 5,
+   "words_to_read": 800,
+   "auto": {
+    "tuning": {
+     "mrr": 0.819,
+     "hit": 0.917
+    },
+    "automatic": {
+     "mrr": 0.509,
+     "hit": 0.733
+    },
+    "ms": 79
+   },
+   "hybrid": {
+    "tuning": {
+     "mrr": 0.442,
+     "hit": 0.75
+    },
+    "automatic": {
+     "mrr": 0.564,
+     "hit": 0.792
+    },
+    "ms": 43
+   }
+  },
+  {
+   "k": 8,
+   "words_to_read": 1280,
+   "auto": {
+    "tuning": {
+     "mrr": 0.825,
+     "hit": 0.958
+    },
+    "automatic": {
+     "mrr": 0.515,
+     "hit": 0.775
+    },
+    "ms": 78
+   },
+   "hybrid": {
+    "tuning": {
+     "mrr": 0.461,
+     "hit": 0.875
+    },
+    "automatic": {
+     "mrr": 0.569,
+     "hit": 0.825
+    },
+    "ms": 48
+   }
+  },
+  {
+   "k": 12,
+   "words_to_read": 1920,
+   "auto": {
+    "tuning": {
+     "mrr": 0.825,
+     "hit": 0.958
+    },
+    "automatic": {
+     "mrr": 0.523,
+     "hit": 0.858
+    },
+    "ms": 78
+   },
+   "hybrid": {
+    "tuning": {
+     "mrr": 0.461,
+     "hit": 0.875
+    },
+    "automatic": {
+     "mrr": 0.576,
+     "hit": 0.892
+    },
+    "ms": 48
+   }
+  },
+  {
+   "k": 20,
+   "words_to_read": 3200,
+   "auto": {
+    "tuning": {
+     "mrr": 0.825,
+     "hit": 0.958
+    },
+    "automatic": {
+     "mrr": 0.528,
+     "hit": 0.933
+    },
+    "ms": 83
+   },
+   "hybrid": {
+    "tuning": {
+     "mrr": 0.461,
+     "hit": 0.875
+    },
+    "automatic": {
+     "mrr": 0.581,
+     "hit": 0.975
+    },
+    "ms": 51
+   }
+  }
+ ],
+ "exact_vs_approximate": [
+  {
+   "index": "exact (numpy)",
+   "vectors": 8726,
+   "build_s": 0,
+   "ms": 1.5,
+   "recall_at_8": 1.0,
+   "recall_at_50": 1.0
+  },
+  {
+   "index": "HNSW M=16 ef=10",
+   "vectors": 8726,
+   "build_s": 1.6,
+   "ms": 0.882,
+   "recall_at_8": 0.6832,
+   "recall_at_50": 0.8638
+  },
+  {
+   "index": "HNSW M=16 ef=50",
+   "vectors": 8726,
+   "build_s": 1.4,
+   "ms": 0.863,
+   "recall_at_8": 0.9141,
+   "recall_at_50": 0.8554
+  },
+  {
+   "index": "HNSW M=16 ef=100",
+   "vectors": 8726,
+   "build_s": 1.4,
+   "ms": 1.2,
+   "recall_at_8": 0.9644,
+   "recall_at_50": 0.9374
+  },
+  {
+   "index": "HNSW M=16 ef=200",
+   "vectors": 8726,
+   "build_s": 1.4,
+   "ms": 1.307,
+   "recall_at_8": 0.9861,
+   "recall_at_50": 0.9778
+  },
+  {
+   "index": "HNSW M=32 ef=100",
+   "vectors": 8726,
+   "build_s": 1.4,
+   "ms": 1.146,
+   "recall_at_8": 0.9609,
+   "recall_at_50": 0.9404
+  }
+ ],
+ "answer_model": [
+  {
+   "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+   "parameters": 134515008,
+   "passages": 3,
+   "tokens_in": 728,
+   "seconds": 7.4,
+   "key_word": 0.833,
+   "sentences": 21,
+   "sentences_supported": 0.762,
+   "key_word_after_check": 0.833,
+   "key_word_in_passages": 1.0,
+   "answers": [
+    {
+     "question": "Why did UK greenhouse gas emissions fall in 2023?",
+     "answer": "The UK greenhouse gas emissions fell in 2023 due to a reduction in gas demand from the electricity supply and buildings and product uses sectors.",
+     "seconds": 5.6,
+     "tokens_in": 782,
+     "tokens_out": 31,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why did transport emissions fall in the first quarter of 2021?",
+     "answer": "The passage states that transport emissions fell in the first quarter of 2021 due to the fall in residential carbon dioxide emissions in Q1, as well as the increase in the use of road transport.",
+     "seconds": 7.9,
+     "tokens_in": 913,
+     "tokens_out": 43,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Which sector has had the highest emissions since 2016?",
+     "answer": "The transport sector has had the highest emissions since 2016.",
+     "seconds": 4.3,
+     "tokens_in": 741,
+     "tokens_out": 16,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the main source of emissions in the residential sector?",
+     "answer": "The main source of emissions in the residential sector is the use of natural gas for heating and cooking.",
+     "seconds": 4.1,
+     "tokens_in": 693,
+     "tokens_out": 21,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What does it mean that emissions are measured on a territorial basis?",
+     "answer": "The answer to this question is:\n\nIt means that emissions are measured on a \"territorial\" basis, which means that they are measured within the UK's borders. This is because the UK's greenhouse gas emissions are not included in the UK's total emissions, but rather are measured on a \"territorial\" basis, which means that they are measured within the UK's borders.",
+     "seconds": 8.9,
+     "tokens_in": 651,
+     "tokens_out": 81,
+     "key_word": true,
+     "sentences": 2,
+     "supported": 2,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why can the emissions time series of different editions not be compared directly?",
+     "answer": "The emissions time series of different editions cannot be compared directly because the emissions time series is based on a single consistent data series going back to 1990. This means that the emissions time series is not a single, continuous time series, but rather a series of time series that are not independent of each other.\n\nThe emissions time series is based on a single year, which is the last year of the data series. This means that the emissions time series is not a single, continuous time series, but rather a series of time series",
+     "seconds": 11.9,
+     "tokens_in": 738,
+     "tokens_out": 110,
+     "key_word": true,
+     "sentences": 3,
+     "supported": 2,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What does the ZEV mandate do?",
+     "answer": "The ZEV mandate is a policy aimed at reducing emissions from the production and use of electric vehicles (EVs). It aims to provide a framework for manufacturers to meet their emissions targets and drive the growth of the EV market. The mandate is set to be implemented from 2024, and it will provide a roadmap for manufacturers to meet their emissions targets. The mandate will also provide a mechanism for companies to meet their emissions targets, and it will help to ensure that the growth of the EV market is sustainable and equitable.",
+     "seconds": 11.0,
+     "tokens_in": 684,
+     "tokens_out": 107,
+     "key_word": true,
+     "sentences": 3,
+     "supported": 3,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the new maximum load factor for Drax?",
+     "answer": "The new maximum load factor for Drax is 27%.",
+     "seconds": 3.3,
+     "tokens_in": 585,
+     "tokens_out": 14,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the purpose of the Onshore Wind Industry Taskforce?",
+     "answer": "The purpose of the Onshore Wind Industry Taskforce is to provide a platform for the Onshore Wind Industry Taskforce to discuss and agree policy interventions to address the challenges of onshore wind deployment.",
+     "seconds": 6.3,
+     "tokens_in": 724,
+     "tokens_out": 40,
+     "key_word": false,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": false,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why were road transport emissions lower in 2023 although traffic increased?",
+     "answer": "The reason why road transport emissions were lower in 2023 despite increased traffic was due to the fact that the overall volume of traffic on the roads had decreased, which was largely due to the reduction in diesel use. This reduction in diesel consumption was largely driven by the COVID-19 pandemic, which had a significant impact on the UK's diesel industry. As a result, the volume of diesel vehicles on the roads decreased, which in turn reduced the amount of emissions from diesel cars. This reduction in diesel use was largely offset by an increase",
+     "seconds": 13.3,
+     "tokens_in": 910,
+     "tokens_out": 110,
+     "key_word": true,
+     "sentences": 3,
+     "supported": 2,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Which gases are called F gases?",
+     "answer": "The F-gases included in this table are:\n\n1. Carbon dioxide (CO2)\n2. Methane (CH4)\n3. Nitrous oxide (N2O)\n4. Sulphur hexafluoride (SF6)\n5. Nitrogen trifluoride (NF3)",
+     "seconds": 6.9,
+     "tokens_in": 503,
+     "tokens_out": 66,
+     "key_word": false,
+     "sentences": 3,
+     "supported": 0,
+     "key_word_after_check": false,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the largest sink of carbon dioxide in land use?",
+     "answer": "The largest sink of carbon dioxide in land use is the forest land.",
+     "seconds": 5.2,
+     "tokens_in": 818,
+     "tokens_out": 15,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    }
+   ]
+  },
+  {
+   "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+   "parameters": 361821120,
+   "passages": 3,
+   "tokens_in": 728,
+   "seconds": 13.4,
+   "key_word": 0.833,
+   "sentences": 16,
+   "sentences_supported": 0.875,
+   "key_word_after_check": 0.75,
+   "key_word_in_passages": 1.0,
+   "answers": [
+    {
+     "question": "Why did UK greenhouse gas emissions fall in 2023?",
+     "answer": "The UK greenhouse gas emissions fell in 2023 due to a decrease in gas demand from the electricity supply and buildings and product uses sectors.",
+     "seconds": 10.8,
+     "tokens_in": 782,
+     "tokens_out": 31,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why did transport emissions fall in the first quarter of 2021?",
+     "answer": "The transport emissions fell in the first quarter of 2021 due to the fall in the use of road transport.",
+     "seconds": 12.3,
+     "tokens_in": 913,
+     "tokens_out": 26,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Which sector has had the highest emissions since 2016?",
+     "answer": "The sector with the highest emissions since 2016 is the transport sector.",
+     "seconds": 9.3,
+     "tokens_in": 741,
+     "tokens_out": 18,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the main source of emissions in the residential sector?",
+     "answer": "The main source of emissions in the residential sector is the use of natural gas for heating and cooking.",
+     "seconds": 9.2,
+     "tokens_in": 693,
+     "tokens_out": 21,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What does it mean that emissions are measured on a territorial basis?",
+     "answer": "It means that emissions are counted based on where they are produced or originate from, rather than where they are emitted or consumed. In other words, it's about the location of the emissions, rather than the location of the source or the location of the consumption.",
+     "seconds": 13.8,
+     "tokens_in": 651,
+     "tokens_out": 53,
+     "key_word": false,
+     "sentences": 2,
+     "supported": 2,
+     "key_word_after_check": false,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why can the emissions time series of different editions not be compared directly?",
+     "answer": "The emissions time series of different editions cannot be directly compared directly because the latest inventory represents a single consistent data series going back to 1990, and this allows year-on-year comparisons to be made. Estimates of carbon dioxide emissions between 1970 and 1989 are also published in these statistics, but these no longer get updated each year and do not include estimates of some of the emission sources included in the data from 1990 onwards as earlier data are not available.",
+     "seconds": 23.0,
+     "tokens_in": 738,
+     "tokens_out": 106,
+     "key_word": true,
+     "sentences": 2,
+     "supported": 2,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What does the ZEV mandate do?",
+     "answer": "The ZEV mandate does not specify what the mandate does. It only mentions that it is the main mechanism to deliver both the ramp up of sales of electric cars and vans through the 2020s and the end of sales of new petrol and diesel vehicles by 2030.",
+     "seconds": 18.2,
+     "tokens_in": 684,
+     "tokens_out": 62,
+     "key_word": true,
+     "sentences": 2,
+     "supported": 0,
+     "key_word_after_check": false,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the new maximum load factor for Drax?",
+     "answer": "The new maximum load factor for Drax is 27%.",
+     "seconds": 8.3,
+     "tokens_in": 585,
+     "tokens_out": 14,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the purpose of the Onshore Wind Industry Taskforce?",
+     "answer": "The purpose of the Onshore Wind Industry Taskforce is to identify the barriers that onshore wind developers face to building projects, agree policy interventions to resolve these barriers, and set out commitments in a formal publication.",
+     "seconds": 14.5,
+     "tokens_in": 724,
+     "tokens_out": 43,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why were road transport emissions lower in 2023 although traffic increased?",
+     "answer": "Road transport emissions were lower in 2023 despite traffic increasing because of the decrease in diesel use. The COVID-19 pandemic led to a significant reduction in diesel use, which offset the increase in traffic.",
+     "seconds": 16.2,
+     "tokens_in": 910,
+     "tokens_out": 45,
+     "key_word": true,
+     "sentences": 2,
+     "supported": 2,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Which gases are called F gases?",
+     "answer": "The F-gases are hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) and nitrogen trifluoride (NF3).",
+     "seconds": 11.6,
+     "tokens_in": 503,
+     "tokens_out": 43,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the largest sink of carbon dioxide in land use?",
+     "answer": "The largest sink of carbon dioxide in land use is cropland, which is estimated to have been a net source of emissions throughout the data series.",
+     "seconds": 13.3,
+     "tokens_in": 818,
+     "tokens_out": 30,
+     "key_word": false,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": false,
+     "key_word_in_passages": true
+    }
+   ]
+  },
+  {
+   "model": "Qwen/Qwen2.5-0.5B-Instruct",
+   "parameters": 494032768,
+   "passages": 1,
+   "tokens_in": 262,
+   "seconds": 8.0,
+   "key_word": 1.0,
+   "sentences": 12,
+   "sentences_supported": 0.917,
+   "key_word_after_check": 0.917,
+   "key_word_in_passages": 1.0,
+   "answers": [
+    {
+     "question": "Why did UK greenhouse gas emissions fall in 2023?",
+     "answer": "UK greenhouse gas emissions fell in 2023 mainly due to a reduction in gas demand from the electricity supply and buildings and product uses sectors.",
+     "seconds": 9.5,
+     "tokens_in": 337,
+     "tokens_out": 31,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why did transport emissions fall in the first quarter of 2021?",
+     "answer": "The first quarter of 2021 saw a significant decrease in transport emissions, primarily driven by increased road transport usage.",
+     "seconds": 8.0,
+     "tokens_in": 301,
+     "tokens_out": 26,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 0,
+     "key_word_after_check": false,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Which sector has had the highest emissions since 2016?",
+     "answer": "Since 2016, the transport sector has had the highest emissions.",
+     "seconds": 6.3,
+     "tokens_in": 297,
+     "tokens_out": 17,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the main source of emissions in the residential sector?",
+     "answer": "The main source of emissions in the residential sector is the use of natural gas for heating and cooking.",
+     "seconds": 5.7,
+     "tokens_in": 212,
+     "tokens_out": 21,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What does it mean that emissions are measured on a territorial basis?",
+     "answer": "Emissions are measured on a territorial basis because they refer to emissions occurring within the UK's borders.",
+     "seconds": 6.5,
+     "tokens_in": 267,
+     "tokens_out": 21,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why can the emissions time series of different editions not be compared directly?",
+     "answer": "The latest inventory represents a single consistent data series going back to 1990, and this therefore allows year-on-year comparisons to be made.",
+     "seconds": 8.6,
+     "tokens_in": 280,
+     "tokens_out": 31,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What does the ZEV mandate do?",
+     "answer": "The ZEV mandate aims to accelerate the transition towards electric and hybrid vehicles by setting legally binding annual targets for sales of zero-emission cars and vans that are at least as ambitious as those projected by the trajectory models in the Transport Department's (TD) End-of-Pipe Emissions (TEPE) Model.",
+     "seconds": 13.8,
+     "tokens_in": 256,
+     "tokens_out": 63,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the new maximum load factor for Drax?",
+     "answer": "Drax will only be supported to operate at a maximum load factor of 27%.",
+     "seconds": 5.3,
+     "tokens_in": 185,
+     "tokens_out": 19,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the purpose of the Onshore Wind Industry Taskforce?",
+     "answer": "The purpose of the Onshore Wind Industry Taskforce is to identify the barriers that onshore wind developers face to building projects, agree policy interventions to resolve these barriers, and set out commitments in a formal publication.",
+     "seconds": 10.1,
+     "tokens_in": 270,
+     "tokens_out": 43,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why were road transport emissions lower in 2023 although traffic increased?",
+     "answer": "Lower petrol consumption outweighed an increase in diesel consumption.",
+     "seconds": 5.2,
+     "tokens_in": 316,
+     "tokens_out": 12,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Which gases are called F gases?",
+     "answer": "The gases mentioned as F gases are hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6), and nitrogen trifluoride (NF3).",
+     "seconds": 11.0,
+     "tokens_in": 131,
+     "tokens_out": 51,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the largest sink of carbon dioxide in land use?",
+     "answer": "The largest sink of carbon dioxide in land use is forests.",
+     "seconds": 5.9,
+     "tokens_in": 295,
+     "tokens_out": 13,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    }
+   ]
+  },
+  {
+   "model": "Qwen/Qwen2.5-0.5B-Instruct",
+   "parameters": 494032768,
+   "passages": 3,
+   "tokens_in": 719,
+   "seconds": 12.4,
+   "key_word": 1.0,
+   "sentences": 12,
+   "sentences_supported": 1.0,
+   "key_word_after_check": 1.0,
+   "key_word_in_passages": 1.0,
+   "answers": [
+    {
+     "question": "Why did UK greenhouse gas emissions fall in 2023?",
+     "answer": "UK greenhouse gas emissions fell in 2023 mainly due to a reduction in gas demand from the electricity supply and buildings and product uses sectors.",
+     "seconds": 14.3,
+     "tokens_in": 773,
+     "tokens_out": 31,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why did transport emissions fall in the first quarter of 2021?",
+     "answer": "Transport fell by 23.1% in the first quarter of 2021, mainly due to the fall in the use of road transport.",
+     "seconds": 15.1,
+     "tokens_in": 887,
+     "tokens_out": 33,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Which sector has had the highest emissions since 2016?",
+     "answer": "The transport sector has had the highest emissions since 2016.",
+     "seconds": 10.6,
+     "tokens_in": 734,
+     "tokens_out": 16,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the main source of emissions in the residential sector?",
+     "answer": "The main source of emissions in the residential sector is the use of natural gas for heating and cooking.",
+     "seconds": 10.9,
+     "tokens_in": 687,
+     "tokens_out": 21,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What does it mean that emissions are measured on a territorial basis?",
+     "answer": "Emissions are measured on a territorial basis when they refer to physical emissions produced within the UK's borders.",
+     "seconds": 10.5,
+     "tokens_in": 649,
+     "tokens_out": 22,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why can the emissions time series of different editions not be compared directly?",
+     "answer": "The latest inventory represents a single consistent data series going back to 1990, allowing year-on-year comparisons to be made.",
+     "seconds": 12.2,
+     "tokens_in": 721,
+     "tokens_out": 28,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What does the ZEV mandate do?",
+     "answer": "The ZEV mandate aims to reduce emissions by promoting the adoption of zero-emission vehicles and vans.",
+     "seconds": 10.3,
+     "tokens_in": 667,
+     "tokens_out": 21,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the new maximum load factor for Drax?",
+     "answer": "Drax will only be supported to operate at a maximum load factor of 27%.",
+     "seconds": 8.8,
+     "tokens_in": 561,
+     "tokens_out": 19,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the purpose of the Onshore Wind Industry Taskforce?",
+     "answer": "The purpose of the Onshore Wind Industry Taskforce is to identify the barriers that onshore wind developers face to building projects, agree policy interventions to resolve these barriers, and set out commitments in a formal publication.",
+     "seconds": 15.0,
+     "tokens_in": 718,
+     "tokens_out": 43,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why were road transport emissions lower in 2023 although traffic increased?",
+     "answer": "Road transport emissions were lower in 2023 despite traffic increasing due to lower diesel use and improvements in fuel efficiency of both petrol and diesel cars.",
+     "seconds": 14.2,
+     "tokens_in": 896,
+     "tokens_out": 32,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Which gases are called F gases?",
+     "answer": "The gases called F gases are carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6), and nitrogen trifluoride (NF3).",
+     "seconds": 17.1,
+     "tokens_in": 515,
+     "tokens_out": 69,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the largest sink of carbon dioxide in land use?",
+     "answer": "The largest sink of carbon dioxide in land use is forest land.",
+     "seconds": 10.3,
+     "tokens_in": 823,
+     "tokens_out": 14,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    }
+   ]
+  },
+  {
+   "model": "Qwen/Qwen2.5-0.5B-Instruct",
+   "parameters": 494032768,
+   "passages": 6,
+   "tokens_in": 1393,
+   "seconds": 20.7,
+   "key_word": 0.917,
+   "sentences": 14,
+   "sentences_supported": 0.857,
+   "key_word_after_check": 0.833,
+   "key_word_in_passages": 1.0,
+   "answers": [
+    {
+     "question": "Why did UK greenhouse gas emissions fall in 2023?",
+     "answer": "UK greenhouse gas emissions fell in 2023 mainly due to a reduction in gas demand from the electricity supply and buildings and product uses sectors.",
+     "seconds": 21.7,
+     "tokens_in": 1512,
+     "tokens_out": 31,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why did transport emissions fall in the first quarter of 2021?",
+     "answer": "Transport emissions fell in the first quarter of 2021 due to the fall in the use of road transport.",
+     "seconds": 19.5,
+     "tokens_in": 1507,
+     "tokens_out": 25,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Which sector has had the highest emissions since 2016?",
+     "answer": "The transport sector has had the highest emissions since 2016.",
+     "seconds": 17.1,
+     "tokens_in": 1436,
+     "tokens_out": 16,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the main source of emissions in the residential sector?",
+     "answer": "The main source of emissions in the residential sector is the use of natural gas for heating and cooking.",
+     "seconds": 17.7,
+     "tokens_in": 1406,
+     "tokens_out": 21,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What does it mean that emissions are measured on a territorial basis?",
+     "answer": "Emissions are measured on a territorial basis when they focus solely on emissions occurring within the UK's borders, excluding emissions from UK businesses and residents that occur abroad, including international aviation and shipping, and any emissions embedded within the supply chain of manufactured goods and services imported into the UK.",
+     "seconds": 22.3,
+     "tokens_in": 1236,
+     "tokens_out": 57,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why can the emissions time series of different editions not be compared directly?",
+     "answer": "The emissions time series of different editions cannot be directly compared because they represent different periods and may contain varying methodologies for estimating greenhouse gas emissions.",
+     "seconds": 18.7,
+     "tokens_in": 1349,
+     "tokens_out": 28,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 0,
+     "key_word_after_check": false,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What does the ZEV mandate do?",
+     "answer": "The ZEV mandate aims to accelerate the transition towards electric vehicles (EVs), particularly focusing on zero-emission vehicles (NEVs) and electric passenger vehicles (EVPs). It sets specific targets for the number of new electric vehicles (EVs) sold each year, aiming to achieve a certain percentage of new car sales being electric by 2030.",
+     "seconds": 27.7,
+     "tokens_in": 1336,
+     "tokens_out": 74,
+     "key_word": true,
+     "sentences": 2,
+     "supported": 2,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the new maximum load factor for Drax?",
+     "answer": "Drax will only be supported to operate at a maximum load factor of 27%.",
+     "seconds": 16.5,
+     "tokens_in": 1322,
+     "tokens_out": 19,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the purpose of the Onshore Wind Industry Taskforce?",
+     "answer": "The purpose of the Onshore Wind Industry Taskforce is to identify the barriers that onshore wind developers face to building projects, agree policy interventions to resolve these barriers, and set out commitments in a formal publication.",
+     "seconds": 21.2,
+     "tokens_in": 1329,
+     "tokens_out": 43,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Why were road transport emissions lower in 2023 although traffic increased?",
+     "answer": "Road transport emissions were lower in 2023 despite traffic increases due to lower diesel usage and improvements in fuel efficiency of both petrol and diesel cars.",
+     "seconds": 23.2,
+     "tokens_in": 1606,
+     "tokens_out": 32,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "Which gases are called F gases?",
+     "answer": "The gases mentioned in the passage as being called \"F gases\" include:\n\n1. Hydrofluorocarbons (HFCs)\n2. Perfluorocarbons (PFCs)\n3. Sulfur hexafluoride (SF6)\n4. Nitrogen trifluoride (NF3)",
+     "seconds": 26.3,
+     "tokens_in": 1314,
+     "tokens_out": 68,
+     "key_word": false,
+     "sentences": 2,
+     "supported": 1,
+     "key_word_after_check": false,
+     "key_word_in_passages": true
+    },
+    {
+     "question": "What is the largest sink of carbon dioxide in land use?",
+     "answer": "The largest sink of carbon dioxide in land use is forest land.",
+     "seconds": 16.0,
+     "tokens_in": 1361,
+     "tokens_out": 14,
+     "key_word": true,
+     "sentences": 1,
+     "supported": 1,
+     "key_word_after_check": true,
+     "key_word_in_passages": true
+    }
+   ]
+  }
+ ],
+ "embedding_model": [
+  {
+   "model": "sentence-transformers/all-MiniLM-L6-v2",
+   "dimensions": 384,
+   "ms_per_passage": 73.2,
+   "dense": {
+    "tuning": {
+     "mrr": 0.294,
+     "hit": 0.417
+    },
+    "automatic": {
+     "mrr": 0.294,
+     "hit": 0.483
+    },
+    "ms": 25
+   },
+   "hybrid": {
+    "tuning": {
+     "mrr": 0.461,
+     "hit": 0.875
+    },
+    "automatic": {
+     "mrr": 0.569,
+     "hit": 0.825
+    },
+    "ms": 49
+   },
+   "auto": {
+    "tuning": {
+     "mrr": 0.825,
+     "hit": 0.958
+    },
+    "automatic": {
+     "mrr": 0.515,
+     "hit": 0.775
+    },
+    "ms": 76
+   }
+  },
+  {
+   "model": "BAAI/bge-small-en-v1.5",
+   "dimensions": 384,
+   "ms_per_passage": 188.8,
+   "dense": {
+    "tuning": {
+     "mrr": 0.381,
+     "hit": 0.625
+    },
+    "automatic": {
+     "mrr": 0.413,
+     "hit": 0.583
+    },
+    "ms": 45
+   },
+   "hybrid": {
+    "tuning": {
+     "mrr": 0.464,
+     "hit": 0.833
+    },
+    "automatic": {
+     "mrr": 0.652,
+     "hit": 0.9
+    },
+    "ms": 66
+   },
+   "auto": {
+    "tuning": {
+     "mrr": 0.686,
+     "hit": 0.917
+    },
+    "automatic": {
+     "mrr": 0.593,
+     "hit": 0.817
+    },
+    "ms": 94
+   }
+  }
+ ],
+ "chunk_size": [
+  {
+   "words": 80,
+   "overlap": 1,
+   "k": 16,
+   "chunks": 15920,
+   "build_s": 1174,
+   "mb": 54.3,
+   "bm25": {
+    "tuning": {
+     "mrr": 0.489,
+     "hit": 0.75
+    },
+    "automatic": {
+     "mrr": 0.92,
+     "hit": 0.983
+    },
+    "ms": 34
+   },
+   "dense": {
+    "tuning": {
+     "mrr": 0.253,
+     "hit": 0.5
+    },
+    "automatic": {
+     "mrr": 0.345,
+     "hit": 0.675
+    },
+    "ms": 28
+   },
+   "hybrid": {
+    "tuning": {
+     "mrr": 0.455,
+     "hit": 0.917
+    },
+    "automatic": {
+     "mrr": 0.649,
+     "hit": 0.967
+    },
+    "ms": 65
+   }
+  },
+  {
+   "words": 160,
+   "overlap": 0,
+   "k": 8,
+   "chunks": 7905,
+   "build_s": 1089,
+   "mb": 39.4,
+   "bm25": {
+    "tuning": {
+     "mrr": 0.53,
+     "hit": 0.708
+    },
+    "automatic": {
+     "mrr": 0.875,
+     "hit": 0.958
+    },
+    "ms": 42
+   },
+   "dense": {
+    "tuning": {
+     "mrr": 0.23,
+     "hit": 0.375
+    },
+    "automatic": {
+     "mrr": 0.317,
+     "hit": 0.475
+    },
+    "ms": 62
+   },
+   "hybrid": {
+    "tuning": {
+     "mrr": 0.415,
+     "hit": 0.75
+    },
+    "automatic": {
+     "mrr": 0.571,
+     "hit": 0.825
+    },
+    "ms": 96
+   }
+  },
+  {
+   "words": 160,
+   "overlap": 1,
+   "k": 8,
+   "chunks": 8726,
+   "build_s": 1000,
+   "mb": 43.9,
+   "bm25": {
+    "tuning": {
+     "mrr": 0.524,
+     "hit": 0.708
+    },
+    "automatic": {
+     "mrr": 0.887,
+     "hit": 0.967
+    },
+    "ms": 21
+   },
+   "dense": {
+    "tuning": {
+     "mrr": 0.294,
+     "hit": 0.417
+    },
+    "automatic": {
+     "mrr": 0.294,
+     "hit": 0.483
+    },
+    "ms": 25
+   },
+   "hybrid": {
+    "tuning": {
+     "mrr": 0.461,
+     "hit": 0.875
+    },
+    "automatic": {
+     "mrr": 0.569,
+     "hit": 0.825
+    },
+    "ms": 45
+   }
+  },
+  {
+   "words": 320,
+   "overlap": 1,
+   "k": 4,
+   "chunks": 5151,
+   "build_s": 568,
+   "mb": 27.5,
+   "bm25": {
+    "tuning": {
+     "mrr": 0.524,
+     "hit": 0.667
+    },
+    "automatic": {
+     "mrr": 0.813,
+     "hit": 0.908
+    },
+    "ms": 17
+   },
+   "dense": {
+    "tuning": {
+     "mrr": 0.326,
+     "hit": 0.375
+    },
+    "automatic": {
+     "mrr": 0.214,
+     "hit": 0.275
+    },
+    "ms": 26
+   },
+   "hybrid": {
+    "tuning": {
+     "mrr": 0.5,
+     "hit": 0.75
+    },
+    "automatic": {
+     "mrr": 0.407,
+     "hit": 0.508
+    },
+    "ms": 45
+   }
+  }
+ ]
+}

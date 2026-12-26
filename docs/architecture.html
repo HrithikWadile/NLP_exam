@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Investigator architecture</title>
+<meta name="claude:search" content="Architecture diagram of a multi-document investigation system for UK greenhouse gas documents. The left side shows how documents are read, de-duplicated, classified, chunked, embedded and saved to one SQLite index; the right side shows how a question passes through intent detection, routing, five searches, re-ranking, answer building, claim checking and contradiction analysis. Dark plum page with one large flow diagram, like a system design figure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a0f1f;--ink:#fff;--mut:#cbb9d8;--rose:#ff8fa3;--dusk:#8f7aa8;--box:#24172c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:28px 16px 48px}
+h1{font:300 clamp(32px,5vw,50px)/1.05 "Inter Tight",Inter,sans-serif;margin:0 0 10px}
+.lead{color:var(--mut);max-width:70ch;margin:0 0 22px}
+.lead b{color:var(--rose);font-weight:600}
+.scroll{overflow-x:auto}
+figure{margin:0}
+svg{display:block;width:100%;min-width:920px;height:auto}
+svg .h{font:600 17px "Inter Tight",Inter,sans-serif;fill:#fff}
+svg .s{font:12px Inter,sans-serif;fill:#8f7aa8}
+svg .t{font:600 13px Inter,sans-serif;fill:#fff}
+svg .d{font:11.5px Inter,sans-serif;fill:#cbb9d8}
+svg .f{font:11px Inter,sans-serif;fill:#8f7aa8}
+svg .r{font:600 12px Inter,sans-serif;fill:#ff8fa3}
+svg .rl{font:11px Inter,sans-serif;fill:#ff8fa3}
+svg .l{font:11px Inter,sans-serif;fill:#cbb9d8}
+figcaption{color:var(--mut);font-size:14px;margin-top:12px;max-width:90ch}
+.say{border-left:3px solid var(--rose);padding:14px 18px;margin-top:28px;max-width:85ch;background:var(--box)}
+.say h2{font:600 18px "Inter Tight",Inter,sans-serif;margin:0 0 6px}
+.say p{margin:0;color:var(--mut)}
+</style>
+</head>
+<body>
+<main>
+<h1>How the investigator works</h1>
+<p class="lead">Left: the library is built <b>once</b> and saved in one SQLite file. Right: <b>every question</b> runs through steps A to I. Red arrows are the safety exits: refuse, reject, search again.</p>
+<figure>
+<div class="scroll"><svg id="d" viewBox="0 0 1020 1000" role="img" aria-label="Two pipelines. Build: documents are read, checked for duplicates, classified, chunked, embedded and mined for facts, then saved to index.sqlite. Answer: a question is classified, routed, split, searched five ways, combined with RRF, re-ranked or refused, answered from facts, relations or Qwen, checked claim by claim, analysed for contradictions and shown in the app."></svg></div>
+<figcaption>File names are the modules in the investigator folder. Search, the fact table and the contradiction check all read the same index. The NLI model fine-tuned in script 10 is used twice: it checks claims (H) and compares texts (I).</figcaption>
+</figure>
+<div class="say">
+<h2>In one sentence</h2>
+<p>The system first builds a library (read, de-duplicate, label, chunk, embed, extract facts). Then, for each question, it decides the kind of question, searches five ways, refuses if nothing relevant is found, builds the answer from facts or with Qwen, checks every sentence with a fine-tuned NLI model, and explains why sources differ instead of just calling it a contradiction.</p>
+</div>
+</main>
+<script>
+{
+const svg = document.getElementById('d');
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+let o = '<defs>'
+ + '<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cbb9d8"/></marker>'
+ + '<marker id="ra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ff8fa3"/></marker>'
+ + '</defs>';
+const rect = (x,y,w,h,acc,dash) => o += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${dash?'none':'#24172c'}" stroke="${acc?'#ff8fa3':'#8f7aa8'}" stroke-width="${acc?2:1.2}"${dash?' stroke-dasharray="5 4"':''}/>`;
+const text = (x,y,s,c,anchor) => o += `<text x="${x}" y="${y}" class="${c}"${anchor?` text-anchor="${anchor}"`:''}>${esc(s)}</text>`;
+const vtext = (x,y,s,c) => o += `<text x="${x}" y="${y}" class="${c}" text-anchor="middle" transform="rotate(-90 ${x} ${y})">${esc(s)}</text>`;
+const box = (x,y,w,title,lines,file,acc) => {
+  const h = 46 + 17*(lines.length-1);
+  rect(x,y,w,h,acc); text(x+14,y+20,title,'t');
+  if (file) text(x+w-12,y+20,file,'f','end');
+  lines.forEach((l,i) => text(x+14,y+37+17*i,l,'d'));
+  return h;
+};
+const arrow = (pts,red,dash) => o += `<polyline points="${pts}" fill="none" stroke="${red?'#ff8fa3':'#cbb9d8'}" stroke-width="1.4"${dash?' stroke-dasharray="5 4"':''} marker-end="url(#${red?'ra':'ar'})"/>`;
+
+/* ---------- left: build the index ---------- */
+const LX = 24, LW = 320, LC = LX + LW/2;
+text(LX,36,'1   Build the index','h');
+text(LX,56,'once, about 25 min · scripts/06_build_index.py','s');
+const build = [
+ ['Documents',['31 UK GHG files + uploads (PDF, HTML, XLSX…)'],''],
+ ['Read',['text blocks + locator: “p. 13”, “sheet 1a row 8”'],'readers.py'],
+ ['Duplicate check',['SHA-256 same file · MinHash ≥ 0.80 near copy'],'duplicates.py'],
+ ['Document type',['TF-IDF + logistic regression · <40% → unknown'],'classifier.py'],
+ ['Chunk',['about 160 words · 1 sentence overlap'],'chunking.py'],
+ ['Embed',['MiniLM-L6 → 384 numbers per passage'],'store.py'],
+ ['Extract',['spaCy + rules → number facts, relations'],'extract.py']
+];
+let y = 76;
+build.forEach((b,i) => {
+  const h = box(LX,y,LW,b[0],b[1],b[2]);
+  if (i < build.length-1) arrow(`${LC},${y+h} ${LC},${y+h+12}`);
+  y += h + 12;
+});
+const IY = 492;
+arrow(`${LC},${y-12} ${LC},${IY}`);
+text(LC+8,IY-6,'saved in one transaction','l');
+rect(LX,IY,LW,110,true);
+text(LX+14,IY+22,'data/index.sqlite','t'); text(LX+LW-12,IY+22,'one file','f','end');
+[['docs','type, date, near-duplicate of'],['chunks + vectors','8,726 passages'],['facts','value, place, gas, year, scope'],['relations','recommendation → owner → reply']]
+ .forEach((r,i) => { text(LX+14,IY+44+17*i,r[0],'r'); text(LX+124,IY+44+17*i,r[1],'d'); });
+
+/* training panel */
+const TY = 640;
+rect(LX,TY,LW,328,false,true);
+text(LX+14,TY+24,'Trained and tuned once','t');
+text(LX+14,TY+41,'scripts/ · arrow = step that uses it','f');
+[
+ ['05  Document classifier','TF-IDF + LogReg · test 84% correct','→ 3'],
+ ['Intent classifier','MiniLM + LogReg on own example questions','→ A'],
+ ['10  Fine-tune NLI','DistilRoBERTa · macro-F1 0.64 (untrained 0.51)','→ H, I'],
+ ['07  Tune search','structured weight ×2 · MRR 0.76 → 0.82','→ E'],
+ ['14  Tune refusal','cross-encoder threshold −2.5','→ F'],
+ ['16  Experiments','chunk size · HNSW against exact search','→ 4'],
+ ['17  Evaluate','60 questions: 72% · basic RAG 30%','']
+].forEach((t,i) => {
+  const yy = TY + 68 + 37*i;
+  text(LX+14,yy,t[0],'t'); text(LX+LW-12,yy,t[2],'r','end'); text(LX+14,yy+16,t[1],'d');
+});
+
+/* ---------- right: answer a question ---------- */
+const RX = 410, RW = 566, NW = 420, AX = RX + NW/2;
+text(RX,36,'2   Answer a question','h');
+text(RX,56,'every time, a few seconds · investigate.py → ask()','s');
+y = 76;
+const G = 20;
+const step = (title,lines,file,w,acc) => { const h = box(RX,y,w||RW,title,lines,file,acc); const top = y; y += h + G; arrow(`${AX},${y-G} ${AX},${y}`); return [top,h]; };
+step('Question',['typed on the Ask tab or clicked as a demo button'],'app.py');
+step('A   What kind of question?',['MiniLM vector + cue words → logistic regression','6 kinds: number · comparison · relation · chain · conflict · explain'],'intent.py');
+step('B   Which searches? (router)',['rules: a year → temporal · an ID → exact · “who / responsible” → relation'],'retrieval.route()');
+step('C   Split the question',['“change 2020 to 2023” → value 2020 + value 2023 · without splitting 53%, with 72%'],'investigate.py');
+
+/* D: five searches */
+const DY = y;
+rect(RX,DY,RW,96);
+text(RX+14,DY+20,'D   Search five ways','t'); text(RX+RW-12,DY+20,'retrieval.py','f','end');
+const sw = (RW - 28 - 40) / 5;
+[['BM25','exact words'],['Dense','meaning'],['Exact','IDs, phrases'],['Temporal','right year'],['Tables','facts, relations']]
+ .forEach((s,i) => { const x = RX + 14 + i*(sw+10); rect(x,DY+30,sw,54); text(x+10,DY+51,s[0],'t'); text(x+10,DY+70,s[1],'d'); });
+y = DY + 96 + G; arrow(`${AX},${y-G} ${AX},${y}`);
+
+step('E   Combine the five lists (RRF)',['score = weight / (60 + rank) · exact, fact and relation count double'],'retrieval.search()');
+
+/* F with refuse exit */
+const [FY,FH] = step('F   Re-rank or refuse',['cross-encoder reads question + passage together','best score below −2.5 → refuse'],'ms-marco MiniLM',NW);
+const PX = RX + NW + 20, PW = RW - NW - 20;
+rect(PX,FY+6,PW,FH-12,true); text(PX+12,FY+28,'“not found”','r'); text(PX+12,FY+45,'no guessing','d');
+arrow(`${RX+NW},${FY+FH/2} ${PX},${FY+FH/2}`,true);
+
+/* G: answer builder */
+const GY = y;
+rect(RX,GY,RW,96);
+text(RX+14,GY+20,'G   Build the answer: depends on the kind','t'); text(RX+RW-12,GY+20,'investigate.py','f','end');
+const gw = (RW - 28 - 20) / 3;
+[['Fact table','number · comparison'],['Relation table','relation · chain'],['Qwen2.5-0.5B','explain · greedy, 3 passages']]
+ .forEach((s,i) => { const x = RX + 14 + i*(gw+10); rect(x,GY+30,gw,54); text(x+10,GY+51,s[0],'t'); text(x+10,GY+70,s[1],'d'); });
+y = GY + 96 + G; arrow(`${AX},${y-G} ${AX},${y}`);
+
+/* search-again loop */
+arrow(`${RX+RW},${GY+48} ${RX+RW+20},${GY+48} ${RX+RW+20},${DY+48} ${RX+RW},${DY+48}`,true,true);
+vtext(RX+RW+33,(GY+DY)/2+48,'nothing found → search again','rl');
+
+/* H with reject exit */
+const [HY,HH] = step('H   Check every claim',['1  numbers, years, IDs must be written in the source','2  fine-tuned NLI (DistilRoBERTa) must say “supports”'],'verify.py',NW,true);
+rect(PX,HY+6,PW,HH-12,true); text(PX+12,HY+28,'rejected','r'); text(PX+12,HY+45,'quote sources','d');
+arrow(`${RX+NW},${HY+HH/2} ${PX},${HY+HH/2}`,true);
+
+const [IYc,IH] = step('I   Contradictions',['numbers, rules: place → gas → year → scope → rounding → date → revision','text: NLI model, do the two statements exclude each other?'],'contradictions.py');
+box(RX,IYc+IH+G,RW,'Answer in the app',['answer + source for every sentence · what is missing · uncertainty · contradictions','every step under “How it was found” · tabs: Ask, Compare, Contradictions, Documents'],'app.py · Streamlit');
+
+/* index → right side */
+arrow(`${LX+LW},${IY+22} ${392},${IY+22} ${392},${DY+48} ${RX},${DY+48}`);
+vtext(386,(IY+22+DY+48)/2,'reads','l');
+arrow(`${LX+LW},${IY+95} ${372},${IY+95} ${372},${IYc+IH/2} ${RX},${IYc+IH/2}`);
+arrow(`${372},${GY+57} ${RX},${GY+57}`);
+vtext(366,(IY+95+IYc+IH/2)/2+30,'fact + relation tables','l');
+
+svg.innerHTML = o;
+}
+</script>
+</body>
+</html>

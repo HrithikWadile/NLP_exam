@@ -1,0 +1,60 @@
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights:  15%|█▌        | 15/100 [00:00<00:00, 147.37it/s]Loading weights:  30%|███       | 30/100 [00:00<00:00, 130.07it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 425.33it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+distilbert 0 {'epoch': 1, 'train_loss': 1.0777, 'val_macro_f1': 0.4135, 'val_accuracy': 0.5394, 'seconds': 601}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.07it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.05it/s]
+distilbert 0 {'epoch': 2, 'train_loss': 0.9004, 'val_macro_f1': 0.4777, 'val_accuracy': 0.5394, 'seconds': 517}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.71it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.71it/s]
+distilbert 0 {'epoch': 3, 'train_loss': 0.7156, 'val_macro_f1': 0.5209, 'val_accuracy': 0.5636, 'seconds': 511}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.61it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.61it/s]
+distilbert 0 {'epoch': 4, 'train_loss': 0.5908, 'val_macro_f1': 0.5063, 'val_accuracy': 0.5212, 'seconds': 508}
+distilbert 0 {'epoch': 5, 'train_loss': 0.5033, 'val_macro_f1': 0.527, 'val_accuracy': 0.5515, 'seconds': 501}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.80it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.78it/s]
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]Loading weights:  23%|██▎       | 24/104 [00:00<00:00, 238.74it/s]Loading weights: 100%|██████████| 104/104 [00:00<00:00, 679.49it/s]
+distilbert_finetuned_seed0 {'model': 'distilbert/distilbert-base-uncased', 'lr': 3e-05, 'epochs': 5, 'batch': 16, 'max_length': 256, 'parameters': 66955779, 'train_minutes': 44.0, 'ms_per_pair': 140.2, 'val': {'accuracy': 0.5515, 'macro_f1': 0.527, 'f1_per_class': {'refutes': 0.4062, 'not enough information': 0.6308, 'supports': 0.5441}, 'confusion': [[13, 6, 10], [6, 41, 18], [16, 18, 37]]}, 'test': {'accuracy': 0.6065, 'macro_f1': 0.5533, 'f1_per_class': {'refutes': 0.3579, 'not enough information': 0.7222, 'supports': 0.5797}, 'confusion': [[17, 12, 19], [10, 91, 30], [20, 18, 60]]}}
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights:  30%|██▉       | 31/105 [00:00<00:00, 308.41it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 706.71it/s]
+ready_made_nli_no_finetuning {'model': 'cross-encoder/nli-distilroberta-base', 'val': {'accuracy': 0.4121, 'macro_f1': 0.3868, 'f1_per_class': {'refutes': 0.3692, 'not enough information': 0.48, 'supports': 0.3111}, 'confusion': [[12, 16, 1], [19, 42, 4], [5, 52, 14]]}, 'test': {'accuracy': 0.5523, 'macro_f1': 0.5123, 'f1_per_class': {'refutes': 0.5185, 'not enough information': 0.6309, 'supports': 0.3876}, 'confusion': [[28, 19, 1], [26, 100, 5], [6, 67, 25]]}}
+transfer 0 {'epoch': 1, 'train_loss': 0.9428, 'val_macro_f1': 0.5929, 'val_accuracy': 0.6061, 'seconds': 500}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.97it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.95it/s]
+transfer 0 {'epoch': 2, 'train_loss': 0.5867, 'val_macro_f1': 0.6333, 'val_accuracy': 0.6485, 'seconds': 487}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.33it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.33it/s]
+transfer 0 {'epoch': 3, 'train_loss': 0.3982, 'val_macro_f1': 0.6642, 'val_accuracy': 0.6848, 'seconds': 499}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.78it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.78it/s]
+transfer 0 {'epoch': 4, 'train_loss': 0.3015, 'val_macro_f1': 0.6338, 'val_accuracy': 0.6485, 'seconds': 492}
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights:  19%|█▉        | 20/105 [00:00<00:00, 195.72it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 660.88it/s]
+transfer_finetuned_seed0 {'model': 'cross-encoder/nli-distilroberta-base', 'lr': 2e-05, 'epochs': 4, 'batch': 16, 'max_length': 256, 'parameters': 82120707, 'train_minutes': 33.0, 'ms_per_pair': 137.1, 'val': {'accuracy': 0.6848, 'macro_f1': 0.6642, 'f1_per_class': {'refutes': 0.5714, 'not enough information': 0.6822, 'supports': 0.7391}, 'confusion': [[18, 6, 5], [10, 44, 11], [6, 14, 51]]}, 'test': {'accuracy': 0.6606, 'macro_f1': 0.6442, 'f1_per_class': {'refutes': 0.5825, 'not enough information': 0.6973, 'supports': 0.6526}, 'confusion': [[30, 13, 5], [15, 91, 25], [10, 26, 62]]}}
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 23/105 [00:00<00:00, 216.73it/s]Loading weights:  43%|████▎     | 45/105 [00:00<00:00, 204.28it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 472.23it/s]
+transfer 1 {'epoch': 1, 'train_loss': 0.9317, 'val_macro_f1': 0.6016, 'val_accuracy': 0.6242, 'seconds': 569}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.98it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.98it/s]
+transfer 1 {'epoch': 2, 'train_loss': 0.5869, 'val_macro_f1': 0.6345, 'val_accuracy': 0.6545, 'seconds': 488}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.71it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.70it/s]
+transfer 1 {'epoch': 3, 'train_loss': 0.3902, 'val_macro_f1': 0.6414, 'val_accuracy': 0.6606, 'seconds': 485}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.71it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.71it/s]
+transfer 1 {'epoch': 4, 'train_loss': 0.2819, 'val_macro_f1': 0.6561, 'val_accuracy': 0.6727, 'seconds': 488}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.35it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.34it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights:  26%|██▌       | 27/105 [00:00<00:00, 267.21it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 636.07it/s]
+transfer_finetuned_seed1 {'model': 'cross-encoder/nli-distilroberta-base', 'lr': 2e-05, 'epochs': 4, 'batch': 16, 'max_length': 256, 'parameters': 82120707, 'train_minutes': 33.9, 'ms_per_pair': 139.5, 'val': {'accuracy': 0.6727, 'macro_f1': 0.6561, 'f1_per_class': {'refutes': 0.5758, 'not enough information': 0.6772, 'supports': 0.7153}, 'confusion': [[19, 5, 5], [10, 43, 12], [8, 14, 49]]}, 'test': {'accuracy': 0.6823, 'macro_f1': 0.6623, 'f1_per_class': {'refutes': 0.5769, 'not enough information': 0.72, 'supports': 0.69}, 'confusion': [[30, 11, 7], [15, 90, 26], [11, 18, 69]]}}
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights:  28%|██▊       | 29/105 [00:00<00:00, 259.99it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 549.47it/s]
+transfer 2 {'epoch': 1, 'train_loss': 0.9463, 'val_macro_f1': 0.5986, 'val_accuracy': 0.6121, 'seconds': 516}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.03it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.02it/s]
+transfer 2 {'epoch': 2, 'train_loss': 0.5861, 'val_macro_f1': 0.6439, 'val_accuracy': 0.6606, 'seconds': 486}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.47it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.47it/s]
+transfer 2 {'epoch': 3, 'train_loss': 0.4067, 'val_macro_f1': 0.6566, 'val_accuracy': 0.6727, 'seconds': 497}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.25it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.24it/s]
+transfer 2 {'epoch': 4, 'train_loss': 0.2926, 'val_macro_f1': 0.6547, 'val_accuracy': 0.6727, 'seconds': 507}
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 28/105 [00:00<00:00, 277.09it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 597.33it/s]
+transfer_finetuned_seed2 {'model': 'cross-encoder/nli-distilroberta-base', 'lr': 2e-05, 'epochs': 4, 'batch': 16, 'max_length': 256, 'parameters': 82120707, 'train_minutes': 33.5, 'ms_per_pair': 139.1, 'val': {'accuracy': 0.6727, 'macro_f1': 0.6566, 'f1_per_class': {'refutes': 0.5938, 'not enough information': 0.65, 'supports': 0.726}, 'confusion': [[19, 4, 6], [10, 39, 16], [6, 12, 53]]}, 'test': {'accuracy': 0.6643, 'macro_f1': 0.645, 'f1_per_class': {'refutes': 0.5487, 'not enough information': 0.6992, 'supports': 0.6872}, 'confusion': [[31, 12, 5], [20, 86, 25], [14, 17, 67]]}}

@@ -1,0 +1,426 @@
+[
+ {
+  "id": "T01",
+  "type": "exact",
+  "question": "What does recommendation R2025-083 ask for?",
+  "evidence": [
+   {
+    "doc": "ccc_progress_2025",
+    "pattern": "common sustainability framework for biomass"
+   },
+   {
+    "doc": "govresponse_2025",
+    "pattern": "common sustainability framework for biomass"
+   },
+   {
+    "doc": "ccc_scores_2025",
+    "pattern": "common sustainability framework for biomass"
+   }
+  ]
+ },
+ {
+  "id": "T02",
+  "type": "exact",
+  "question": "What is recommendation R2023-191 about?",
+  "evidence": [
+   {
+    "doc": "ccc_progress_2023",
+    "pattern": "licence for burning management"
+   },
+   {
+    "doc": "govresponse_2023",
+    "pattern": "licence for burning management"
+   }
+  ]
+ },
+ {
+  "id": "T03",
+  "type": "exact",
+  "question": "What did the government say about R2023-174?",
+  "evidence": [
+   {
+    "doc": "govresponse_2023",
+    "pattern": "carbon impact assessment"
+   }
+  ]
+ },
+ {
+  "id": "T04",
+  "type": "exact",
+  "question": "Which document gives a value of 984 MtCO2e?",
+  "evidence": [
+   {
+    "doc": "carbon_footprint",
+    "pattern": "\\b984\\b"
+   }
+  ]
+ },
+ {
+  "id": "T05",
+  "type": "exact",
+  "question": "Which release reports 454.8 million tonnes?",
+  "evidence": [
+   {
+    "doc": "final_2019",
+    "pattern": "454\\.8"
+   }
+  ]
+ },
+ {
+  "id": "T06",
+  "type": "exact",
+  "question": "What is said about the Muirburn Code?",
+  "evidence": [
+   {
+    "doc": "govresponse_2023",
+    "pattern": "Muirburn Code"
+   },
+   {
+    "doc": "ccc_progress_2023",
+    "pattern": "Muirburn Code"
+   }
+  ]
+ },
+ {
+  "id": "T07",
+  "type": "semantic",
+  "question": "Why does cold weather push emissions up?",
+  "evidence": [
+   {
+    "doc": "methodology_2025",
+    "pattern": "cold winter|higher demand for fuel for space heating"
+   },
+   {
+    "doc": "methodology_2023",
+    "pattern": "cold winter|higher demand for fuel for space heating"
+   },
+   {
+    "doc": "provisional_2019",
+    "pattern": "cold winter|higher demand for fuel for space heating"
+   },
+   {
+    "doc": "provisional_2020",
+    "pattern": "cold winter|higher demand for fuel for space heating"
+   },
+   {
+    "doc": "provisional_2021",
+    "pattern": "cold winter|higher demand for fuel for space heating"
+   },
+   {
+    "doc": "provisional_2022",
+    "pattern": "cold winter|higher demand for fuel for space heating"
+   },
+   {
+    "doc": "provisional_2023",
+    "pattern": "cold winter|higher demand for fuel for space heating"
+   },
+   {
+    "doc": "provisional_2024",
+    "pattern": "cold winter|higher demand for fuel for space heating"
+   },
+   {
+    "doc": "provisional_2025",
+    "pattern": "cold winter|higher demand for fuel for space heating"
+   }
+  ]
+ },
+ {
+  "id": "T08",
+  "type": "semantic",
+  "question": "How are pollution effects of goods made overseas but used at home counted?",
+  "evidence": [
+   {
+    "doc": "carbon_footprint",
+    "pattern": "Multi-Regional|produced overseas|embedded in overseas|imported goods"
+   }
+  ]
+ },
+ {
+  "id": "T09",
+  "type": "semantic",
+  "question": "How trustworthy are the early estimates compared with the later ones?",
+  "evidence": [
+   {
+    "doc": "methodology_2025",
+    "pattern": "within one percentage point|reliability"
+   },
+   {
+    "doc": "methodology_2023",
+    "pattern": "percentage point|reliability"
+   }
+  ]
+ },
+ {
+  "id": "T10",
+  "type": "semantic",
+  "question": "Which gases are counted as warming the planet?",
+  "evidence": [
+   {
+    "doc": "carbon_footprint",
+    "pattern": "sulphur hexafluoride"
+   },
+   {
+    "doc": "final_2019",
+    "pattern": "sulphur hexafluoride"
+   },
+   {
+    "doc": "final_2020",
+    "pattern": "sulphur hexafluoride"
+   },
+   {
+    "doc": "final_2021",
+    "pattern": "sulphur hexafluoride"
+   },
+   {
+    "doc": "final_2022",
+    "pattern": "sulphur hexafluoride"
+   },
+   {
+    "doc": "final_2023",
+    "pattern": "sulphur hexafluoride"
+   },
+   {
+    "doc": "final_2024",
+    "pattern": "sulphur hexafluoride"
+   },
+   {
+    "doc": "final_2024_tables",
+    "pattern": "sulphur hexafluoride"
+   },
+   {
+    "doc": "provisional_2020",
+    "pattern": "sulphur hexafluoride"
+   },
+   {
+    "doc": "provisional_2021",
+    "pattern": "sulphur hexafluoride"
+   },
+   {
+    "doc": "provisional_2022",
+    "pattern": "sulphur hexafluoride"
+   },
+   {
+    "doc": "provisional_2023",
+    "pattern": "sulphur hexafluoride"
+   },
+   {
+    "doc": "provisional_2024",
+    "pattern": "sulphur hexafluoride"
+   },
+   {
+    "doc": "provisional_2025",
+    "pattern": "sulphur hexafluoride"
+   }
+  ]
+ },
+ {
+  "id": "T11",
+  "type": "semantic",
+  "question": "Support for workers who lose their jobs because of the move away from fossil fuels",
+  "evidence": [
+   {
+    "doc": "ccc_scores_2024",
+    "pattern": "workers and communities"
+   },
+   {
+    "doc": "ccc_progress_2023",
+    "pattern": "workers and communities"
+   },
+   {
+    "doc": "govresponse_2024",
+    "pattern": "workers and communities"
+   },
+   {
+    "doc": "govresponse_2023",
+    "pattern": "workers and communities"
+   },
+   {
+    "doc": "ccc_progress_2024",
+    "pattern": "workers and communities"
+   },
+   {
+    "doc": "ccc_scores_2023",
+    "pattern": "workers and communities"
+   }
+  ]
+ },
+ {
+  "id": "T12",
+  "type": "semantic",
+  "question": "Why is flying left out of the national total?",
+  "evidence": [
+   {
+    "doc": "methodology_2025",
+    "pattern": "not included in UK emissions totals|not included in the UK"
+   },
+   {
+    "doc": "methodology_2023",
+    "pattern": "not included"
+   },
+   {
+    "doc": "final_2024",
+    "pattern": "aviation and shipping.{0,200}not included|not included.{0,200}aviation"
+   },
+   {
+    "doc": "final_2023",
+    "pattern": "aviation and shipping.{0,200}not included|not included.{0,200}aviation"
+   }
+  ]
+ },
+ {
+  "id": "T13",
+  "type": "temporal",
+  "question": "What were total UK greenhouse gas emissions in 2019 according to the final figures?",
+  "evidence": [
+   {
+    "doc": "final_2019",
+    "pattern": "454\\.8"
+   }
+  ]
+ },
+ {
+  "id": "T14",
+  "type": "temporal",
+  "question": "How much carbon dioxide did the UK emit in 2019 in the provisional release?",
+  "evidence": [
+   {
+    "doc": "provisional_2019",
+    "pattern": "351\\.5"
+   }
+  ]
+ },
+ {
+  "id": "T15",
+  "type": "temporal",
+  "question": "What was the UK total for 2020 in the provisional statistics?",
+  "evidence": [
+   {
+    "doc": "provisional_2020",
+    "pattern": "414\\.1"
+   }
+  ]
+ },
+ {
+  "id": "T16",
+  "type": "temporal",
+  "question": "What is the latest carbon footprint of the UK?",
+  "evidence": [
+   {
+    "doc": "carbon_footprint",
+    "pattern": "\\b699\\b"
+   }
+  ]
+ },
+ {
+  "id": "T17",
+  "type": "temporal",
+  "question": "What did the CCC report as UK emissions in 2023 in its 2024 progress report?",
+  "evidence": [
+   {
+    "doc": "ccc_progress_2024",
+    "pattern": "423\\.3"
+   }
+  ]
+ },
+ {
+  "id": "T18",
+  "type": "temporal",
+  "question": "UK net greenhouse gas emissions in 2023, final figures",
+  "evidence": [
+   {
+    "doc": "final_2023",
+    "pattern": "\\b385(?:\\.0)?\\b"
+   },
+   {
+    "doc": "final_2024_tables",
+    "pattern": "2023: 383\\.9"
+   }
+  ]
+ },
+ {
+  "id": "T19",
+  "type": "relationship",
+  "question": "Who is responsible for R2022-319?",
+  "evidence": [
+   {
+    "doc": "ccc_scores_2022",
+    "pattern": "Defra"
+   },
+   {
+    "doc": "ccc_progress_2022",
+    "pattern": "Defra"
+   },
+   {
+    "doc": "ccc_scores_2023",
+    "pattern": "Defra"
+   }
+  ]
+ },
+ {
+  "id": "T20",
+  "type": "relationship",
+  "question": "Which department is responsible for clearer planning guidance on assessing carbon impacts?",
+  "evidence": [
+   {
+    "doc": "govresponse_2023",
+    "pattern": "(?s)carbon impacts.*DLUHC"
+   },
+   {
+    "doc": "ccc_progress_2023",
+    "pattern": "(?s)carbon impacts.*DLUHC"
+   }
+  ]
+ },
+ {
+  "id": "T21",
+  "type": "relationship",
+  "question": "How did the CCC score progress on R2025-074?",
+  "evidence": [
+   {
+    "doc": "ccc_scores_2025",
+    "pattern": "Good progress"
+   }
+  ]
+ },
+ {
+  "id": "T22",
+  "type": "relationship",
+  "question": "What score did the CCC give to limiting the expansion of fossil fuel production?",
+  "evidence": [
+   {
+    "doc": "ccc_scores_2024",
+    "pattern": "(?s)Limit expansion of fossil fuel.*Score"
+   }
+  ]
+ },
+ {
+  "id": "T23",
+  "type": "relationship",
+  "question": "What did the CCC recommend about local authorities and public transport, walking and cycling?",
+  "evidence": [
+   {
+    "doc": "ccc_progress_2025",
+    "pattern": "public transport, walking, and cycling"
+   },
+   {
+    "doc": "govresponse_2025",
+    "pattern": "public transport, walking, and cycling"
+   },
+   {
+    "doc": "ccc_scores_2025",
+    "pattern": "public transport, walking, and cycling"
+   }
+  ]
+ },
+ {
+  "id": "T24",
+  "type": "relationship",
+  "question": "How did the government respond to the recommendation on large-scale biomass power plants after 2027?",
+  "evidence": [
+   {
+    "doc": "govresponse_2025",
+    "pattern": "(?s)biomass.*10 February 2025|transitional support for large.scale biomass"
+   }
+  ]
+ }
+]

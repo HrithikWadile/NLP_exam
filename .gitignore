@@ -1,0 +1,12 @@
+# Left out to keep the repo small (see README); the scripts rebuild them
+data/raw/ccc_progress_*.pdf
+data/pool/
+data/experiments/
+data/index_backup.sqlite
+models/
+# Uploaded documents of other people
+data/uploads/
+# Python
+__pycache__/
+*.pyc
+.venv/

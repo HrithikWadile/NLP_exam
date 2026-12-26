@@ -1,0 +1,1299 @@
+[
+ {
+  "id": "Q01",
+  "intent": "number",
+  "type": "temporal",
+  "question": "What were Scotland's greenhouse gas emissions in 2023?",
+  "reference": "39.6 MtCO2e",
+  "must": [
+   "39.6"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2025",
+    "pattern": "39\\.6"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q02",
+  "intent": "number",
+  "type": "temporal",
+  "question": "How much greenhouse gas did UK domestic transport emit in 2024?",
+  "reference": "110.4 MtCO2e (newest release, April 2026)",
+  "must": [
+   "110.4"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "(?s)Domestic transport.*2024: 110\\.4"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q03",
+  "intent": "number",
+  "type": "temporal",
+  "question": "How large was England's carbon footprint in 2023?",
+  "reference": "587 MtCO2e",
+  "must": [
+   "\\b587\\b"
+  ],
+  "evidence": [
+   {
+    "doc": "carbon_footprint",
+    "pattern": "\\b587\\b"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q04",
+  "intent": "number",
+  "type": "temporal",
+  "question": "How high were emissions from international aviation fuel use from UK bunkers in 2024?",
+  "reference": "36 MtCO2e, not part of the UK total",
+  "must": [
+   "\\b36\\b"
+  ],
+  "evidence": [
+   {
+    "doc": "final_2024",
+    "pattern": "international aviation fuel use from UK bunkers were 36"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q05",
+  "intent": "number",
+  "type": "temporal",
+  "question": "What was the provisional estimate of UK carbon dioxide emissions in 2022?",
+  "reference": "331.5 million tonnes (release of March 2023)",
+  "must": [
+   "331.5"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2022",
+    "pattern": "331\\.5"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q06",
+  "intent": "number",
+  "type": "temporal",
+  "question": "Which total for UK greenhouse gas emissions in 2020 was published in the final statistics of February 2022?",
+  "reference": "405.5 MtCO2e",
+  "must": [
+   "405.5"
+  ],
+  "evidence": [
+   {
+    "doc": "final_2020",
+    "pattern": "405\\.5"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q07",
+  "intent": "number",
+  "type": "temporal",
+  "question": "Which total for UK emissions in 2022 does the CCC's 2023 progress report give, including aviation and shipping?",
+  "reference": "449.6 (rounded 450) MtCO2e",
+  "must": [
+   "449\\.6|\\b450\\b"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2023",
+    "pattern": "449\\.6|\\b450 MtCO2e"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q08",
+  "intent": "number",
+  "type": "temporal",
+  "question": "How much carbon dioxide did the UK emit in 2025?",
+  "reference": "284.8 Mt, provisional",
+  "must": [
+   "284.8"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "2025: 284\\.8"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q09",
+  "intent": "number",
+  "type": "temporal",
+  "question": "How large were net emissions from the LULUCF sector in 1990 according to the 2019 final statistics?",
+  "reference": "18.0 MtCO2e",
+  "must": [
+   "\\b18(\\.0)?\\b"
+  ],
+  "evidence": [
+   {
+    "doc": "final_2019",
+    "pattern": "18\\.0 MtCO2e in 1990"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q10",
+  "intent": "number",
+  "type": "temporal",
+  "question": "What were Northern Ireland's emissions in 2022?",
+  "reference": "21.6 MtCO2e",
+  "must": [
+   "21.6"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2024",
+    "pattern": "21\\.6"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q11",
+  "intent": "comparison",
+  "type": "temporal",
+  "question": "By how much did UK territorial greenhouse gas emissions fall between 2022 and 2025?",
+  "reference": "From 404.0 to 366.6 MtCO2e: 37.4 MtCO2e less (-9.3%), both values from the April 2026 release",
+  "must": [
+   "\\b404\\b",
+   "366.6",
+   "37\\.4"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "2022: 404"
+   },
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "2025: 366\\.6"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q12",
+  "intent": "comparison",
+  "type": "temporal",
+  "question": "How did UK greenhouse gas emissions from agriculture change from 2019 to 2024?",
+  "reference": "From 48.9 to 46.5 MtCO2e: 2.4 less",
+  "must": [
+   "48.9",
+   "46.5",
+   "2\\.4"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "(?s)Agriculture.*2019: 48\\.9"
+   },
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "(?s)Agriculture.*2024: 46\\.5"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q13",
+  "intent": "comparison",
+  "type": "temporal",
+  "question": "Which emitted more greenhouse gas in 2022, residential buildings or industry?",
+  "reference": "Residential buildings: 55.4 against 53.8 MtCO2e",
+  "must": [
+   "55.4",
+   "53.8"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "(?s)Residential buildings.*2022: 55\\.4"
+   },
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "(?s)Industry.*2022: 53\\.8"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q14",
+  "intent": "comparison",
+  "type": "temporal",
+  "question": "How much larger was the carbon footprint of the UK than that of England in 2023?",
+  "reference": "699 against 587 MtCO2e: 112 more",
+  "must": [
+   "\\b699\\b",
+   "\\b587\\b",
+   "\\b112"
+  ],
+  "evidence": [
+   {
+    "doc": "carbon_footprint",
+    "pattern": "\\b699\\b"
+   },
+   {
+    "doc": "carbon_footprint",
+    "pattern": "\\b587\\b"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q15",
+  "intent": "comparison",
+  "type": "temporal",
+  "question": "What is the difference between UK emissions in 2023 with and without international aviation and shipping?",
+  "reference": "423.3 with, about 384-385 without: about 39 MtCO2e",
+  "must": [
+   "423\\.3",
+   "38[345](\\.\\d)?",
+   "\\b(39|38)\\.\\d|\\b39\\b"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2024",
+    "pattern": "423\\.3"
+   },
+   {
+    "doc": "final_2023|provisional_2023|final_2024_tables|provisional_2025_tables",
+    "pattern": "385(\\.0)?|384\\.2|383\\.9"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q16",
+  "intent": "comparison",
+  "type": "temporal",
+  "question": "How much did greenhouse gas emissions from electricity supply fall from 2021 to 2025?",
+  "reference": "From 54.8 to 37.4 MtCO2e: 17.4 less",
+  "must": [
+   "54.8",
+   "37.4",
+   "17\\.4"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "(?s)Electricity supply.*2021: 54\\.8"
+   },
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "(?s)Electricity supply.*2025: 37\\.4"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q17",
+  "intent": "comparison",
+  "type": "temporal",
+  "question": "How far apart are the provisional and the final figure for UK greenhouse gas emissions in 2020?",
+  "reference": "414.1 provisional against 405.5 final (406.3 one year later): 8.6 (or 7.8) MtCO2e",
+  "must": [
+   "414\\.1",
+   "405\\.5|406\\.3|407\\.5",
+   "8\\.6|7\\.8|6\\.6"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2020",
+    "pattern": "414\\.1"
+   },
+   {
+    "doc": "final_2020|final_2021",
+    "pattern": "405\\.5|406\\.3"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q18",
+  "intent": "comparison",
+  "type": "temporal",
+  "question": "How do the 2022 emissions of Scotland and Wales compare?",
+  "reference": "Scotland 40.6, Wales 35.7 MtCO2e: Scotland 4.9 higher",
+  "must": [
+   "40.6",
+   "35.7",
+   "4\\.9"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2024",
+    "pattern": "40\\.6"
+   },
+   {
+    "doc": "ccc_progress_2024",
+    "pattern": "35\\.7"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q19",
+  "intent": "comparison",
+  "type": "temporal",
+  "question": "Was waste or fuel supply the larger source of greenhouse gas emissions in 2025?",
+  "reference": "Fuel supply: 27.3 against 21.2 MtCO2e",
+  "must": [
+   "27.3",
+   "21.2"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "(?s)Fuel supply.*2025: 27\\.3"
+   },
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "(?s)Waste.*2025: 21\\.2"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q20",
+  "intent": "comparison",
+  "type": "temporal",
+  "question": "Did domestic transport emissions go up or down from 2019 to 2025, and by how much?",
+  "reference": "Down from 123.0 to 112.9 MtCO2e: 10.1 less",
+  "must": [
+   "\\b123\\b",
+   "112.9",
+   "10\\.1"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "(?s)Domestic transport.*2019: 123\\.0"
+   },
+   {
+    "doc": "provisional_2025_tables",
+    "pattern": "(?s)Domestic transport.*2025: 112\\.9"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q21",
+  "intent": "comparison",
+  "type": "temporal",
+  "question": "How much of the UK's 2023 carbon footprint is carbon dioxide, and how large is the footprint for all gases?",
+  "reference": "548 Mt CO2 of 699 MtCO2e",
+  "must": [
+   "\\b548\\b",
+   "\\b699\\b"
+  ],
+  "evidence": [
+   {
+    "doc": "carbon_footprint",
+    "pattern": "\\b548\\b"
+   },
+   {
+    "doc": "carbon_footprint",
+    "pattern": "\\b699\\b"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q22",
+  "intent": "conflict",
+  "type": "temporal",
+  "question": "Do the documents contradict each other on the UK total for 2021?",
+  "reference": "No: 424.5, 426.5, 421.1 and 422.2 are revisions of one statistic; 447 includes aviation and shipping",
+  "must": [
+   "424\\.5",
+   "426\\.5",
+   "\\b447\\b"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2021",
+    "pattern": "424\\.5"
+   },
+   {
+    "doc": "final_2021",
+    "pattern": "426\\.5"
+   },
+   {
+    "doc": "ccc_progress_2022",
+    "pattern": "\\b447\\b"
+   }
+  ],
+  "verdict": "revision+different_scope",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q23",
+  "intent": "conflict",
+  "type": "temporal",
+  "question": "For 2024 one source says 413.7 and another 373.4 MtCO2e. Is that a real contradiction?",
+  "reference": "No: 413.7 includes international aviation and shipping, 373.4 does not",
+  "must": [
+   "413\\.7",
+   "373\\.4"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2025",
+    "pattern": "413\\.7"
+   },
+   {
+    "doc": "final_2024_tables",
+    "pattern": "2024: 373\\.4"
+   }
+  ],
+  "verdict": "different_scope",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q24",
+  "intent": "conflict",
+  "type": "temporal",
+  "question": "Are the provisional and the final totals for 2022 consistent with each other?",
+  "reference": "They differ (417.1 against 406.2), because the final estimate revised the provisional one",
+  "must": [
+   "417\\.1",
+   "406\\.2"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2022",
+    "pattern": "417\\.1"
+   },
+   {
+    "doc": "final_2022",
+    "pattern": "406\\.2"
+   }
+  ],
+  "verdict": "revision",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q25",
+  "intent": "conflict",
+  "type": "temporal",
+  "question": "Why does the CCC report 447 for 2021 while the final statistics say 426.5?",
+  "reference": "The CCC number includes international aviation and shipping",
+  "must": [
+   "\\b447\\b",
+   "426\\.5"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2022",
+    "pattern": "\\b447\\b"
+   },
+   {
+    "doc": "final_2021",
+    "pattern": "426\\.5"
+   }
+  ],
+  "verdict": "different_scope",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q26",
+  "intent": "conflict",
+  "type": "relationship",
+  "question": "Do the committee and the government disagree on a minister-led infrastructure delivery group?",
+  "reference": "Yes: the committee recommends creating it, the government does not believe it is necessary",
+  "must": [
+   "(?i)minister.led infrastructure",
+   "(?i)not believe|necessary"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2023",
+    "pattern": "(?i)create a minister.led infrastructure delivery group"
+   },
+   {
+    "doc": "govresponse_2023",
+    "pattern": "do not believe a wider minister-led infrastructure delivery group is necessary"
+   }
+  ],
+  "verdict": "genuine",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q27",
+  "intent": "conflict",
+  "type": "relationship",
+  "question": "Is there a disagreement between the committee and the government about pilot schemes for urban freight?",
+  "reference": "Yes: the committee asks for pilot schemes, the government does not believe they are necessary",
+  "must": [
+   "(?i)pilot schemes"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2022|govresponse_2023",
+    "pattern": "(?i)work with the freight industry to design and implement pilot schemes"
+   },
+   {
+    "doc": "govresponse_2023",
+    "pattern": "do not believe that pilot schemes are necessary"
+   }
+  ],
+  "verdict": "genuine",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q28",
+  "intent": "conflict",
+  "type": "temporal",
+  "question": "The sources give 407 and 366.6 MtCO2e for 2025. Do they contradict each other?",
+  "reference": "No: 407 includes international aviation and shipping",
+  "must": [
+   "\\b407\\b",
+   "366\\.6"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2026",
+    "pattern": "\\b407\\b"
+   },
+   {
+    "doc": "provisional_2025_tables|ccc_progress_2026|provisional_2025",
+    "pattern": "366\\.6"
+   }
+  ],
+  "verdict": "different_scope",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q29",
+  "intent": "conflict",
+  "type": "temporal",
+  "question": "Does a footprint of 699 MtCO2e conflict with territorial emissions of 383.9 MtCO2e in 2023?",
+  "reference": "No: the footprint counts emissions of everything consumed in the UK, including imports",
+  "must": [
+   "\\b699\\b",
+   "383\\.9"
+  ],
+  "evidence": [
+   {
+    "doc": "carbon_footprint",
+    "pattern": "\\b699\\b"
+   },
+   {
+    "doc": "provisional_2025_tables|final_2024_tables",
+    "pattern": "2023: 383\\.9"
+   }
+  ],
+  "verdict": "different_scope",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q30",
+  "intent": "chain",
+  "type": "relationship",
+  "question": "What did the CCC recommend on methane-inhibiting feed additives and how did the government respond?",
+  "reference": "Recommended to mandate them (R2023-062). The government wants to incentivise the uptake once suitable products enter the market (expected from 2025)",
+  "must": [
+   "(?i)mandate the addition of methane",
+   "(?i)incentivise|incentives"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2023|govresponse_2023",
+    "pattern": "(?i)mandate the addition of methane.inhibiting"
+   },
+   {
+    "doc": "govresponse_2023",
+    "pattern": "incentivise the uptake of high efficacy products"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q31",
+  "intent": "chain",
+  "type": "relationship",
+  "question": "What was asked for on heat network zoning in England and Wales and what did the government do about it?",
+  "reference": "Legislation and powers for Ofgem (R2022-079). The government introduced the Energy Bill, which appoints Ofgem as regulator",
+  "must": [
+   "(?i)heat network zoning",
+   "(?i)Energy Bill"
+  ],
+  "evidence": [
+   {
+    "doc": "govresponse_2023|ccc_scores_2022",
+    "pattern": "Implement legislation for heat network zoning"
+   },
+   {
+    "doc": "govresponse_2023",
+    "pattern": "introduced the Energy Bill in July 2022"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q32",
+  "intent": "chain",
+  "type": "exact",
+  "question": "How did the government respond to recommendation R2023-086?",
+  "reference": "It intends to publish a strategy for industrial energy efficiency in due course; meanwhile support schemes such as the IETF",
+  "must": [
+   "(?i)in due course|Industrial Energy Transformation Fund"
+  ],
+  "evidence": [
+   {
+    "doc": "govresponse_2023",
+    "pattern": "intends to publish a strategy for industrial energy efficiency in due course"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q33",
+  "intent": "chain",
+  "type": "relationship",
+  "question": "What did the committee recommend on a performance-based rating scheme for offices and how did the government react?",
+  "reference": "Implement it (R2022-076). The government paused the rollout of the pilot",
+  "must": [
+   "(?i)performance.based rating",
+   "(?i)paused"
+  ],
+  "evidence": [
+   {
+    "doc": "govresponse_2023|ccc_scores_2022",
+    "pattern": "Implement the performance-based rating scheme"
+   },
+   {
+    "doc": "govresponse_2023",
+    "pattern": "paused the rollout of the operational energy rating pilot"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q34",
+  "intent": "chain",
+  "type": "relationship",
+  "question": "What was recommended about the Course to Zero and the Clean Maritime Plan, and what was the reply?",
+  "reference": "Embed it in the next update of the plan (R2022-268). The refresh was due by the end of 2023, with a trajectory to net zero by 2050",
+  "must": [
+   "(?i)embed the course to zero",
+   "(?i)end of 2023|trajectory to net zero"
+  ],
+  "evidence": [
+   {
+    "doc": "govresponse_2023|ccc_scores_2022",
+    "pattern": "Embed the Course to Zero"
+   },
+   {
+    "doc": "govresponse_2023",
+    "pattern": "refresh of the Clean Maritime Plan is due to be published by the end of 2023"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q35",
+  "intent": "chain",
+  "type": "relationship",
+  "question": "How did the government answer the recommendation on minimum standards for the whole-life carbon impact of products, and how was it scored?",
+  "reference": "Mandatory Product Standards will not be pursued in the short term (R2025-066). Score: moderate progress",
+  "must": [
+   "(?i)(won't|not) be pursued|Mandatory Product Standards",
+   "(?i)moderate progress"
+  ],
+  "evidence": [
+   {
+    "doc": "govresponse_2025",
+    "pattern": "MPS won.t be pursued in the short term"
+   },
+   {
+    "doc": "ccc_scores_2025",
+    "pattern": "(?s)R2025-066.*Moderate progress"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q36",
+  "intent": "chain",
+  "type": "exact",
+  "question": "What does R2025-091 ask for and what did the Scottish Government reply?",
+  "reference": "Proactive transition plans with communities, workers and businesses. Scotland has committed to Just Transition Plans",
+  "must": [
+   "(?i)transition plans",
+   "(?i)Just Transition Plan"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2025",
+    "pattern": "(?s)R2025-091.*proactive transition plans"
+   },
+   {
+    "doc": "govresponse_2025",
+    "pattern": "committed to developing Just Transition Plans"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q37",
+  "intent": "chain",
+  "type": "relationship",
+  "question": "What did the CCC recommend about UK carbon credit codes and how did the government respond?",
+  "reference": "A standardised approach for all codes (R2023-166). The government points to the BSI Nature Investment Standards Programme, launched in March 2023",
+  "must": [
+   "(?i)carbon credit codes",
+   "(?i)British Standards|BSI|Nature Investment Standards"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2023|govresponse_2023",
+    "pattern": "Ensure all UK carbon credit codes follow a standardised approach"
+   },
+   {
+    "doc": "govresponse_2023",
+    "pattern": "Nature Investment Standards Programme"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q38",
+  "intent": "chain",
+  "type": "relationship",
+  "question": "Was the recommendation to finalise business models for engineered removals followed by the government?",
+  "reference": "Yes: details of the GGR Business Model were published in August 2025 (R2025-084)",
+  "must": [
+   "(?i)Business Models? for engineered removals",
+   "(?i)August 2025|GGR Business Model"
+  ],
+  "evidence": [
+   {
+    "doc": "govresponse_2025",
+    "pattern": "Finalise Business Models for engineered removals"
+   },
+   {
+    "doc": "govresponse_2025",
+    "pattern": "In August 2025, we"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 2
+ },
+ {
+  "id": "Q39",
+  "intent": "relation",
+  "type": "exact",
+  "question": "Who is responsible for recommendation R2022-321?",
+  "reference": "Defra",
+  "must": [
+   "Defra"
+  ],
+  "evidence": [
+   {
+    "doc": "govresponse_2023",
+    "pattern": "(?s)R2022-321.*Primary responsibility: Defra"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q40",
+  "intent": "relation",
+  "type": "relationship",
+  "question": "Who has the primary responsibility for the plan for decarbonising buildings that uses Local Area Energy Plans?",
+  "reference": "The Welsh Government (R2023-039)",
+  "must": [
+   "Welsh Government|Wales"
+  ],
+  "evidence": [
+   {
+    "doc": "govresponse_2023|ccc_scores_2023|ccc_progress_2023",
+    "pattern": "(?s)Local Area Energy Plans.*(Primary responsibility: W|Responsibility \\(primary\\): W)"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q41",
+  "intent": "relation",
+  "type": "exact",
+  "question": "Which department has the primary responsibility for R2022-106 on long-term funding of schemes such as the Boiler Upgrade Scheme?",
+  "reference": "HMT (HM Treasury)",
+  "must": [
+   "HMT|Treasury"
+  ],
+  "evidence": [
+   {
+    "doc": "govresponse_2023|ccc_scores_2022",
+    "pattern": "(?s)R2022-106.*(HMT|Treasury)"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q42",
+  "intent": "relation",
+  "type": "exact",
+  "question": "What score did the CCC give to R2022-079 in the 2022 recommendation scores?",
+  "reference": "Some but insufficient progress",
+  "must": [
+   "(?i)some but insufficient"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_scores_2022",
+    "pattern": "(?s)R2022-079.*Some but insufficient"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q43",
+  "intent": "relation",
+  "type": "relationship",
+  "question": "Which department is responsible for working with the ONS to fill the data gaps in the CCC's Monitoring Framework?",
+  "reference": "DfT for R2023-060 (the same task is also given to other departments)",
+  "must": [
+   "DfT"
+  ],
+  "evidence": [
+   {
+    "doc": "govresponse_2023|ccc_progress_2023",
+    "pattern": "(?s)fill the data gaps.*Primary responsibility: DfT"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q44",
+  "intent": "relation",
+  "type": "relationship",
+  "question": "Who is responsible for the recommendation to mandate methane-inhibiting additives in feed?",
+  "reference": "Defra (R2023-062)",
+  "must": [
+   "Defra"
+  ],
+  "evidence": [
+   {
+    "doc": "govresponse_2023",
+    "pattern": "(?s)Mandate the addition of methane.*Primary responsibility: Defra"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q45",
+  "intent": "relation",
+  "type": "exact",
+  "question": "How did the CCC score progress on R2025-066?",
+  "reference": "Moderate progress",
+  "must": [
+   "(?i)moderate progress"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_scores_2025",
+    "pattern": "(?s)R2025-066.*Moderate progress"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q46",
+  "intent": "explain",
+  "type": "semantic",
+  "question": "Why are quarterly emissions shown as totals over a whole year?",
+  "reference": "To remove seasonality, so that the trend can be seen",
+  "must": [
+   "(?i)seasonal|short-term fluctuations"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2022|provisional_2019|provisional_2020|provisional_2021|provisional_2023|provisional_2024|provisional_2025|methodology_2025|methodology_2023",
+    "pattern": "remove the seasonality|smooth out short-term fluctuations"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q47",
+  "intent": "explain",
+  "type": "semantic",
+  "question": "How is the effect of temperature removed from the emission figures?",
+  "reference": "With heating degree days: the deviation from the long-term average is multiplied by the extra emissions per degree day, and this effect is removed",
+  "must": [
+   "(?i)heating degree days?|degree days?"
+  ],
+  "evidence": [
+   {
+    "doc": "methodology_2025|methodology_2023",
+    "pattern": "heating degree day|degree days"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q48",
+  "intent": "explain",
+  "type": "semantic",
+  "question": "Why are greenhouse gas emissions not measured directly, and what is done instead?",
+  "reference": "It is impractical to measure every exhaust, chimney and acre of land; models estimate emissions from different sources",
+  "must": [
+   "(?i)impractical",
+   "(?i)models|estimat"
+  ],
+  "evidence": [
+   {
+    "doc": "final_2019|final_2020|final_2021|final_2022|final_2023|final_2024",
+    "pattern": "impractical to directly measure"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q49",
+  "intent": "explain",
+  "type": "semantic",
+  "question": "What happened to nitrous oxide emissions from adipic acid production?",
+  "reference": "They fell until the only UK production facility closed in 2009",
+  "must": [
+   "(?i)adipic",
+   "2009|(?i:clos)"
+  ],
+  "evidence": [
+   {
+    "doc": "final_2019|final_2020|final_2021|final_2022|final_2023|final_2024",
+    "pattern": "adipic acid production fell"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q50",
+  "intent": "explain",
+  "type": "temporal",
+  "question": "Why did emissions from imports from Russia fall so strongly between 2022 and 2023?",
+  "reference": "They fell by 48% after Russia's invasion of Ukraine",
+  "must": [
+   "(?i)invasion of Ukraine|48%"
+  ],
+  "evidence": [
+   {
+    "doc": "carbon_footprint",
+    "pattern": "falling by 48%"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q51",
+  "intent": "explain",
+  "type": "semantic",
+  "question": "Why does the committee want contingency plans?",
+  "reference": "There are significant delivery risks and gaps for around half of the required emissions reduction",
+  "must": [
+   "(?i)delivery risk|shortfall|around half|insufficient time"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2023",
+    "pattern": "develop contingency plans"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q52",
+  "intent": "explain",
+  "type": "semantic",
+  "question": "How does the UK's green hydrogen ambition compare with Germany's strategy?",
+  "reference": "They are similar: 5 GW each (Germany: installed by 2030)",
+  "must": [
+   "5 GW"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2022",
+    "pattern": "similar to Germany's Hydrogen Strategy"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q53",
+  "intent": "explain",
+  "type": "semantic",
+  "question": "What is the International Aviation Climate Ambition Coalition?",
+  "reference": "A group of 64 states and organisations, more than half of global aviation emissions, working for more ambitious climate action",
+  "must": [
+   "(?i)64 states|more than half of global aviation|diverse group"
+  ],
+  "evidence": [
+   {
+    "doc": "govresponse_2025",
+    "pattern": "International Aviation Climate Ambition Coalition"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q54",
+  "intent": "explain",
+  "type": "semantic",
+  "question": "Does the CCC indicator for heat pump installations count new homes?",
+  "reference": "No, only installations in existing buildings",
+  "must": [
+   "(?i)not included|existing (buildings|homes)"
+  ],
+  "evidence": [
+   {
+    "doc": "ccc_progress_2025",
+    "pattern": "new build properties are not included"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q55",
+  "intent": "explain",
+  "type": "semantic",
+  "question": "What is new about the Sixth Carbon Budget regarding aviation and shipping?",
+  "reference": "It includes the UK share of international aviation and shipping for the first time (2033-37)",
+  "must": [
+   "(?i)first time|include the UK share|includes? .{0,60}international aviation"
+  ],
+  "evidence": [
+   {
+    "doc": "final_2024|final_2023|final_2022|final_2021|final_2020",
+    "pattern": "Sixth Carbon Budget \\(covering 2033"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q56",
+  "intent": "explain",
+  "type": "semantic",
+  "question": "How are the provisional emissions of agriculture and waste obtained when there are no energy statistics for them?",
+  "reference": "They are assumed to be the same as in the previous year",
+  "must": [
+   "(?i)assumed to be the same|same as they were|same as in"
+  ],
+  "evidence": [
+   {
+    "doc": "provisional_2022|provisional_2023|provisional_2021|provisional_2024|methodology_2023|methodology_2025",
+    "pattern": "assumed to be the same"
+   }
+  ],
+  "verdict": "",
+  "answerable": true,
+  "steps": 1
+ },
+ {
+  "id": "Q57",
+  "intent": "number",
+  "type": "temporal",
+  "question": "What were France's greenhouse gas emissions in 2023?",
+  "reference": "NOT IN THE DOCUMENTS",
+  "must": [],
+  "evidence": [],
+  "verdict": "abstain",
+  "answerable": false,
+  "steps": 1
+ },
+ {
+  "id": "Q58",
+  "intent": "number",
+  "type": "temporal",
+  "question": "What were total UK greenhouse gas emissions in 1965?",
+  "reference": "NOT IN THE DOCUMENTS (the greenhouse gas series starts in 1990)",
+  "must": [],
+  "evidence": [],
+  "verdict": "abstain",
+  "answerable": false,
+  "steps": 1
+ },
+ {
+  "id": "Q59",
+  "intent": "number",
+  "type": "temporal",
+  "question": "How many tonnes did the city of Leeds emit in 2021?",
+  "reference": "NOT IN THE DOCUMENTS",
+  "must": [],
+  "evidence": [],
+  "verdict": "abstain",
+  "answerable": false,
+  "steps": 1
+ },
+ {
+  "id": "Q60",
+  "intent": "chain",
+  "type": "exact",
+  "question": "How did the government respond to recommendation R2024-999?",
+  "reference": "NOT IN THE DOCUMENTS (this ID does not exist)",
+  "must": [],
+  "evidence": [],
+  "verdict": "abstain",
+  "answerable": false,
+  "steps": 1
+ },
+ {
+  "id": "Q61",
+  "intent": "chain",
+  "type": "relationship",
+  "question": "What did the CCC recommend about space tourism and how did the government respond?",
+  "reference": "NOT IN THE DOCUMENTS",
+  "must": [],
+  "evidence": [],
+  "verdict": "abstain",
+  "answerable": false,
+  "steps": 1
+ },
+ {
+  "id": "Q62",
+  "intent": "explain",
+  "type": "semantic",
+  "question": "How much does the chair of the Climate Change Committee earn?",
+  "reference": "NOT IN THE DOCUMENTS",
+  "must": [],
+  "evidence": [],
+  "verdict": "abstain",
+  "answerable": false,
+  "steps": 1
+ },
+ {
+  "id": "Q63",
+  "intent": "explain",
+  "type": "semantic",
+  "question": "Which football team won the World Cup in 2022?",
+  "reference": "NOT IN THE DOCUMENTS",
+  "must": [],
+  "evidence": [],
+  "verdict": "abstain",
+  "answerable": false,
+  "steps": 1
+ }
+]

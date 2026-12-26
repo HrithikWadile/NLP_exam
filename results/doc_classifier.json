@@ -1,0 +1,224 @@
+{
+ "train_docs": 44,
+ "test_docs": 31,
+ "train_per_class": {
+  "provisional_statistics": 9,
+  "data_tables": 10,
+  "final_statistics": 9,
+  "government_response": 10,
+  "methodology": 3,
+  "ccc_progress_report": 2,
+  "ccc_scorecard": 1
+ },
+ "majority_accuracy": 0.06451612903225806,
+ "accuracy": 0.8387096774193549,
+ "macro_f1": 0.7083333333333333,
+ "accuracy_seen_classes": 0.8666666666666667,
+ "predictions": [
+  {
+   "doc": "provisional_2019",
+   "true": "provisional_statistics",
+   "predicted": "provisional_statistics",
+   "confidence": 0.856
+  },
+  {
+   "doc": "provisional_2020",
+   "true": "provisional_statistics",
+   "predicted": "provisional_statistics",
+   "confidence": 0.624
+  },
+  {
+   "doc": "provisional_2021",
+   "true": "provisional_statistics",
+   "predicted": "provisional_statistics",
+   "confidence": 0.534
+  },
+  {
+   "doc": "provisional_2022",
+   "true": "provisional_statistics",
+   "predicted": "provisional_statistics",
+   "confidence": 0.529
+  },
+  {
+   "doc": "provisional_2023",
+   "true": "provisional_statistics",
+   "predicted": "provisional_statistics",
+   "confidence": 0.519
+  },
+  {
+   "doc": "provisional_2024",
+   "true": "provisional_statistics",
+   "predicted": "provisional_statistics",
+   "confidence": 0.485
+  },
+  {
+   "doc": "provisional_2025",
+   "true": "provisional_statistics",
+   "predicted": "provisional_statistics",
+   "confidence": 0.495
+  },
+  {
+   "doc": "provisional_2025_tables",
+   "true": "data_tables",
+   "predicted": "data_tables",
+   "confidence": 0.475
+  },
+  {
+   "doc": "final_2019",
+   "true": "final_statistics",
+   "predicted": "final_statistics",
+   "confidence": 0.85
+  },
+  {
+   "doc": "final_2020",
+   "true": "final_statistics",
+   "predicted": "final_statistics",
+   "confidence": 0.803
+  },
+  {
+   "doc": "final_2021",
+   "true": "final_statistics",
+   "predicted": "final_statistics",
+   "confidence": 0.791
+  },
+  {
+   "doc": "final_2022",
+   "true": "final_statistics",
+   "predicted": "final_statistics",
+   "confidence": 0.675
+  },
+  {
+   "doc": "final_2023",
+   "true": "final_statistics",
+   "predicted": "final_statistics",
+   "confidence": 0.583
+  },
+  {
+   "doc": "final_2024",
+   "true": "final_statistics",
+   "predicted": "final_statistics",
+   "confidence": 0.563
+  },
+  {
+   "doc": "final_2024_tables",
+   "true": "data_tables",
+   "predicted": "data_tables",
+   "confidence": 0.539
+  },
+  {
+   "doc": "methodology_2023",
+   "true": "methodology",
+   "predicted": "methodology",
+   "confidence": 0.96
+  },
+  {
+   "doc": "methodology_2025",
+   "true": "methodology",
+   "predicted": "methodology",
+   "confidence": 0.948
+  },
+  {
+   "doc": "govresponse_2022",
+   "true": "government_response",
+   "predicted": "government_response",
+   "confidence": 0.857
+  },
+  {
+   "doc": "govresponse_2023",
+   "true": "government_response",
+   "predicted": "government_response",
+   "confidence": 0.85
+  },
+  {
+   "doc": "govresponse_2024",
+   "true": "government_response",
+   "predicted": "government_response",
+   "confidence": 0.781
+  },
+  {
+   "doc": "govresponse_2025",
+   "true": "government_response",
+   "predicted": "government_response",
+   "confidence": 0.825
+  },
+  {
+   "doc": "carbon_footprint",
+   "true": "consumption_statistics",
+   "predicted": "unknown",
+   "confidence": 0.21
+  },
+  {
+   "doc": "ccc_progress_2022",
+   "true": "ccc_progress_report",
+   "predicted": "ccc_progress_report",
+   "confidence": 0.785
+  },
+  {
+   "doc": "ccc_progress_2023",
+   "true": "ccc_progress_report",
+   "predicted": "ccc_progress_report",
+   "confidence": 0.79
+  },
+  {
+   "doc": "ccc_progress_2024",
+   "true": "ccc_progress_report",
+   "predicted": "ccc_progress_report",
+   "confidence": 0.821
+  },
+  {
+   "doc": "ccc_progress_2025",
+   "true": "ccc_progress_report",
+   "predicted": "ccc_progress_report",
+   "confidence": 0.798
+  },
+  {
+   "doc": "ccc_progress_2026",
+   "true": "ccc_progress_report",
+   "predicted": "ccc_progress_report",
+   "confidence": 0.735
+  },
+  {
+   "doc": "ccc_scores_2022",
+   "true": "ccc_scorecard",
+   "predicted": "government_response",
+   "confidence": 0.712
+  },
+  {
+   "doc": "ccc_scores_2023",
+   "true": "ccc_scorecard",
+   "predicted": "government_response",
+   "confidence": 0.695
+  },
+  {
+   "doc": "ccc_scores_2024",
+   "true": "ccc_scorecard",
+   "predicted": "government_response",
+   "confidence": 0.687
+  },
+  {
+   "doc": "ccc_scores_2025",
+   "true": "ccc_scorecard",
+   "predicted": "government_response",
+   "confidence": 0.701
+  }
+ ],
+ "leave_one_out_accuracy": 0.96,
+ "leave_one_out_macro_f1": 0.84375,
+ "leave_one_out_errors": [
+  [
+   "ccc_scorecard",
+   "unknown",
+   "This spreadsheet gives our scores for the recommendations we set in our 2021 UK "
+  ],
+  [
+   "consumption_statistics",
+   "unknown",
+   "Revision. A correction has been made on the 7 July 2026 to the second paragraph "
+  ],
+  [
+   "ccc_scorecard",
+   "unknown",
+   "ID: R2025-042. Recommendation: Set the Seventh Carbon Budget at 535 MtCO2e for t"
+  ]
+ ]
+}
