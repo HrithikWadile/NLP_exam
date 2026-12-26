@@ -6,7 +6,14 @@ The full description with all results is in [docs/report.md](docs/report.md).
 
 ## Start the app
 
-**The submission has two ZIP files.** `NLP_exam.zip` contains everything except the fine-tuned transformer. `NLP_exam_model.zip` contains this model. Extract both into the same folder, so that the folder `NLP_exam/models/nli_transfer_seed0/` exists. Without the second file you can train the model again (step 4 below).
+Get the code:
+
+```bash
+git clone https://github.com/HrithikWadile/NLP_exam.git
+cd NLP_exam
+```
+
+**The fine-tuned transformer is too large for the repository.** Download `NLP_exam_model.zip` from the [v1.0 release](https://github.com/HrithikWadile/NLP_exam/releases/tag/v1.0) and extract it into the `models/` folder (create the folder if it is missing), so that the folder `models/nli_transfer_seed0/` exists. Without this file you can train the model again (step 4 below).
 
 You need Python 3.12 and about 5 GB of free disk space. A graphics card is not needed.
 
